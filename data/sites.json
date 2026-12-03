@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "2026-11-11",
+  "lastVerified": "2026-12-03",
   "sites": [
     {
       "id": "api-nebula",
@@ -708,19 +708,212 @@
       ]
     },
     {
+      "id": "dx-api",
+      "name": "DX API",
+      "homepage": "https://api.dxlingxiapi.top/",
+      "registrationUrl": "https://api.dxlingxiapi.top/register",
+      "tags": ["api-relay", "gpt", "claude", "gemini", "deepseek", "codex"],
+      "summary": "运营方自荐：OpenAI 兼容中转，公开价格接口列出 56 个模型，覆盖 GPT / Claude / Gemini / DeepSeek。分组倍率 GPT福利 0.05、GPT plus 0.11、Claude kiro 0.09、Claude kiro高缓 0.11；站内额度按 ¥1 = $1 折算（公开设置 price=1）。邮箱注册需验证码。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/74"},
+        {"type": "official-website", "url": "https://api.dxlingxiapi.top/"},
+        {"type": "public-pricing-api", "url": "https://api.dxlingxiapi.top/api/pricing"}
+      ]
+    },
+    {
+      "id": "yomiapi",
+      "name": "Yomi API",
+      "homepage": "https://yomiapi.com/",
+      "registrationUrl": "https://yomiapi.com/register",
+      "tags": ["api-relay", "gpt", "claude", "gemini", "grok", "deepseek", "domestic-model"],
+      "summary": "运营方自荐：公开价格接口列出 GPT / Claude / Gemini / Grok / 国模分组，按官方美元价乘分组倍率扣额度，充值 ¥6.95 = $1 额度。GPT 特惠线路优化 0.06、GPT Plus线路 0.08、Claude-aws 0.12、Grok 线路 0.16。注册开放，未启用邮箱验证。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/71"},
+        {"type": "official-website", "url": "https://yomiapi.com/"},
+        {"type": "public-pricing-api", "url": "https://yomiapi.com/api/pricing"}
+      ]
+    },
+    {
+      "id": "otterapi",
+      "name": "OtterAPI",
+      "homepage": "https://otterapi.top/",
+      "registrationUrl": "https://otterapi.top/register",
+      "tags": ["api-relay", "gpt", "claude", "codex", "low-multiplier"],
+      "summary": "运营方自荐：纯按量计费，站内额度 ¥1 = $1；同时提供 OpenAI Responses、Chat Completions 与 Anthropic Messages 入口。分组 plus 福利-不降智 0.08、cc-kiro 0.13、Claude AWS 0.35。注册或用兑换码 OTTER01 可领 $0.1 试用额度（每账号限一次）。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/62"},
+        {"type": "official-website", "url": "https://otterapi.top/"},
+        {"type": "public-pricing-api", "url": "https://otterapi.top/api/v1/model-plaza"}
+      ]
+    },
+    {
+      "id": "huanvel",
+      "name": "huanvel",
+      "homepage": "https://huanvel.com/",
+      "registrationUrl": "https://huanvel.com/register",
+      "tags": ["api-relay", "gpt", "claude", "grok", "gemini", "subscription"],
+      "summary": "运营方自荐：站内额度 ¥1 = $1，按官方美元价乘分组倍率计费。标准价 Claude 与 GPT 均 1.0；累计充值 ¥50 后 Claude 0.7、GPT 0.2；邀请价再降至 0.6 / 0.15；Grok 固定 0.1。另有按 5 小时与每周额度计的拼车套餐，¥180 / 30 天起。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/61"},
+        {"type": "official-website", "url": "https://huanvel.com/"},
+        {"type": "public-pricing-api", "url": "https://huanvel.com/api/pricing"}
+      ]
+    },
+    {
+      "id": "beiluoxi",
+      "name": "北洛API",
+      "homepage": "https://beiluoxi.xyz/",
+      "registrationUrl": "https://beiluoxi.xyz/register",
+      "tags": ["api-relay", "gpt", "claude", "grok", "domestic-model", "low-price"],
+      "summary": "运营方自荐：公开定价 JSON 标注币种人民币、单位为每百万 Token，报价直接以人民币列出，分组含「全模型不降智-价格战」与「claude-kiro」等。邮箱注册开放但邮箱后缀有白名单；自动请求访问注册页被防护拦截，需人工核验。数据截至 2026-12-03。",
+      "status": "automated-access-blocked",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/65"},
+        {"type": "official-website", "url": "https://beiluoxi.xyz/"},
+        {"type": "public-pricing-api", "url": "https://beiluoxi.xyz/api/provider/pricing"}
+      ]
+    },
+    {
+      "id": "r8api",
+      "name": "R8API",
+      "homepage": "https://r8api.com/",
+      "registrationUrl": "https://r8api.com/register",
+      "tags": ["api-relay", "gpt", "claude", "deepseek", "glm", "grok"],
+      "summary": "运营方自荐：美元按量计费，站内充值 ¥7 = $1 额度。公开价格接口列出 GPT / Claude / DeepSeek / GLM / Grok，分组含 ChatGPT（限时特价）0.1、Claude（限时特价）0.2、DeepSeek（稳定快速）0.3。最低充值 $1，支持支付宝、微信支付与 USDT。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/67"},
+        {"type": "official-website", "url": "https://r8api.com/"},
+        {"type": "public-pricing-api", "url": "https://r8api.com/api/pricing"}
+      ]
+    },
+    {
+      "id": "11book",
+      "name": "11book",
+      "homepage": "https://11book.ai/",
+      "registrationUrl": "https://11book.ai/login",
+      "tags": ["api-relay", "gpt", "claude", "codex"],
+      "summary": "运营方自荐：OpenAI 兼容 Chat Completions 与 Responses，另有 claudecode 分组；按美元余额扣费，站内 ¥7.3 = $1 额度，codex 分组 0.065、claudecode 与 default 分组 0.34。注册仅允许白名单域名邮箱，需验证码与人机验证。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/73"},
+        {"type": "official-website", "url": "https://11book.ai/"},
+        {"type": "public-pricing-api", "url": "https://11book.ai/api/pricing"}
+      ]
+    },
+    {
+      "id": "apiniuma",
+      "name": "超稳 API",
+      "homepage": "https://apiniuma.com/",
+      "registrationUrl": "https://apiniuma.com/register",
+      "tags": ["api-relay", "gpt", "claude", "grok", "gemini", "deepseek", "domestic-model"],
+      "summary": "运营方自荐：公开价格接口列出 96 个分组、284 个模型，站内额度 ¥1 = $1。GPT-6.1 Sol 可用 Codex-Gpt-1（0.07354）至 Openai-Gpt-2 等分组，Claude Sonnet 5.5 可用 Kiro-Claude-1（0.17648）等分组，同一分组内按模型基础价乘倍率扣费。注册开放，需邮箱验证。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/51"},
+        {"type": "official-website", "url": "https://apiniuma.com/"},
+        {"type": "public-pricing-api", "url": "https://apiniuma.com/api/pricing"}
+      ]
+    },
+    {
+      "id": "plusapi",
+      "name": "千流 API",
+      "homepage": "https://www.plusapi.cn/",
+      "registrationUrl": "https://www.plusapi.cn/register",
+      "tags": ["api-relay", "gpt", "claude", "grok", "gemini", "deepseek", "domestic-model"],
+      "summary": "运营方自荐：公开价格接口列出 96 个分组，站内额度 ¥1 = $1。GPT-6.1 Sol 的 Codex-Gpt-1 分组 0.0478，Claude Sonnet 5.5 的 Kiro-Claude-1 分组 0.1147、Claude-Code-1 分组 0.1471，按模型与分组查询输入、输出及缓存单价。预充值按量，注册需邮箱验证码。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/69"},
+        {"type": "official-website", "url": "https://www.plusapi.cn/"},
+        {"type": "public-pricing-api", "url": "https://www.plusapi.cn/api/pricing"}
+      ]
+    },
+    {
+      "id": "zeroshell",
+      "name": "ZeroShell",
+      "homepage": "https://zeroshell.top/",
+      "registrationUrl": "https://zeroshell.top/register",
+      "tags": ["api-relay", "gpt", "claude", "grok", "deepseek", "gemini"],
+      "summary": "运营方自荐：站内额度 ¥1 = $1。公开价格接口列出 82 个模型，低价与稳定两个分组均为 1.5 倍官方美元价，另标注官方分组。注册开放，需邮箱验证。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/45"},
+        {"type": "official-website", "url": "https://zeroshell.top/"},
+        {"type": "public-pricing-api", "url": "https://zeroshell.top/api/pricing"}
+      ]
+    },
+    {
+      "id": "loopai",
+      "name": "Loop.Ai",
+      "homepage": "https://vibeloop.cc/",
+      "registrationUrl": "https://vibeloop.cc/register",
+      "tags": ["api-relay", "claude", "gpt", "gemini"],
+      "summary": "运营方自荐：已确认存在 OpenAI Chat Completions / Responses、Anthropic Messages 与 Gemini 风格入口，注册开放且需邮箱验证。官网未公示单价与倍率，/api/pricing 返回 404，暂无可比报价。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/64"},
+        {"type": "official-website", "url": "https://vibeloop.cc/"}
+      ]
+    },
+    {
+      "id": "redapi",
+      "name": "Redapi",
+      "homepage": "https://redapi.vip/",
+      "registrationUrl": "https://redapi.vip/register",
+      "tags": ["api-relay", "gpt", "claude", "gemini", "grok", "domestic-model"],
+      "summary": "运营方自荐：Anthropic 与 OpenAI 双协议，宣称注册送 $5 站内余额。官网未提供可公开读取的价格接口，暂无可比报价；注册页可访问。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/63"},
+        {"type": "official-website", "url": "https://redapi.vip/"}
+      ]
+    },
+    {
+      "id": "martllm",
+      "name": "MartLLM",
+      "homepage": "https://martllm.com/",
+      "registrationUrl": "https://martllm.com/signup",
+      "tags": ["api-gateway", "gpt", "claude", "gemini", "grok", "image"],
+      "summary": "运营方自荐，原名 UberLLM，uberllm.dev 现已跳转到 martllm.com：模型市场，宣称 570 多个文本、图像、视频、音乐与语音模型，提供 OpenAI 兼容与 Anthropic 原生入口。预充值按量，$5 起充，银行卡与 PayPal 充值另收 5.5% + $0.50；官网未提供可公开读取的价格接口。数据截至 2026-12-03。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-03",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/57"},
+        {"type": "official-website", "url": "https://martllm.com/"}
+      ]
+    },
+    {
       "id": "qcode",
       "name": "QCode.cc",
       "homepage": "https://qcode.cc/",
       "registrationUrl": "https://qcode.cc/auth/sign-up",
-      "tags": ["claude", "gpt", "codex", "claude-code", "domestic-model", "api-relay"],
-      "summary": "运营方自荐：面向 Claude Code、Codex 等编程工具的多模型 API 平台，一个 cr_ Key 同时支持 Anthropic Messages 与 OpenAI（Chat Completions / Responses）协议，覆盖 Claude、GPT、GLM、Kimi、DeepSeek、Qwen。按官方价 ×1.0 计费；个人订阅按每日美元额度，体验版 ¥63 / 30 天（$5/天）起共 7 档，按量包 ¥26 起（$30 额度，7 天有效）；无 4 小时窗口，每 Key 并发 5（尊享版 10）。接入域名 api / asia / us.qcode.cc；支付宝、微信、Visa / Mastercard、Apple Pay、Google Pay、加密货币，可开票。无免费额度。数据截至 2026-11-25，以价格页为准。",
+      "tags": ["api-relay", "claude", "gpt", "codex", "domestic-model", "subscription"],
+      "summary": "运营方自荐：面向 Claude Code、Codex 等编程工具的多模型 API 平台，一个 cr_ Key 同时支持 Anthropic Messages 与 OpenAI（Chat Completions / Responses）协议，覆盖 Claude、GPT、GLM、Kimi、DeepSeek、Qwen。按官方价 ×1.0 计费；个人订阅按每日美元额度，体验版 ¥63 / 30 天（$5/天）起共 7 档，按量包 ¥26 起（$30 额度，7 天有效）；无 4 小时窗口，每 Key 并发 5（尊享版 10）。接入域名 api / asia / us.qcode.cc；支付宝、微信、Visa / Mastercard、Apple Pay、Google Pay、加密货币，可开票。无免费额度。数据截至 2026-12-03，以价格页为准。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-03",
       "sources": [
         {"type": "official-website", "url": "https://qcode.cc/"},
         {"type": "official-pricing", "url": "https://qcode.cc/pricing"},
+        {"type": "official-pricing", "url": "https://qcode.cc/models"},
         {"type": "official-website", "url": "https://docs.qcode.cc/"},
-        {"type": "official-pricing", "url": "https://qcode.cc/models"}
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/66"}
       ]
     }
   ]
