@@ -2133,6 +2133,66 @@
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://zeroshell.top/api/pricing",
       "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "loopai::gpt-pro-main::gpt-6.1-sol",
+      "stationId": "loopai",
+      "groupKey": "ChatGPT-Pro 主力分组",
+      "groupName": "ChatGPT-Pro 主力分组",
+      "modelId": "gpt-6.1-sol",
+      "pricingMode": "absolute_cny",
+      "inputCnyPer1M": 2.8,
+      "outputCnyPer1M": 14,
+      "cacheReadCnyPer1M": 0.14,
+      "note": "分组倍率 0.2x × 官方价 $2 / $10 = 站内 $0.40 / $2.00；站内 1 美元额度按 ¥7 折算，实付 ¥2.80 / ¥14.00 / 1M，缓存读取 ¥0.14。时长上下文另按 >272K 档计费",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://vibeloop.cc/api/v1/model-plaza",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "loopai::claude-ccmax::claude-sonnet-5-5",
+      "stationId": "loopai",
+      "groupKey": "Claude ccmax反代",
+      "groupName": "Claude ccmax反代（仅 Claude Code）",
+      "modelId": "claude-sonnet-5-5",
+      "pricingMode": "absolute_cny",
+      "inputCnyPer1M": 28,
+      "outputCnyPer1M": 140,
+      "cacheReadCnyPer1M": 1.4,
+      "note": "分组倍率 2x × 官方价 $2 / $10 = 站内 $4.00 / $20.00；站内 1 美元额度按 ¥7 折算，实付 ¥28.00 / ¥140.00 / 1M，缓存读取 ¥1.40",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://vibeloop.cc/api/v1/model-plaza",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "loopai::grok-ultra::grok-4.6",
+      "stationId": "loopai",
+      "groupKey": "Grok Ultra",
+      "groupName": "Grok Ultra",
+      "modelId": "grok-4.6",
+      "pricingMode": "absolute_cny",
+      "inputCnyPer1M": 7.56,
+      "outputCnyPer1M": 22.68,
+      "cacheReadCnyPer1M": 1.89,
+      "note": "分组倍率 0.54x × 官方价 $2 / $6 = 站内 $1.08 / $3.24；站内 1 美元额度按 ¥7 折算，实付 ¥7.56 / ¥22.68 / 1M，缓存读取 ¥1.89",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://vibeloop.cc/api/v1/model-plaza",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "loopai::gemini-ultra::gemini-3.8-flash",
+      "stationId": "loopai",
+      "groupKey": "Gemini Ultra",
+      "groupName": "Gemini Ultra",
+      "modelId": "gemini-3.8-flash",
+      "pricingMode": "absolute_cny",
+      "inputCnyPer1M": 4.99,
+      "outputCnyPer1M": 24.94,
+      "cacheReadCnyPer1M": 0.5,
+      "note": "分组倍率 0.95x × 官方价 $0.75 / $3.75 = 站内 $0.71 / $3.56；站内 1 美元额度按 ¥7 折算，实付 ¥4.99 / ¥24.94 / 1M，缓存读取 ¥0.50",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://vibeloop.cc/api/v1/model-plaza",
+      "verifiedAt": "2026-12-03"
     }
   ]
 }

@@ -862,13 +862,14 @@
       "name": "Loop.Ai",
       "homepage": "https://vibeloop.cc/",
       "registrationUrl": "https://vibeloop.cc/register",
-      "tags": ["api-relay", "claude", "gpt", "gemini"],
-      "summary": "运营方自荐：已确认存在 OpenAI Chat Completions / Responses、Anthropic Messages 与 Gemini 风格入口，注册开放且需邮箱验证。官网未公示单价与倍率，/api/pricing 返回 404，暂无可比报价。数据截至 2026-12-03。",
+      "tags": ["api-relay", "claude", "gpt", "gemini", "grok", "codex"],
+      "summary": "运营方自荐：公开模型广场 JSON（无需登录）列出 10 个分组、95 条 token 报价与 24 条生图报价；价格按官方美元价乘分组倍率，以站内美元额度计，统一按 ¥7 = $1 额度折算成人民币。ChatGPT-Pro 主力分组 0.2x、GPT Ultra 0.45x、Grok Ultra 0.54x、Gemini Ultra 0.95x。Claude 满血 kiro 分组按 Credit 计费（0.27 / Credit），未折算成 token 单价，单独列出。注册开放，需邮箱验证。数据截至 2026-12-03。",
       "status": "registration-page-reachable",
       "verifiedAt": "2026-12-03",
       "sources": [
         {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/64"},
-        {"type": "official-website", "url": "https://vibeloop.cc/"}
+        {"type": "official-website", "url": "https://vibeloop.cc/"},
+        {"type": "public-pricing-api", "url": "https://vibeloop.cc/api/v1/model-plaza"}
       ]
     },
     {

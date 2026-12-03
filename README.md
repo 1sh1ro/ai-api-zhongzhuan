@@ -218,6 +218,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | 超稳 API | [超稳 API](https://apiniuma.com/register) | 公开价格接口列出 96 个分组、284 个模型，站内 ¥1 = $1；GPT-6.1 Sol 可用 Codex-Gpt-1（0.07354x）等分组，Claude Sonnet 5.5 可用 Kiro-Claude-1（0.17648x）等分组 | 运营方自荐（2026-12-03）；[公开价格 JSON](https://apiniuma.com/api/pricing)；[Issue #51](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/51) |
 | 千流 API | [千流 API](https://www.plusapi.cn/register) | 公开价格接口列出 96 个分组，站内 ¥1 = $1；GPT-6.1 Sol 的 Codex-Gpt-1 分组 0.0478x，Claude Sonnet 5.5 的 Kiro-Claude-1 分组 0.1147x、Claude-Code-1 分组 0.1471x | 运营方自荐（2026-12-03）；[公开价格 JSON](https://www.plusapi.cn/api/pricing)；[Issue #69](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/69) |
 | ZeroShell | [ZeroShell](https://zeroshell.top/register) | 站内 ¥1 = $1；公开价格接口列出 82 个模型，低价与稳定两个分组均为 1.5x 官方美元价 | 运营方自荐（2026-12-03）；[公开价格 JSON](https://zeroshell.top/api/pricing)；[Issue #45](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/45) |
+| Loop.Ai | [Loop.Ai](https://vibeloop.cc/register) | 公开模型广场 JSON 无需登录；价格按官方美元价乘分组倍率、以站内美元额度计，按 ¥7 = $1 折算：ChatGPT-Pro 主力分组 0.2x（GPT-6.1 Sol 输入 ¥2.80、输出 ¥14.00 / 1M）、GPT Ultra 0.45x、Grok Ultra 0.54x、Gemini Ultra 0.95x；Claude 满血 kiro 分组按 Credit 计费（0.27 / Credit），与 token 报价分开 | 运营方自荐（2026-12-03）；[公开价格 JSON](https://vibeloop.cc/api/v1/model-plaza)；[Issue #64](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/64) |
 
 ## 倍率待补充
 
@@ -228,7 +229,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | Tokens Kingdom | [Tokens Kingdom](https://tokenskingdom.com/register?aff=5FEWPVUHQVJ5) | 本次访问触发 Cloudflare 拦截；倍率未确认 | 本次访问受限（2026-08-27） | 用户提供；本地访问核验 |
 | 君の公益 | [君の公益](https://muyuan.do/) | 本次未通过 Cloudflare 安全验证；倍率未确认 | 本次访问受限（2026-08-27） | [站长近况帖](https://linux.do/t/topic/1811633)；本地访问核验 |
 | IKunCode | [IKunCode](https://api.ikuncode.cc/register) | 页面提示当前地区不可用；倍率未确认 | 当前地区不可用（2026-08-27） | 本地访问核验 |
-| Loop.Ai | [Loop.Ai](https://vibeloop.cc/register) | 已确认存在 OpenAI Chat Completions / Responses、Anthropic Messages 与 Gemini 风格入口；官网未公示单价与倍率，`/api/pricing` 返回 404 | 注册页可访问（2026-12-03） | [Issue #64](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/64)；[官网](https://vibeloop.cc/) |
 | Redapi | [Redapi](https://redapi.vip/register) | Anthropic 与 OpenAI 双协议，宣称注册送 $5 站内余额；官网未提供可公开读取的价格接口 | 注册页可访问（2026-12-03） | [Issue #63](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/63)；[官网](https://redapi.vip/) |
 | MartLLM（原 UberLLM） | [MartLLM](https://martllm.com/signup) | 模型市场，宣称 570 多个文本、图像、视频、音乐与语音模型，提供 OpenAI 兼容与 Anthropic 原生入口；$5 起充，银行卡与 PayPal 另收 5.5% + $0.50；官网未提供可公开读取的价格接口 | 注册页可访问（2026-12-03）；uberllm.dev 已跳转 martllm.com | [Issue #57](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/57)；[官网](https://martllm.com/) |
 

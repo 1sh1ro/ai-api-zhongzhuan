@@ -44,6 +44,10 @@
     "plusapi::codex-gpt-1::gpt-6.1-sol",
     "plusapi::kiro-claude-1::claude-sonnet-5-5",
     "zeroshell::stable::gpt-6.1-sol",
-    "zeroshell::stable::claude-sonnet-5-5"
+    "zeroshell::stable::claude-sonnet-5-5",
+    "loopai::gpt-pro-main::gpt-6.1-sol",
+    "loopai::claude-ccmax::claude-sonnet-5-5",
+    "loopai::grok-ultra::grok-4.6",
+    "loopai::gemini-ultra::gemini-3.8-flash"
   ]
 }
