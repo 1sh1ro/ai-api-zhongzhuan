@@ -23,6 +23,27 @@
     "yangwang::glm::glm-5.3",
     "yangwang::deepseek::deepseek-v4.1-flash",
     "aike-api::doubao::doubao-pro",
-    "horizon-api::guomo-wool::deepseek-v4.1-flash"
+    "horizon-api::guomo-wool::deepseek-v4.1-flash",
+    "dx-api::gpt-welfare::gpt-6.1-sol",
+    "dx-api::claude-kiro-gaohuan::claude-sonnet-5-5",
+    "yomiapi::gpt-tehui::gpt-6.1-sol",
+    "yomiapi::claude-aws::claude-sonnet-5-5",
+    "otterapi::plus-welfare::gpt-6.1-sol",
+    "otterapi::cc-kiro::claude-sonnet-5-5",
+    "huanvel::gpt-recharge::gpt-6.1-sol",
+    "huanvel::claude-recharge::claude-sonnet-5-5",
+    "huanvel::grok::grok-4.6",
+    "beiluoxi::gpt-pricewar::gpt-6.1-sol",
+    "beiluoxi::claude-kiro::claude-sonnet-5-5",
+    "r8api::gpt-sale::gpt-6.1-sol",
+    "r8api::claude-sale::claude-sonnet-5-5",
+    "11book::codex::gpt-6.1-sol",
+    "11book::claudecode::claude-sonnet-5-5",
+    "apiniuma::codex-gpt-1::gpt-6.1-sol",
+    "apiniuma::kiro-claude-1::claude-sonnet-5-5",
+    "plusapi::codex-gpt-1::gpt-6.1-sol",
+    "plusapi::kiro-claude-1::claude-sonnet-5-5",
+    "zeroshell::stable::gpt-6.1-sol",
+    "zeroshell::stable::claude-sonnet-5-5"
   ]
 }
