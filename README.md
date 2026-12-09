@@ -56,7 +56,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | 站点 | 入口 | 分组/倍率 | 状态与来源 |
 | --- | --- | --- | --- |
 | AIZZZ | [AIZZZ](https://api.aizzz.xyz/sign-up?aff=zAnM) | GPT 扶贫 0.01x；GPT 狂欢 0.05x；Codex 福利 0.06x；GPT Terra/GPT 特价 0.09x；GPT 生图专用 0.135x；GPT luna/PLUS 0.2x；GPT PRO 0.25x；企业稳定 0.35x；OpenAI 官Key 3.5x | 登录后可见；[模型广场](https://api.aizzz.xyz/pricing) |
-| znbcode | [znbcode](https://znbcode.com/register?aff=NAV-1SH1RO) | `znb-gpt-特惠` 0.09x、`znb-gpt-plus-不降智` 0.2x、`znb-gpt-pro-不降智` 0.3x、`znb-gpt-满血官key` 0.5x；参考价为美元官方价、充值 ¥1 = $1，按汇率 6.70 折算约 0.013x / 0.030x / 0.045x / 0.075x（`gpt-5.6-luna` 参考价标人民币，不折算） | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
+| znbcode | [znbcode](https://znbcode.com/register?aff=5QT5Y74LCPFN) | `znb-gpt-特惠` 0.09x、`znb-gpt-plus-不降智` 0.2x、`znb-gpt-pro-不降智` 0.3x、`znb-gpt-满血官key` 0.5x；参考价为美元官方价、充值 ¥1 = $1，按汇率 6.70 折算约 0.013x / 0.030x / 0.045x / 0.075x（`gpt-5.6-luna` 参考价标人民币，不折算） | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
 | RelayCore | [RelayCore](https://relaycore.cn/register?aff=4YHY9CYXQSGH) | `GPT \| 福利` 分组页面标注 x0.05；`gpt-6-sol` / `gpt-6.1-sol` / `gpt-6-astra` / `gpt-5.6-terra` / `gpt-6.1-terra` 最终价按官方价复算约 0.05x；`gpt-5.6-sol` 基础价 $5 / $30 高于官方 $4 / $20，复算约 0.066x | 官网与模型广场可访问（2026-11-03）；[模型广场](https://relaycore.cn/model-market)；[Issue #19](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/19) |
 | Key智API | [Key智API](https://aitokey.top/register?aff=572GKPJ8SWDX) | 运营方给出的 GPT 参考倍率 0.055x（指定分组的站内参考值，未按官方价折算）；模型广场需登录，实际以站内展示为准 | 注册页可访问（2026-11-04）；[Issue #31](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/31)；[Issue #41](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/41) |
 | 杨的中转小站 | [杨的中转小站](https://ai.yangwang.name/dashboard) | GPT luna 0.02x；ChatGPT Plus 福利 0.03x；PRO 0.15x | Issue 自述与用户截图；[Issue #4](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/4) |
@@ -83,7 +83,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 
 | 站点 | 入口 | 分组/倍率 | 状态与来源 |
 | --- | --- | --- | --- |
-| znbcode | [znbcode](https://znbcode.com/register?aff=NAV-1SH1RO) | `znb-cc-kiro` 0.4x、`znb-cc-max-满血` 1.3x、`znb-cc-max-正价20` 1.8x；参考价为美元官方价、充值 ¥1 = $1，按汇率 6.70 折算约 0.060x / 0.19x / 0.27x | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
+| znbcode | [znbcode](https://znbcode.com/register?aff=5QT5Y74LCPFN) | `znb-cc-kiro` 0.4x、`znb-cc-max-满血` 1.3x、`znb-cc-max-正价20` 1.8x；参考价为美元官方价、充值 ¥1 = $1，按汇率 6.70 折算约 0.060x / 0.19x / 0.27x | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
 | API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | `claude-opus-4-8` / `claude-opus-5`、`claude-opus-5-5`、`claude-sonnet-5` / `5-5` / `4-6` 输入/输出约 0.0747x；`claude-fable-5` / `5-1` 约 0.2541x；缓存另见明细。CC 分组 0.5x / 1.7x / 2.4x 是站内口径 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | KaiGPT | [KaiGPT](https://gptzzz.ai/register) | Claude 主流模型 0.1x（官网按官方价 10% 计费） | 官网说明；具体模型与账户分组以[模型广场](https://gptzzz.ai/model-plaza)为准 |
 | APIKEY.FUN | [APIKEY.FUN](https://apikey.fun/register?aff=GLVRZSHR5MKQ) | `Claude Plus（精品）` 约 0.11x（页面 0.8x，约 1.1 折）；`Claude Max（仅限CC）` 约 0.29x（页面 2x，约 2.9 折）；`Claude Max（外接版）` 约 0.31x（页面 2.2x，约 3.1 折）；Claude 官渠约 0.71x（页面 5x，约 7.1 折） | [价格页](https://apikey.fun/pricing)；[公开分组数据](https://apikey.fun/api/v1/pricing/groups) |
