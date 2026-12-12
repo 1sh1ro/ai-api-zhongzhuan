@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "2026-12-03",
+  "lastVerified": "2026-12-13",
   "sites": [
     {
       "id": "api-nebula",
@@ -898,6 +898,136 @@
       "sources": [
         {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/57"},
         {"type": "official-website", "url": "https://martllm.com/"}
+      ]
+    },
+    {
+      "id": "impact-relay",
+      "name": "Impact Relay",
+      "homepage": "https://impact-relay.com/",
+      "registrationUrl": "https://impact-relay.com/sign-up",
+      "tags": ["api-gateway", "gpt", "claude", "gemini", "grok", "image-workbench", "api-relay"],
+      "summary": "运营方自荐；同一个 Key 支持 OpenAI、Anthropic 与 Gemini 三种协议，公开模型列表 49 个；美元预充值按量计费，只有 default 一个分组、无订阅。公开价格接口（2026-12-07）列出：GPT-6.1 Sol $0.10 / $0.50、GPT-6 Astra $0.50 / $2.50、Claude Opus 5.5 $0.40 / $2.00、Claude Sonnet 5.5 $0.20 / $1.00、Gemini 3.8 Flash $0.08 / $0.40、Grok 4.7 $0.10 / $0.30 每百万 Token；模型列表中有 7 个价格为 0 的免费模型（如 qwen3.8-27b-free），高峰期可能返回 503/529。支付支持银行卡、SBP 与加密货币，不支持支付宝和微信；余额不过期，充值 $50 / $150 / $250 以上分别赠送 5% / 10% / 15%。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/84"},
+        {"type": "public-pricing-api", "url": "https://impact-relay.com/api/pricing"},
+        {"type": "official-website", "url": "https://impact-relay.com/"}
+      ]
+    },
+    {
+      "id": "brocoding",
+      "name": "Brocoding",
+      "homepage": "https://brocod.ing/",
+      "registrationUrl": "https://brocod.ing/",
+      "tags": ["api-gateway", "gpt", "claude", "gemini", "grok", "image-workbench", "api-relay"],
+      "summary": "运营方提交；OpenAI 兼容 https://brocod.ing/v1，Anthropic 原生接口为 https://brocod.ing，可接 Claude Code、Codex、Cursor、Cline；公开 /api/pricing 可读逐模型单价，首页按美元列出本站价与官方价对照（2026-12-13）：Claude Opus 5.5 $0.58 / $2.76、Claude Sonnet 5.5 $0.19 / $1.36、Claude Fable 5.2 $0.94 / $4.61（官方 $8 / $40）、DeepSeek V4.1 Flash $0.019 / $0.111 每百万 Token。支付宝、微信与 USDT 可充值，价格随上游调整。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/77"},
+        {"type": "public-pricing-api", "url": "https://brocod.ing/api/pricing"},
+        {"type": "official-website", "url": "https://brocod.ing/"}
+      ]
+    },
+    {
+      "id": "t7-api",
+      "name": "T7 API",
+      "homepage": "https://t7api.com/",
+      "registrationUrl": "https://t7api.com/sign-up",
+      "tags": ["claude", "api-relay"],
+      "summary": "站长提交；面向 Claude Code 的第三方 Claude 中转，支持 Anthropic Messages，另有 OpenAI 兼容接口但不提供 GPT 模型；公开价目列 claude-opus-5-5、claude-sonnet-5-5、claude-haiku-5-5、claude-fable-5-2。人民币 ¥1 到账站内 $1 额度，默认分组按官方美元价 × 1.4 扣额度：Sonnet 5.5 实付输入 ¥2.80、输出 ¥14、缓存读取 ¥0.14 每百万 Token，约官方价 0.21x。无注册赠送额度，开放邮箱注册（2026-11-20 核对）。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/59"},
+        {"type": "public-pricing-api", "url": "https://t7api.com/api/pricing"},
+        {"type": "official-website", "url": "https://t7api.com/"}
+      ]
+    },
+    {
+      "id": "interflow-api",
+      "name": "合流 API",
+      "homepage": "https://interflow.lumemodo.com/",
+      "registrationUrl": "https://interflow.lumemodo.com/register",
+      "tags": ["claude", "api-relay"],
+      "summary": "推荐人提交；Anthropic Messages 接口，只支持 Claude Code 终端版，其他客户端返回 403，没有 OpenAI 格式接口。官网公开列 7 个 Claude 型号（Fable 5.2 / Fable 5、Opus 5.5、Opus 4.8、Sonnet 4.6、Haiku 4.5 / 5.5），全线官方牌价 1 折：Opus 5.5 输入 $0.40、输出 $2.00 每百万 Token；邮箱注册送 $1 中继体验额度（限 Claude 调用），人民币充值按实时汇率，微信和支付宝可付。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/88"},
+        {"type": "official-website", "url": "https://interflow.lumemodo.com/"}
+      ]
+    },
+    {
+      "id": "totoapi",
+      "name": "ToToAPI",
+      "homepage": "https://totoapi.cc/",
+      "registrationUrl": "https://totoapi.cc/register",
+      "tags": ["gpt", "codex", "api-relay"],
+      "summary": "站长自荐；只做 Codex / OpenAI 系列，分组倍率特惠 0.055x、稳定 0.092x、企业 0.12x，代表型号 gpt-6-astra、gpt-6.2-sol、gpt-6.1-sol、gpt-6-sol；注册送 $0.5 体验额度，支付宝和微信充值，缓存写入免费；超过 272K 上下文时输入缓存读取双倍、输出 1.5 倍。模型广场 https://totoapi.cc/model-plaza，Base URL https://totoapi.cc/v1。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/90"},
+        {"type": "official-website", "url": "https://totoapi.cc/"}
+      ]
+    },
+    {
+      "id": "kunavo",
+      "name": "Kunavo",
+      "homepage": "https://kunavo.com/zh",
+      "registrationUrl": "https://kunavo.com/zh/app/signup",
+      "tags": ["api-gateway", "gpt", "claude", "image-workbench", "api-relay"],
+      "summary": "运营者提交；OpenAI 兼容网关，支持 Chat Completions、Responses 与 Anthropic Messages，公开 llms.txt 列出型号与端点。预付余额 $10 起充，按分模型单价计费：Claude Sonnet 5.5 输入 $1.40、输出 $7.00 每百万 Token（约官方价 0.7x），缓存单列，未提供全站统一倍率。注册支持 Google 登录与工作邮箱登录链接，无邀请码。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/92"},
+        {"type": "official-website", "url": "https://kunavo.com/zh"}
+      ]
+    },
+    {
+      "id": "apitokens-market",
+      "name": "APITokens Market",
+      "homepage": "https://v1.apitokens.market/",
+      "registrationUrl": "https://v1.apitokens.market/",
+      "tags": ["api-gateway", "gpt", "grok", "domestic-model", "image-workbench", "api-relay"],
+      "summary": "运营方提交；New-API 多通道架构，OpenAI 兼容接口，公开 /api/pricing 列出 80 多个模型（GPT、Groq、Mistral、Perplexity、DeepSeek、Qwen 等），主打分组倍率默认 0.35x、VIP 0.25x、B2B 号池 0.20x；Crypto / USDT 充值，额度不过期；免费实测 Key 需联系运营方。",
+      "status": "manual-verification-required",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/93"},
+        {"type": "public-pricing-api", "url": "https://v1.apitokens.market/api/pricing"}
+      ]
+    },
+    {
+      "id": "menghuan-ai",
+      "name": "梦幻AI",
+      "homepage": "https://menghuan.si/",
+      "registrationUrl": "https://menghuan.si/",
+      "tags": ["api-gateway", "gpt", "claude", "gemini", "grok", "domestic-model", "image-workbench", "api-relay"],
+      "summary": "运营团队提交；OpenAI 兼容聚合平台，公开 model-plaza 接口列分组与逐模型价格，覆盖 GPT、Claude、Gemini、Grok、DeepSeek、通义千问、GLM、Kimi、MiniMax、豆包 Seed、小米 MiMo、腾讯混元等，另有 GPT Image、Gemini 图像和 Grok Imagine；充值 1:1，可开企业发票，充值不支持退款。",
+      "status": "manual-verification-required",
+      "verifiedAt": "2026-12-13",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/87"},
+        {"type": "public-pricing-api", "url": "https://menghuan.si/api/v1/model-plaza"},
+        {"type": "official-website", "url": "https://menghuan.si/"}
+      ]
+    },
+    {
+      "id": "3dp-tokenhub",
+      "name": "3DP TokenHub",
+      "homepage": "https://token.3dpclub.com/",
+      "registrationUrl": "https://token.3dpclub.com/panel/login",
+      "tags": ["api-gateway", "gpt", "claude", "gemini", "kimi", "glm", "deepseek", "domestic-model", "api-relay"],
+      "summary": "运营方提交；OpenAI 与 Anthropic 兼容，一个 Key 通用，主做国产旗舰（Kimi K3 / K3.1 Pro、Qwen3.8 / Qwen4 Max、GLM-5.x、DeepSeek V4 / V4.1、MiniMax M4），也提供 GPT、Claude、Gemini；公开定价页与 /v1/models 列出 52 个模型。国产旗舰约官方价 0.2–0.4 倍（Kimi K3 $0.90 / $4.50、GLM-5.4 $0.42 / $1.32、Qwen3.8 Max $0.60 / $1.80 每百万 Token），GPT 约 0.09 倍、Claude 约 0.2 倍、Gemini 约 0.25 倍；$1 起充，微信、支付宝、USDT 可付，未消费余额可退。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-07",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/82"},
+        {"type": "official-website", "url": "https://token.3dpclub.com/"}
       ]
     }
   ]
