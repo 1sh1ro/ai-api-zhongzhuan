@@ -10,11 +10,12 @@ import {
   formatMultiplier,
   formatDiscount,
   FAMILY_LABELS,
+  officialCny,
 } from "../assets/pricing.js";
 import { scoreStation, buildModelPercentiles } from "../assets/scoring.js";
 import { shanghaiDate } from "./fetch-popularity.mjs";
 import { loadRegistrationRecords, registrationsForMonth, latestRegistrationBySite } from "./registrations.mjs";
-import { buildPopularPage, buildTopicPages } from "./seo-builders.mjs";
+import { buildPopularPage, buildTopicPages, buildSkillPage } from "./seo-builders.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJSON = (relative) => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
@@ -49,6 +50,70 @@ const percentiles = buildModelPercentiles(rows);
 const stationScores = new Map(
   sites.map((site) => [site.id, scoreStation(site, rows.filter((row) => row.stationId === site.id), modelById, LASTMOD, percentiles)]),
 );
+
+/* ---------- 机器可读选站数据（skill 与外部工具使用） ---------- */
+function writeFinderData() {
+  const round2 = (value) => (value == null ? null : Math.round(value * 100) / 100);
+  const stationList = sites.map((site) => {
+    const score = stationScores.get(site.id);
+    return {
+      id: site.id,
+      name: site.name,
+      homepage: site.homepage,
+      registrationUrl: site.registrationUrl,
+      status: site.status,
+      tags: site.tags || [],
+      verifiedAt: site.verifiedAt,
+      score: score ? score.total : null,
+      grade: score ? score.grade : null,
+      affiliate: hasAffLink(site),
+    };
+  });
+  const modelList = models.map((model) => {
+    const official = officialCny(model, config.fxCnyPerUsd);
+    return {
+      id: model.id,
+      name: model.displayName,
+      family: model.family,
+      officialInputCny: official ? round2(official.input) : null,
+      officialOutputCny: official ? round2(official.output) : null,
+    };
+  });
+  const offerList = rows
+    .filter((row) => row.effectiveBlended != null)
+    .map((row) => {
+      const model = modelById.get(row.modelId);
+      const risk = groupRisk(row.groupName, row.note);
+      return {
+        stationId: row.stationId,
+        modelId: row.modelId,
+        modelName: model ? model.displayName : row.modelDisplay,
+        family: model ? model.family : null,
+        group: row.groupName,
+        ratio: row.effectiveBlended,
+        inputCny: row.inputCny,
+        outputCny: row.outputCny,
+        basis: row.basis,
+        modelBasis: row.modelBasis,
+        comparable: row.comparable,
+        verifiedAt: row.verifiedAt,
+        risk: risk ? { level: risk.level, label: risk.label } : null,
+        note: row.note ? row.note.slice(0, 200) : "",
+      };
+    })
+    .sort((a, b) => a.ratio - b.ratio);
+  const payload = {
+    schemaVersion: 1,
+    builtAt: LASTMOD,
+    source: `${BASE}/`,
+    description: "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
+    counts: { stations: stationList.length, models: modelList.length, offers: offerList.length },
+    stations: stationList,
+    models: modelList,
+    offers: offerList,
+  };
+  fs.writeFileSync(path.join(root, "data/finder.json"), `${JSON.stringify(payload, null, 2)}\n`);
+}
 
 function bestStationRowsForModel(modelId) {
   const byStation = new Map();
@@ -231,6 +296,7 @@ function riskBadge(groupName, note) {
 
 function hasAffLink(site) {
   if (!site) return false;
+  if (site.affiliate === true) return true;
   for (const value of [site.homepage, site.registrationUrl]) {
     if (!value) continue;
     try {
@@ -270,7 +336,7 @@ ${body}
           <span>AI API 比价雷达 · RELAY PRICE RADAR</span>
           <p class="disclosure">部分注册链接带有推广参数，已在对应站点页标明。排序与综合评分不按推广收益计算。本站只整理公开信息，不运营、不担保任何第三方中转服务。</p>
         </div>
-        <span>数据构建 ${esc(BUILD)} · 最后更新 ${esc(LASTMOD)} · <a href="${prefix}llms.txt">llms.txt</a></span>
+        <span>数据构建 ${esc(BUILD)} · 最后更新 ${esc(LASTMOD)} · <a href="${prefix}skill/">选站技能</a> · <a href="${prefix}llms.txt">llms.txt</a></span>
       </footer>
     </div>
     <script src="${prefix}assets/score-tip.js?v=${esc(BUILD)}" defer></script>
@@ -693,6 +759,7 @@ function writeLlmsFiles() {
 - 常见问题：${BASE}/faq.html
 - 完整机器可读摘要：${BASE}/llms-full.txt
 - 原始数据：${BASE}/data/sites.json 、 ${BASE}/data/offers.json 、 ${BASE}/data/models.json
+- 选站技能：npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder（读取 ${BASE}/data/finder.json，说明见 ${BASE}/skill/）
 - 源代码：https://github.com/1sh1ro/ai-api-zhongzhuan
 
 ## 当前规模
@@ -775,6 +842,7 @@ const urls = [
   ...familyPages.map((page) => ({ loc: page.loc, priority: "0.7", freq: "daily" })),
   { loc: `${BASE}/method.html`, priority: "0.5", freq: "monthly" },
   { loc: `${BASE}/faq.html`, priority: "0.6", freq: "monthly" },
+  { loc: `${BASE}/skill/`, priority: "0.6", freq: "monthly" },
   { loc: `${BASE}/changelog.html`, priority: "0.4", freq: "weekly" },
   ...sites.map((site) => ({ loc: `${BASE}/stations/${site.id}.html`, priority: "0.6", freq: "daily" })),
   ...models.map((model) => ({ loc: `${BASE}/models/${modelSlug(model.id)}.html`, priority: "0.7", freq: "daily" })),
@@ -991,6 +1059,8 @@ const seoCtx = {
 };
 buildPopularPage(seoCtx);
 buildTopicPages(seoCtx);
+buildSkillPage(seoCtx);
+writeFinderData();
 writeLlmsFiles();
 
 console.log(`generated ${sites.length} station pages, ${models.filter((model) => model.official).length} model pages, sitemap with ${urls.length} urls, registration records ${registrationRecords.length} (${registrationMonth})`);

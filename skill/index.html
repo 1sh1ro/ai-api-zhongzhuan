@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f5" />
+    <title>中转站选择技能：让 AI 按需求找中转站 · AI API 比价雷达</title>
+    <meta name="description" content="安装 relay-finder 技能后，用一句话描述模型、预算和风险偏好，AI 读取本站公开报价数据给出中转站候选与核验日期。" />
+    <link rel="canonical" href="https://ai.xulas.fun/skill/" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="alternate" type="text/plain" href="https://ai.xulas.fun/llms.txt" title="LLM digest" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="AI API 比价雷达" />
+    <meta property="og:title" content="中转站选择技能：让 AI 按需求找中转站 · AI API 比价雷达" />
+    <meta property="og:description" content="安装 relay-finder 技能后，用一句话描述模型、预算和风险偏好，AI 读取本站公开报价数据给出中转站候选与核验日期。" />
+    <meta property="og:url" content="https://ai.xulas.fun/skill/" />
+    <meta property="og:image" content="https://ai.xulas.fun/assets/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="中转站选择技能：让 AI 按需求找中转站 · AI API 比价雷达" />
+    <meta name="twitter:description" content="安装 relay-finder 技能后，用一句话描述模型、预算和风险偏好，AI 读取本站公开报价数据给出中转站候选与核验日期。" />
+    <meta name="twitter:image" content="https://ai.xulas.fun/assets/og-cover.png" />
+    <link rel="stylesheet" href="../styles.css?v=2026-12-13b" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"中转站选择技能","url":"https://ai.xulas.fun/skill/","dateModified":"2026-12-13","description":"用一句话描述需求，让 AI 从本站报价数据里筛选中转站。"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ai.xulas.fun/"},{"@type":"ListItem","position":2,"name":"选站技能","item":"https://ai.xulas.fun/skill/"}]}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="../index.html" aria-label="AI API 比价雷达首页">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text"><strong>AI API 比价雷达</strong><small>RELAY PRICE RADAR</small></span>
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="打开菜单"><span></span></label>
+        <nav class="topnav" aria-label="主导航">
+          <a href="../index.html">价格榜</a>
+          <a href="../popular/index.html">人气榜</a>
+          <a href="../stations/index.html">站点</a>
+          <a href="../models/index.html">模型</a>
+          <a href="../guides/index.html">指南</a>
+          <a href="../method.html">方法</a>
+          <a href="../faq.html">常见问题</a>
+          <a href="https://github.com/1sh1ro/ai-api-zhongzhuan" target="_blank" rel="noreferrer noopener">GitHub ↗</a>
+        </nav>
+      </header>
+      <main id="main">
+        <nav class="crumbs" aria-label="面包屑"><a href="../index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">选站技能</span></nav>
+        <section class="hero">
+          <p class="eyebrow">SKILL</p>
+          <h1>让 AI 按你的需求选<em>中转站</em></h1>
+          <p class="lede">装一个技能，之后直接说“我要用 Claude Code 写代码，预算 50 元”，AI 会读取本站的报价数据，按模型、倍率和风险偏好给出候选，并标出核验日期。</p>
+          <p><a class="button button-primary" href="https://github.com/1sh1ro/ai-api-zhongzhuan/tree/main/skills/relay-finder" target="_blank" rel="noopener">查看技能源码 ↗</a></p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">INSTALL</p><h2>一句话安装</h2></div>
+          <p class="panel-desc">需要 Node.js 18 以上；支持 Claude Code、Codex、Cursor 等能读取 skills 的客户端。</p></div>
+          <pre style="overflow-x:auto;padding:12px 14px;background:#0f172a;color:#e2e8f0;border-radius:10px;font-size:14px"><code id="install-command">npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder</code></pre>
+          <p><button class="button" type="button" id="copy-install" data-copy="npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder">复制安装命令</button></p>
+          <p class="table-note">也可以把这句话直接发给 AI：“安装技能 npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder”。</p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">USAGE</p><h2>安装后怎么问</h2></div>
+          <p class="panel-desc">把需求说清楚就行，模型、预算、支付方式、是否接受逆向分组可以分开说。</p></div>
+          <ul>
+            <li>我主要用 Claude Code 写代码，预算每月 50 元，帮我找 3 个便宜的中转站。</li>
+            <li>有没有支持支付宝、能生图、综合倍率低于 0.2 的中转站？</li>
+            <li>给 Codex 找个便宜稳定的站，不要 Kiro、逆向或号池分组。</li>
+          </ul>
+          <p>技能会先用 <code>--family</code> 或 <code>--model</code> 过滤，再按综合倍率排序，默认只展示口径统一的报价，并把 Kiro、逆向、号池、CC Max 这些风险标记单独标出来。</p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">DATA</p><h2>它读的是什么数据</h2></div>
+          <p class="panel-desc">技能不调用任何模型接口，只读取本站构建时生成的公开数据文件。</p></div>
+          <p>数据文件：<a href="../data/finder.json">data/finder.json</a>，包含站点、模型和已经折算好的综合倍率，构建日期 2026-12-13。报价来源、核验日期和计算口径见 <a href="../method.html">方法与评分规则</a>。</p>
+          <p>数据里暂时没有支付方式和协议字段，技能会提示到站点页确认，不会替站点编造。推荐结果不按推广收益排序，带推广参数的入口在站点页单独标注。</p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">LIMITS</p><h2>边界</h2></div></div>
+          <p>本站不做真实 API 调用验真，报价会过期，正式业务请以站点实时价格和条款为准。技能只负责筛选和解释，不保证任何第三方服务的稳定性。</p>
+        </section>
+        <script>
+          (function () {
+            var button = document.getElementById("copy-install");
+            if (!button) return;
+            button.addEventListener("click", function () {
+              var command = button.getAttribute("data-copy") || "";
+              var done = function () {
+                button.textContent = "已复制";
+                setTimeout(function () { button.textContent = "复制安装命令"; }, 2000);
+              };
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(command).then(done, done);
+              } else {
+                var area = document.createElement("textarea");
+                area.value = command;
+                document.body.appendChild(area);
+                area.select();
+                try { document.execCommand("copy"); } catch (error) { /* 忽略复制失败 */ }
+                document.body.removeChild(area);
+                done();
+              }
+            });
+          })();
+        </script>
+      </main>
+      <footer class="footer">
+        <div class="footer-meta">
+          <span>AI API 比价雷达 · RELAY PRICE RADAR</span>
+          <p class="disclosure">部分注册链接带有推广参数，已在对应站点页标明。排序与综合评分不按推广收益计算。本站只整理公开信息，不运营、不担保任何第三方中转服务。</p>
+        </div>
+        <span>数据构建 2026-12-13b · 最后更新 2026-12-13 · <a href="../skill/">选站技能</a> · <a href="../llms.txt">llms.txt</a></span>
+      </footer>
+    </div>
+    <script src="../assets/score-tip.js?v=2026-12-13b" defer></script>
+    <script type="module" src="../assets/popularity.js?v=2026-12-13b"></script>
+  </body>
+</html>

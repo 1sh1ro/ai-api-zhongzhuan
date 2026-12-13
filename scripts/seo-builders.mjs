@@ -333,3 +333,87 @@ ${generated
 
   return generated;
 }
+
+export function buildSkillPage(ctx) {
+  const { root, BASE, LASTMOD, shell, esc } = ctx;
+  const install = "npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder";
+  const prompts = [
+    "我主要用 Claude Code 写代码，预算每月 50 元，帮我找 3 个便宜的中转站。",
+    "有没有支持支付宝、能生图、综合倍率低于 0.2 的中转站？",
+    "给 Codex 找个便宜稳定的站，不要 Kiro、逆向或号池分组。",
+  ];
+
+  const body = `        <section class="hero">
+          <p class="eyebrow">SKILL</p>
+          <h1>让 AI 按你的需求选<em>中转站</em></h1>
+          <p class="lede">装一个技能，之后直接说“我要用 Claude Code 写代码，预算 50 元”，AI 会读取本站的报价数据，按模型、倍率和风险偏好给出候选，并标出核验日期。</p>
+          <p><a class="button button-primary" href="https://github.com/1sh1ro/ai-api-zhongzhuan/tree/main/skills/relay-finder" target="_blank" rel="noopener">查看技能源码 ↗</a></p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">INSTALL</p><h2>一句话安装</h2></div>
+          <p class="panel-desc">需要 Node.js 18 以上；支持 Claude Code、Codex、Cursor 等能读取 skills 的客户端。</p></div>
+          <pre style="overflow-x:auto;padding:12px 14px;background:#0f172a;color:#e2e8f0;border-radius:10px;font-size:14px"><code id="install-command">${esc(install)}</code></pre>
+          <p><button class="button" type="button" id="copy-install" data-copy="${esc(install)}">复制安装命令</button></p>
+          <p class="table-note">也可以把这句话直接发给 AI：“安装技能 ${esc(install)}”。</p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">USAGE</p><h2>安装后怎么问</h2></div>
+          <p class="panel-desc">把需求说清楚就行，模型、预算、支付方式、是否接受逆向分组可以分开说。</p></div>
+          <ul>
+${prompts.map((prompt) => `            <li>${esc(prompt)}</li>`).join("\n")}
+          </ul>
+          <p>技能会先用 <code>--family</code> 或 <code>--model</code> 过滤，再按综合倍率排序，默认只展示口径统一的报价，并把 Kiro、逆向、号池、CC Max 这些风险标记单独标出来。</p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">DATA</p><h2>它读的是什么数据</h2></div>
+          <p class="panel-desc">技能不调用任何模型接口，只读取本站构建时生成的公开数据文件。</p></div>
+          <p>数据文件：<a href="../data/finder.json">data/finder.json</a>，包含站点、模型和已经折算好的综合倍率，构建日期 ${esc(LASTMOD)}。报价来源、核验日期和计算口径见 <a href="../method.html">方法与评分规则</a>。</p>
+          <p>数据里暂时没有支付方式和协议字段，技能会提示到站点页确认，不会替站点编造。推荐结果不按推广收益排序，带推广参数的入口在站点页单独标注。</p>
+        </section>
+        <section class="panel">
+          <div class="panel-head"><div><p class="kicker">LIMITS</p><h2>边界</h2></div></div>
+          <p>本站不做真实 API 调用验真，报价会过期，正式业务请以站点实时价格和条款为准。技能只负责筛选和解释，不保证任何第三方服务的稳定性。</p>
+        </section>
+        <script>
+          (function () {
+            var button = document.getElementById("copy-install");
+            if (!button) return;
+            button.addEventListener("click", function () {
+              var command = button.getAttribute("data-copy") || "";
+              var done = function () {
+                button.textContent = "已复制";
+                setTimeout(function () { button.textContent = "复制安装命令"; }, 2000);
+              };
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(command).then(done, done);
+              } else {
+                var area = document.createElement("textarea");
+                area.value = command;
+                document.body.appendChild(area);
+                area.select();
+                try { document.execCommand("copy"); } catch (error) { /* 忽略复制失败 */ }
+                document.body.removeChild(area);
+                done();
+              }
+            });
+          })();
+        </script>`;
+
+  fs.mkdirSync(path.join(root, "skill"), { recursive: true });
+  fs.writeFileSync(
+    path.join(root, "skill/index.html"),
+    shell({
+      title: "中转站选择技能：让 AI 按需求找中转站 · AI API 比价雷达",
+      description: "安装 relay-finder 技能后，用一句话描述模型、预算和风险偏好，AI 读取本站公开报价数据给出中转站候选与核验日期。",
+      canonical: `${BASE}/skill/`,
+      body,
+      jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "中转站选择技能", url: `${BASE}/skill/`, dateModified: LASTMOD, description: "用一句话描述需求，让 AI 从本站报价数据里筛选中转站。" },
+      prefix: "../",
+      breadcrumbs: [
+        { name: "首页", href: "../index.html", url: `${BASE}/` },
+        { name: "选站技能", href: "./index.html", url: `${BASE}/skill/` },
+      ],
+    }),
+  );
+}
+

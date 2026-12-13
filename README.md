@@ -30,7 +30,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 
 **按能力找**　[多模态模型](#多模态模型) · [综合多模型入口](#综合多模型入口)
 
-**维护与使用**　[倍率待补充](#倍率待补充) · [待恢复/人工核验](#待恢复或待人工核验) · [使用说明](#怎么使用-api-中转站) · [收录原则](#收录原则) · [风险说明](#风险说明) · [ModelRush](#modelrush)
+**维护与使用**　[倍率待补充](#倍率待补充) · [待恢复/人工核验](#待恢复或待人工核验) · [使用说明](#怎么使用-api-中转站) · [AI 选站技能](#用-ai-客户端找中转站) · [收录原则](#收录原则) · [风险说明](#风险说明) · [ModelRush](#modelrush)
 
 > 倍率比较使用各条目注明的口径。API Nebula 按“展示单价 ÷ 同页标注官方价”折算，不再叠乘站内分组倍率；页面标注官方价未向模型厂商独立核验，不能视为已验证的实际扣费。
 
@@ -265,6 +265,24 @@ API Key:  在站点控制台自行创建
 ```
 
 常见客户端包括 Codex、Claude Code、CC Switch、Cherry Studio、OpenCode 和 OpenClaw。不同站点对 `/v1`、Responses API、Claude 原生协议、客户端 User-Agent 和模型名称的要求不同，请优先阅读该站公告，不要用高频测活请求消耗公益资源。可参考 [LINUX DO 公益站入门讨论](https://linux.do/t/topic/2265743)。
+
+## 用 AI 客户端找中转站
+
+仓库带一个 `relay-finder` 技能。装好之后直接说“我主要用 Claude Code，预算每月 50 元”，AI 会读取本站公开报价数据，按模型、综合倍率和风险分组筛选，给出候选、核验日期和注册入口。
+
+一句话安装，需要 Node.js 18 以上：
+
+```bash
+npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder
+```
+
+安装后可以这样问：
+
+- 我主要用 Claude Code 写代码，预算每月 50 元，找 3 个便宜的中转站。
+- 有没有支持支付宝、能生图、综合倍率低于 0.2 的中转站？
+- 给 Codex 找个便宜稳定的站，不要 Kiro、逆向或号池分组。
+
+技能读取 `https://ai.xulas.fun/data/finder.json`，不调用任何模型接口，不按推广收益排序；注册链接带推广参数的会单独标注。完整说明见 [skills/relay-finder/SKILL.md](skills/relay-finder/SKILL.md)，网页介绍见 [ai.xulas.fun/skill/](https://ai.xulas.fun/skill/)。
 
 ## 收录原则
 
