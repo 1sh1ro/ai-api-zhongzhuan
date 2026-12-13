@@ -4,6 +4,8 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 
 想省事可以让 AI 直接找：把 `npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder` 发给支持 skills 的 AI 客户端，之后说一句需求和预算即可，见 [AI 选站技能](#用-ai-客户端找中转站)。
 
+包月订阅和账号类商品（ChatGPT Plus、Claude Pro、成品号、代充、车位）不在中转站数据里，换个方式比价，见 [订阅与账号类比价](#订阅与账号类比价)。
+
 <p align="center"><strong>按模型生态与能力关键词整理，快速找到适合自己的 API 中转入口</strong></p>
 
 <p align="center">
@@ -33,7 +35,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 
 **按能力找**　[多模态模型](#多模态模型) · [综合多模型入口](#综合多模型入口)
 
-**维护与使用**　[倍率待补充](#倍率待补充) · [待恢复/人工核验](#待恢复或待人工核验) · [使用说明](#怎么使用-api-中转站) · [AI 选站技能](#用-ai-客户端找中转站) · [收录原则](#收录原则) · [风险说明](#风险说明) · [ModelRush](#modelrush)
+**维护与使用**　[倍率待补充](#倍率待补充) · [待恢复/人工核验](#待恢复或待人工核验) · [使用说明](#怎么使用-api-中转站) · [AI 选站技能](#用-ai-客户端找中转站) · [订阅与账号类比价](#订阅与账号类比价) · [收录原则](#收录原则) · [风险说明](#风险说明) · [ModelRush](#modelrush)
 
 > 倍率比较使用各条目注明的口径。API Nebula 按“展示单价 ÷ 同页标注官方价”折算，不再叠乘站内分组倍率；页面标注官方价未向模型厂商独立核验，不能视为已验证的实际扣费。
 
@@ -286,6 +288,24 @@ npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder
 - 给 Codex 找个便宜稳定的站，不要 Kiro、逆向或号池分组。
 
 技能读取 `https://ai.xulas.fun/data/finder.json`，不调用任何模型接口，不按推广收益排序；注册链接带推广参数的会单独标注。完整说明见 [skills/relay-finder/SKILL.md](skills/relay-finder/SKILL.md)，网页介绍见 [ai.xulas.fun/skill/](https://ai.xulas.fun/skill/)。
+
+## 订阅与账号类比价
+
+`relay-finder` 比的是按量付费的 API。包月订阅（ChatGPT Plus、Claude Pro、Gemini AI Pro）和账号类商品（成品号、代充、卡密、车位）不在它的数据里，计价方式也不同：官方按地区定价，第三方按交付方式和质保天数定价。
+
+这部分可以用同一作者的 [`cheapest-ai`](https://github.com/1sh1ro/cheapest-ai) 技能。流程是先取官方各地区的名义价与含税费的实际支出做基准，再按档位和质保口径核对第三方报价，输出带观察时间、链接和核验状态的结果。
+
+安装与其他技能一致，把仓库里的 `SKILL.md` 和 `references/` 放到 `.claude/skills/cheapest-ai/`，或让支持 skills 的客户端直接读取该仓库。
+
+可以这样问：
+
+- ChatGPT Plus 哪个区最便宜，实际要付多少钱？
+- Claude Pro 的官方价和第三方渠道差多少？
+- 成品号、代充、拼车三种买法，按单位成本算哪个划算？
+
+示例（2026-12-13 实测，价格随时变化）：ChatGPT Plus 官方菲律宾区 App Store ₱999 约 ¥104/月，代充约 ¥73，双质保 30 天的成品号约 ¥44。成品号的注册邮箱和恢复方式在卖家手上，存在被找回和封禁的风险，不要在上面绑定付款方式或 API Key，也不要和本站中转站的密钥混用。
+
+技能本身不承诺最低价，也不代下单；第三方账号类商品只作为行情记录出现在结果里。
 
 ## 收录原则
 
