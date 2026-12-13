@@ -2,12 +2,15 @@
 
 AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、低价中转与按官方价折算的倍率：[ai.xulas.fun](https://ai.xulas.fun/)
 
+想省事可以让 AI 直接找：把 `npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder` 发给支持 skills 的 AI 客户端，之后说一句需求和预算即可，见 [AI 选站技能](#用-ai-客户端找中转站)。
+
 <p align="center"><strong>按模型生态与能力关键词整理，快速找到适合自己的 API 中转入口</strong></p>
 
 <p align="center">
   <a href="https://1sh1ro.github.io/ai-api-zhongzhuan/"><img alt="浏览网站版" src="https://img.shields.io/badge/website-online-2563eb?style=for-the-badge"></a>
   <a href="https://github.com/1sh1ro/ai-api-zhongzhuan/issues/new"><img alt="提交收录" src="https://img.shields.io/badge/submit-a%20site-16a085?style=for-the-badge"></a>
   <a href="https://github.com/1sh1ro/ai-api-zhongzhuan/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/1sh1ro/ai-api-zhongzhuan?style=for-the-badge"></a>
+  <a href="https://ai.xulas.fun/skill/"><img alt="AI 选站技能 relay-finder" src="https://img.shields.io/badge/skill-relay--finder-6f42c1?style=for-the-badge"></a>
 </p>
 
 > [!TIP]
