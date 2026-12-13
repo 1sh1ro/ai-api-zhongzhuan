@@ -43,7 +43,7 @@ node scripts/find.mjs --station znbcode
 | --- | --- |
 | Claude Code、Claude、写代码 | `--family claude` |
 | Codex、GPT、OpenAI | `--family gpt` |
-| 生图、画图 | `--family image` |
+| 生图、画图 | `--family image`（按次计费，按每次价格排序） |
 | 国产模型、GLM、DeepSeek、Kimi | `--family glm` / `deepseek` / `kimi` |
 | 倍率低于 0.1 | `--max-ratio 0.1` |
 | 不要逆向、不要号池 | `--risk exclude` |
@@ -52,4 +52,5 @@ node scripts/find.mjs --station znbcode
 ## 局限
 
 - 数据来自站点公开价格页、接口与用户提交，没有做真实 API 调用验真。
+- 生图报价按次计费，`--family image` 时按每次价格排序，`--max-ratio` 不适用。
 - 免费额度、支付方式、协议支持尚未结构化，技能不能据此筛选。

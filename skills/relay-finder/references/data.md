@@ -46,7 +46,8 @@
 | `modelId` / `modelName` | 对应 models 的 id 与显示名 |
 | `family` | 模型家族 |
 | `group` | 站内分组名 |
-| `ratio` | 综合倍率，等于站点单价除以官方价；0.1x 表示官方价一折 |
+| `ratio` | 综合倍率，等于站点单价除以官方价；0.1x 表示官方价一折；按次计费的报价没有该字段 |
+| `perRequestCny` | 按次计费的人民币单价，只有生图这类按次报价才有 |
 | `inputCny` / `outputCny` | 折算后的人民币每百万 token 单价，分组只写到系列时为 null |
 | `basis` | `computed_absolute`、`declared`、`converted_ratio` 等折算方式 |
 | `modelBasis` | `stated` 表示报价明确对应这个型号，`assumed` 表示分组覆盖系列 |

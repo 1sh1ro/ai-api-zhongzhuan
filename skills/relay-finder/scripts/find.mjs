@@ -208,7 +208,48 @@ function describeQuery(options) {
   if (options.risk === "exclude") parts.push("已排除风险分组");
   else if (options.risk === "warn") parts.push("风险分组保留并标注");
   if (options.all) parts.push("包含口径未统一的报价");
+  if (options.family === "image") parts.push("按次计费");
   return parts.length ? parts.join("；") : "全部报价";
+}
+
+function isImageQuery(payload, options) {
+  if (options.family === "image") return true;
+  if (!options.model) return false;
+  const query = options.model.toLowerCase();
+  return payload.models.some(
+    (model) => model.family === "image" && (model.id.toLowerCase().includes(query) || String(model.name || "").toLowerCase().includes(query)),
+  );
+}
+
+function selectPerRequest(payload, options) {
+  const scores = new Map(payload.stations.map((station) => [station.id, station.score]));
+  let list = payload.offers.filter((offer) => typeof offer.perRequestCny === "number");
+  if (options.model) {
+    const query = options.model.toLowerCase();
+    list = list.filter(
+      (offer) => offer.modelId.toLowerCase().includes(query) || String(offer.modelName || "").toLowerCase().includes(query),
+    );
+  }
+  if (options.minScore != null) list = list.filter((offer) => (scores.get(offer.stationId) ?? 0) >= options.minScore);
+  if (options.risk === "exclude") list = list.filter((offer) => !offer.risk);
+
+  const best = new Map();
+  for (const offer of list) {
+    const key = `${offer.stationId}::${offer.modelId}`;
+    const current = best.get(key);
+    if (!current || offer.perRequestCny < current.perRequestCny) best.set(key, offer);
+  }
+  return [...best.values()].sort((a, b) => {
+    if (a.perRequestCny !== b.perRequestCny) return a.perRequestCny - b.perRequestCny;
+    return (scores.get(b.stationId) ?? 0) - (scores.get(a.stationId) ?? 0);
+  });
+}
+
+function warnIfStale(payload) {
+  const builtAt = payload.builtAt ? new Date(`${payload.builtAt}T00:00:00+08:00`) : null;
+  if (builtAt && Date.now() - builtAt.getTime() > 45 * 24 * 60 * 60 * 1000) {
+    console.error(`提醒：数据构建于 ${payload.builtAt}，已经超过 45 天，价格可能变化。`);
+  }
 }
 
 function renderMarkdown(payload, options, results) {
@@ -264,6 +305,38 @@ function renderMarkdown(payload, options, results) {
   return lines.join("\n");
 }
 
+function renderPerRequest(payload, options, results) {
+  const stations = stationMap(payload);
+  const lines = [];
+  lines.push(`数据构建 ${payload.builtAt || "未知"}，来源 ${payload.source || DEFAULT_DATA_URL}`);
+  lines.push(`筛选条件：${describeQuery(options)}`);
+  lines.push("");
+  if (results.length === 0) {
+    lines.push("没有符合条件按次计费的报价。可以去掉 --max-ratio，或换一个模型。");
+    return lines.join("\n");
+  }
+  lines.push("| # | 站点 | 模型 | 分组 | 每次价格 | 核验 | 风险 |");
+  lines.push("| --- | --- | --- | --- | --- | --- | --- |");
+  results.forEach((offer, index) => {
+    const station = stations.get(offer.stationId);
+    const name = station ? station.name : offer.stationId;
+    lines.push(
+      `| ${index + 1} | [${name}](${payload.source}stations/${offer.stationId}.html) | ${offer.modelName} | ${offer.group} | ${formatMoney(offer.perRequestCny)}/次 | ${offer.verifiedAt || "—"} | ${offer.risk ? offer.risk.label : "—"} |`,
+    );
+  });
+  lines.push("");
+  lines.push("注册入口（带推广参数的已标注）：");
+  for (const offer of results) {
+    const station = stations.get(offer.stationId);
+    if (!station) continue;
+    const mark = isAffiliate(station) ? "（含推广参数）" : "";
+    lines.push(`- ${station.name}${mark}：${station.registrationUrl}`);
+  }
+  lines.push("");
+  lines.push("按次价格来自站点公开页面或接口，分辨率和分组限制需到站点页确认；本站不做真实调用验真。");
+  return lines.join("\n");
+}
+
 function toJson(payload, options, results) {
   const stations = stationMap(payload);
   return {
@@ -283,6 +356,7 @@ function toJson(payload, options, results) {
         modelId: offer.modelId,
         group: offer.group,
         ratio: offer.ratio,
+        perRequestCny: offer.perRequestCny ?? null,
         inputCnyPer1M: offer.inputCny,
         outputCnyPer1M: offer.outputCny,
         verifiedAt: offer.verifiedAt,
@@ -307,7 +381,14 @@ async function main() {
   if (options.station) {
     const station = payload.stations.find((item) => item.id === options.station || item.name === options.station);
     if (!station) throw new Error(`没有找到站点 ${options.station}`);
-    const offers = payload.offers.filter((offer) => offer.stationId === station.id).sort((a, b) => a.ratio - b.ratio);
+    const offers = payload.offers
+      .filter((offer) => offer.stationId === station.id)
+      .sort((a, b) => {
+        const ratioA = a.ratio == null ? Number.POSITIVE_INFINITY : a.ratio;
+        const ratioB = b.ratio == null ? Number.POSITIVE_INFINITY : b.ratio;
+        if (ratioA !== ratioB) return ratioA - ratioB;
+        return (a.perRequestCny ?? Number.POSITIVE_INFINITY) - (b.perRequestCny ?? Number.POSITIVE_INFINITY);
+      });
     if (options.json) {
       console.log(JSON.stringify({ station, offers }, null, 2));
       return;
@@ -321,11 +402,11 @@ async function main() {
       return;
     }
     console.log("");
-    console.log("| 模型 | 分组 | 综合倍率 | 输入 ¥/M | 输出 ¥/M | 核验 | 风险 |");
-    console.log("| --- | --- | --- | --- | --- | --- | --- |");
+    console.log("| 模型 | 分组 | 综合倍率 | 输入 ¥/M | 输出 ¥/M | 按次 ¥ | 核验 | 风险 |");
+    console.log("| --- | --- | --- | --- | --- | --- | --- | --- |");
     for (const offer of offers) {
       console.log(
-        `| ${offer.modelName} | ${offer.group} | ${formatRatio(offer.ratio)} | ${formatMoney(offer.inputCny)} | ${formatMoney(offer.outputCny)} | ${offer.verifiedAt || "—"} | ${offer.risk ? offer.risk.label : "—"} |`,
+        `| ${offer.modelName} | ${offer.group} | ${formatRatio(offer.ratio)} | ${formatMoney(offer.inputCny)} | ${formatMoney(offer.outputCny)} | ${formatMoney(offer.perRequestCny)} | ${offer.verifiedAt || "—"} | ${offer.risk ? offer.risk.label : "—"} |`,
       );
     }
     return;
@@ -336,16 +417,24 @@ async function main() {
     return;
   }
 
+  if (isImageQuery(payload, options)) {
+    const imageResults = selectPerRequest(payload, options).slice(0, options.limit);
+    if (options.json) {
+      console.log(JSON.stringify(toJson(payload, options, imageResults), null, 2));
+      return;
+    }
+    console.log(renderPerRequest(payload, options, imageResults));
+    warnIfStale(payload);
+    return;
+  }
+
   const results = selectOffers(payload, options).slice(0, options.limit);
   if (options.json) {
     console.log(JSON.stringify(toJson(payload, options, results), null, 2));
     return;
   }
   console.log(renderMarkdown(payload, options, results));
-  const builtAt = payload.builtAt ? new Date(`${payload.builtAt}T00:00:00+08:00`) : null;
-  if (builtAt && Date.now() - builtAt.getTime() > 45 * 24 * 60 * 60 * 1000) {
-    console.error(`提醒：数据构建于 ${payload.builtAt}，已经超过 45 天，价格可能变化。`);
-  }
+  warnIfStale(payload);
 }
 
 main().catch((error) => {

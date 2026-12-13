@@ -80,7 +80,7 @@ function writeFinderData() {
     };
   });
   const offerList = rows
-    .filter((row) => row.effectiveBlended != null)
+    .filter((row) => row.effectiveBlended != null || row.perRequestCny != null)
     .map((row) => {
       const model = modelById.get(row.modelId);
       const risk = groupRisk(row.groupName, row.note);
@@ -91,6 +91,7 @@ function writeFinderData() {
         family: model ? model.family : null,
         group: row.groupName,
         ratio: row.effectiveBlended,
+        perRequestCny: row.perRequestCny ?? null,
         inputCny: row.inputCny,
         outputCny: row.outputCny,
         basis: row.basis,
@@ -101,7 +102,14 @@ function writeFinderData() {
         note: row.note ? row.note.slice(0, 200) : "",
       };
     })
-    .sort((a, b) => a.ratio - b.ratio);
+    .sort((a, b) => {
+      const ratioA = a.ratio == null ? Number.POSITIVE_INFINITY : a.ratio;
+      const ratioB = b.ratio == null ? Number.POSITIVE_INFINITY : b.ratio;
+      if (ratioA !== ratioB) return ratioA - ratioB;
+      const priceA = a.perRequestCny == null ? Number.POSITIVE_INFINITY : a.perRequestCny;
+      const priceB = b.perRequestCny == null ? Number.POSITIVE_INFINITY : b.perRequestCny;
+      return priceA - priceB;
+    });
   const payload = {
     schemaVersion: 1,
     builtAt: LASTMOD,
