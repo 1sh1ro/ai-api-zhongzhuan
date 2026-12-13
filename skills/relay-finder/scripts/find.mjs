@@ -7,6 +7,7 @@ import path from "node:path";
 const DEFAULT_DATA_URL = process.env.RELAY_FINDER_DATA || "https://ai.xulas.fun/data/finder.json";
 const FALLBACK_DATA_URL = "https://raw.githubusercontent.com/1sh1ro/ai-api-zhongzhuan/main/data/finder.json";
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000;
+const CACHE_VERSION = 2;
 
 function parseArgs(argv) {
   const options = {
@@ -122,7 +123,7 @@ async function loadData(options) {
     if (/^https?:\/\//i.test(options.data)) return fetchJson(options.data);
     return JSON.parse(fs.readFileSync(path.resolve(options.data), "utf8"));
   }
-  const cacheFile = path.join(os.tmpdir(), "relay-finder-cache.json");
+  const cacheFile = path.join(os.tmpdir(), `relay-finder-cache-v${CACHE_VERSION}.json`);
   if (!options.refresh && fs.existsSync(cacheFile)) {
     try {
       const cached = JSON.parse(fs.readFileSync(cacheFile, "utf8"));
