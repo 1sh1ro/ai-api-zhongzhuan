@@ -37,7 +37,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 
 | 站点 | URL | 特别优惠 | 页面状态 | 信息来源 |
 | --- | --- | --- | --- | --- |
-| API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | GPT 约 0.0583x；Claude / Grok 最低约 0.0747x；Gemini 约 0.1196x；GPT Image 2/2.5 ¥0.05/次 | 自动访问受阻（403）；未实测调用 | 用户提供价格快照（2026-10-17）；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
+| API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | GPT 约 0.0583x；Claude / Grok 最低约 0.0747x；Gemini 约 0.1196x；GPT Image 2/2.5 ¥0.05/次 | 自动访问受阻（403）；未实测调用 | 用户提供价格快照（2026-10-17）；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | znbcode | [znbcode](https://znbcode.com/register?aff=5QT5Y74LCPFN) | 按量计费，充值 ¥1 = $1，支持支付宝、微信、USDT；`znb-gpt-特惠` 0.09x（按美元官方价、汇率 6.70 折算约 0.013x）、`znb-gpt-plus-不降智` 0.2x、`znb-gpt-pro-不降智` 0.3x、`znb-gpt-满血官key` 0.5x；`znb-cc-kiro` 0.4x、`znb-grok-heavy` 0.2x、`znb-gemini-3.8` 0.4x；生图按张计费：`gpt-image-1K特惠` ¥0.06（只出 1K）、`gpt-image-原生` ¥0.12、`nano-banana-2.1` ¥0.08 | 注册页、公开价格接口可访问（2026-11-03） | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
 | TeamoRouter | [TeamoRouter](https://teamorouter.com/?i=5ffc6af2c3) | 置顶推荐。官网限时补贴，低至官方价 1 折；GLM-5.3-Flash / DeepSeek V4.1 Flash 免费版近乎 0 元；Claude 全系约 3 折、GPT-6 Astra 约 2 折；一个 Key 直接接 Codex / Claude Code；额度不过期，$5 起充，支持支付宝 | 首页与价格页可访问（2026-11-11） | [价格页](https://teamorouter.com/models)；[Issue #48](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/48) |
 | APIKEY.FUN | [APIKEY.FUN](https://apikey.fun/register?aff=GLVRZSHR5MKQ) | 用户补充模型覆盖全面、线路相对稳定、Grok 价格友好；公开价格接口当前返回 13 个活跃分组，覆盖 OpenAI、Claude、Gemini、Grok、Kimi、DeepSeek、智谱等；Grok 企业版页面显示 1x，按官方价折算约 0.14x（1.4 折、节省 86%），支持 Grok 4.6/4.5、图片和视频 | 可访问（公开注册/价格页；2026-09-03） | [价格页](https://apikey.fun/pricing)；[公开分组数据](https://apikey.fun/api/v1/pricing/groups)；本地访问核验 |
@@ -82,7 +82,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | 站点 | 入口 | 分组/倍率 | 状态与来源 |
 | --- | --- | --- | --- |
 | znbcode | [znbcode](https://znbcode.com/register?aff=5QT5Y74LCPFN) | `znb-cc-kiro` 0.4x、`znb-cc-max-满血` 1.3x、`znb-cc-max-正价20` 1.8x；参考价为美元官方价、充值 ¥1 = $1，按汇率 6.70 折算约 0.060x / 0.19x / 0.27x | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
-| API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | `claude-opus-4-8` / `claude-opus-5`、`claude-opus-5-5`、`claude-sonnet-5` / `5-5` / `4-6` 输入/输出约 0.0747x；`claude-fable-5` / `5-1` 约 0.2541x；缓存另见明细。CC 分组 0.5x / 1.7x / 2.4x 是站内口径 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
+| API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | `claude-opus-4-8` / `claude-opus-5`、`claude-opus-5-5`、`claude-sonnet-5` / `5-5` / `4-6` 输入/输出约 0.0747x；`claude-fable-5` / `5-1` 约 0.2541x；缓存另见明细。CC 分组 0.5x / 1.7x / 2.4x 是站内口径 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | 合流 API | [合流 API](https://interflow.lumemodo.com/register) | Claude 全线官方牌价 1 折（约 0.1x）：Fable 5.2 / Fable 5、Opus 5.5、Opus 4.8、Sonnet 4.6、Haiku 4.5 / 5.5；Opus 5.5 输入 $0.40、输出 $2.00 / 1M | 推荐人提交（2026-12-09）；[官网价格](https://interflow.lumemodo.com/)；[Issue #88](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/88) |
 | Impact Relay | [Impact Relay](https://impact-relay.com/sign-up) | Claude Opus 5.5、Sonnet 5.5 约 0.10x；Fable 5.2 输入 $1.60、输出 $6.40 / 1M（约 0.17x）；Anthropic `/v1/messages` | 运营方自荐（2026-12-07）；[公开价格 JSON](https://impact-relay.com/api/pricing)；[Issue #84](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/84) |
 | KaiGPT | [KaiGPT](https://gptzzz.ai/register) | Claude 主流模型 0.1x（官网按官方价 10% 计费） | 官网说明；具体模型与账户分组以[模型广场](https://gptzzz.ai/model-plaza)为准 |
@@ -107,7 +107,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | BeeAPI | [BeeAPI](https://beeapi.ai/signup?aff=75OPR7DQRJCG) | Grok 0.014x（用户提供；官网公开页暂未列出 Grok 型号或该价格，待核验） | 用户提供（2026-09-26）；[官网](https://beeapi.ai/)；[注册链接](https://beeapi.ai/signup?aff=75OPR7DQRJCG) |
 | Impact Relay | [Impact Relay](https://impact-relay.com/sign-up) | `grok-4.7` 输入 $0.10、输出 $0.30 / 1M（官方 $2 / $6，约 0.05x） | 运营方自荐（2026-12-07）；[公开价格 JSON](https://impact-relay.com/api/pricing)；[Issue #84](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/84) |
 | znbcode | [znbcode](https://znbcode.com/register?aff=NAV-1SH1RO) | `znb-grok-heavy`（grok-4.5 / 4.6 / 4.7）0.2x；参考价为美元官方价、充值 ¥1 = $1，按汇率 6.70 折算约 0.030x | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
-| API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | `grok-4.7` / `grok-4.6`：输入 ¥1、输出 ¥3、缓存读取 ¥0.25 / 1M；三项均约 0.0747x；站内 Grok 分组 0.5x 单独记录 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
+| API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | `grok-4.7` / `grok-4.6`：输入 ¥1、输出 ¥3、缓存读取 ¥0.25 / 1M；三项均约 0.0747x；站内 Grok 分组 0.5x 单独记录 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | TeamoRouter | [前往 TeamoRouter →](https://teamorouter.com/?i=5ffc6af2c3) | Grok 4.6 1 折：输入 $0.2、输出 $0.6 / 百万 Token（官网标价 $2 / $6，90% off） | 官网价格页（2026-11-11）；[价格页](https://teamorouter.com/models)；[Issue #48](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/48) |
 | APIKEY.FUN | [APIKEY.FUN](https://apikey.fun/register?aff=GLVRZSHR5MKQ) | `Grok 企业版` 约 0.14x（页面 1x，约 1.4 折）；支持 Grok 4.6/4.5、图片和视频 | [价格页](https://apikey.fun/pricing)；[公开分组数据](https://apikey.fun/api/v1/pricing/groups) |
 | AIJWS | [AIJWS](https://api.aijws.com/register?aff=RMW5KZQC2PWJ) | Grok 混池 0.15x | 登录后可见；[密钥分组选项](https://api.aijws.com/keys) |
@@ -124,7 +124,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | 站点 | 入口 | 分组/覆盖 | 状态与来源 |
 | --- | --- | --- | --- |
 | znbcode | [znbcode](https://znbcode.com/register?aff=NAV-1SH1RO) | `znb-gemini-3.8`（gemini-3.8-flash）0.4x；参考价为美元官方价、充值 ¥1 = $1，按汇率 6.70 折算约 0.060x | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
-| API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | `gemini-4-argon` / `gemini-4-barium`：输入 ¥1.60、输出 ¥8 / 1M；`gemini-3.1-pro-preview` ¥1.60 / ¥9.60；`gemini-3.8-flash` ¥0.60 / ¥3；输入/输出均约 0.1196x；站内分组 0.8x / 1.5x 单独记录 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
+| API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | `gemini-4-argon` / `gemini-4-barium`：输入 ¥1.60、输出 ¥8 / 1M；`gemini-3.1-pro-preview` ¥1.60 / ¥9.60；`gemini-3.8-flash` ¥0.60 / ¥3；输入/输出均约 0.1196x；站内分组 0.8x / 1.5x 单独记录 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | TeamoRouter | [前往 TeamoRouter →](https://teamorouter.com/?i=5ffc6af2c3) | Gemini 4 Carbon 71% off：输入 $0.58、输出 $2.9 / 百万 Token（官网标价 $2 / $10） | 官网价格页（2026-11-11）；[价格页](https://teamorouter.com/models)；[Issue #48](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/48) |
 | Zerouter | [Zerouter](https://www.zerouter.ai/login?ref=Q32i5Dt7&redirect=/dashboard/caller) | `gemini-3.8-flash` / `gemini-3.7-flash` 输入 $0.11、输出 $0.56 / 1M（官方 $0.75 / $3.75，约 0.15x） | 运营方自荐（2026-10-18）；[价格页](https://www.zerouter.ai/pricing) |
 | Impact Relay | [Impact Relay](https://impact-relay.com/sign-up) | `gemini-3.8-flash` 输入 $0.08、输出 $0.40 / 1M（官方 $0.75 / $3.75，约 0.107x） | 运营方自荐（2026-12-07）；[公开价格 JSON](https://impact-relay.com/api/pricing)；[Issue #84](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/84) |
@@ -143,7 +143,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 
 | 站点 | 入口 | 能力/价格信息 | 状态与来源 |
 | --- | --- | --- | --- |
-| API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | `gpt-image-2` / `gpt-image-2.5`：¥0.05/次，同页标注官方价 ¥0.3346/次，约 0.1494x；分辨率及具体生图分组未与单价绑定确认 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
+| API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | `gpt-image-2` / `gpt-image-2.5`：¥0.05/次，同页标注官方价 ¥0.3346/次，约 0.1494x；分辨率及具体生图分组未与单价绑定确认 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | znbcode | [znbcode](https://znbcode.com/register?aff=NAV-1SH1RO) | 按张计费：`gpt-image-1K特惠` 分组只出 1K 图，`gpt-image-2` / `gpt-image-2.5` / `gpt-image-2.5-flare` / `gpt-image-2.5-sunburst` ¥0.06/张；更高分辨率用 `gpt-image-原生` 分组（`gpt-image-2` / `gpt-image-2.5-flare` / `gpt-image-2.5-sunburst`）¥0.12/张；`gemini-nano-banana-2.1` ¥0.08/张；另有 grok-imagine 生图与视频分组 | 运营方提交（2026-11-03）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24)；[生图文档](https://znbcode.com/docs/image/generate) |
 | ModelRush | [ModelRush](https://modelrush.ai/) | 文本、图片、视频和语音统一 API；提供图片生成/编辑、视频生成、语音合成/转录等接口，按模型列价 | [模型目录](https://modelrush.ai/models)；[实时价格](https://modelrush.ai/pricing)；[API 文档](https://modelrush.ai/docs) |
 | TokenWorks | [TokenWorks](https://api.token8341.com/sign-up) | 官方目录包含图片生成、视频生成、TTS/ASR、嵌入与重排模型；模型价格按用量列出 | [模型价格](https://www.token8341.com/zh/pricing)；[API 文档](https://www.token8341.com/zh/docs) |
@@ -175,7 +175,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | 合租巴士 | [合租巴士](https://hezu.ink/register) | `glm` 0.7x | 国产模型分组 | 用户补充；[当前入口](https://hezubus.cc/p/) |
 | FastAI 模型 | [FastAI](https://www.fastaitoken.com/register?aff=AAYGR6B5HJA8) | 国产模型 0.7x | 具体模型以可用渠道为准 | [可用渠道](https://www.fastaitoken.com/available-channels) |
 | 艾可 API | [艾可 API](https://ai.wisech.com/register) | `豆包分组` 1x | 部分模型动态计费 | [模型广场](https://ai.wisech.com/pricing) |
-| API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | 相对官方价倍率待确认（不参加数值排序）；站内分组：KIMI-自部署 0.85x、智谱-自部署 0.85x、智谱-官 0.95x | 用户提供的供应商/分组列表包含 Moonshot AI、智谱，未提供相应模型单价，不据此声明支持 DeepSeek | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
+| API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | 相对官方价倍率待确认（不参加数值排序）；站内分组：KIMI-自部署 0.85x、智谱-自部署 0.85x、智谱-官 0.95x | 用户提供的供应商/分组列表包含 Moonshot AI、智谱，未提供相应模型单价，不据此声明支持 DeepSeek | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 
 
 ## 综合多模型入口
@@ -184,7 +184,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 
 | 站点 | 入口 | 当前可见信息 | 状态与来源 |
 | --- | --- | --- | --- |
-| API Nebula | [API Nebula](https://apinebula.ai/A89Bk1) | 用户所贴模型页覆盖 OpenAI、Anthropic、Google、xAI，并列有 Moonshot AI、智谱供应商；GPT/Claude/Grok/Gemini 和图片价格按模型分别折算，完整 20 个模型及 15 个分组见明细 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
+| API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | 用户所贴模型页覆盖 OpenAI、Anthropic、Google、xAI，并列有 Moonshot AI、智谱供应商；GPT/Claude/Grok/Gemini 和图片价格按模型分别折算，完整 20 个模型及 15 个分组见明细 | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | TeamoRouter | [前往 TeamoRouter →](https://teamorouter.com/?i=5ffc6af2c3) | 一个 Key 接 Codex / Claude Code（Anthropic 原生 `https://api.teamorouter.com`，OpenAI 兼容 `/v1`）；按量计费，额度不过期，$5 起充，支持支付宝 | 官网价格页（2026-11-11）；[价格页](https://teamorouter.com/models)；[Issue #48](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/48) |
 | Impact Relay | [Impact Relay](https://impact-relay.com/sign-up) | 同一个 Key 支持 OpenAI、Anthropic 与 Gemini 三种协议，公开模型列表 49 个；美元预充值按量计费，只有 default 一个分组，含 7 个免费模型；银行卡 / SBP / 加密货币充值，不支持支付宝和微信 | 运营方自荐（2026-12-07）；[公开价格 JSON](https://impact-relay.com/api/pricing)；[Issue #84](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/84) |
 | Brocoding | [Brocoding](https://brocod.ing/) | OpenAI 兼容 `https://brocod.ing/v1` 与 Anthropic 原生 `https://brocod.ing`，可接 Claude Code、Codex、Cursor；首页按美元列本站价与官方价：Claude Opus 5.5 $0.58 / $2.76、Sonnet 5.5 $0.19 / $1.36 / 1M；支付宝、微信、USDT 充值 | 运营方提交（2026-12-03）；[公开价格 JSON](https://brocod.ing/api/pricing)；[Issue #77](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/77) |

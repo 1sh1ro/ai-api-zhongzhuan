@@ -14,7 +14,7 @@
       "outputCnyPer1M": 3.9,
       "note": "gpt-6-sol 输入 ¥0.78、输出 ¥3.90 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -28,7 +28,7 @@
       "outputCnyPer1M": 3.9,
       "note": "gpt-6.1-sol 输入 ¥0.78、输出 ¥3.90 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -42,7 +42,7 @@
       "outputCnyPer1M": 19.5,
       "note": "gpt-6-astra 输入 ¥3.90、输出 ¥19.50 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -56,7 +56,7 @@
       "outputCnyPer1M": 11.7,
       "note": "gpt-5.6-sol 输入 ¥1.95、输出 ¥11.70 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -71,7 +71,7 @@
       "cacheReadCnyPer1M": 0.25,
       "note": "grok-4.7 输入 ¥1、输出 ¥3、缓存读取 ¥0.25 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -86,7 +86,7 @@
       "cacheReadCnyPer1M": 0.25,
       "note": "grok-4.6 输入 ¥1、输出 ¥3、缓存读取 ¥0.25 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -100,7 +100,7 @@
       "outputCnyPer1M": 8,
       "note": "gemini-4-argon 输入 ¥1.60、输出 ¥8 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -114,7 +114,7 @@
       "outputCnyPer1M": 8,
       "note": "gemini-4-barium 输入 ¥1.60、输出 ¥8 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -128,7 +128,7 @@
       "outputCnyPer1M": 9.6,
       "note": "gemini-3.1-pro-preview 输入 ¥1.60、输出 ¥9.60 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -142,7 +142,7 @@
       "outputCnyPer1M": 3,
       "note": "gemini-3.8-flash 输入 ¥0.60、输出 ¥3 / 1M",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -155,7 +155,7 @@
       "declaredEffective": 0.0747,
       "note": "claude-opus-4-8 输入/输出约 0.0747x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -168,7 +168,7 @@
       "declaredEffective": 0.0747,
       "note": "claude-opus-5 输入/输出约 0.0747x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -181,7 +181,7 @@
       "declaredEffective": 0.0747,
       "note": "claude-opus-5-5 输入/输出约 0.0747x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -194,7 +194,7 @@
       "declaredEffective": 0.0747,
       "note": "claude-sonnet-5 输入/输出约 0.0747x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -207,7 +207,7 @@
       "declaredEffective": 0.0747,
       "note": "claude-sonnet-5-5 输入/输出约 0.0747x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -220,7 +220,7 @@
       "declaredEffective": 0.0747,
       "note": "claude-sonnet-4-6 输入/输出约 0.0747x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -233,7 +233,7 @@
       "declaredEffective": 0.2541,
       "note": "claude-fable-5 约 0.2541x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -246,7 +246,7 @@
       "declaredEffective": 0.2541,
       "note": "claude-fable-5-1 约 0.2541x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -259,7 +259,7 @@
       "perRequestCny": 0.05,
       "note": "gpt-image-2 / 2.5 ¥0.05/次，同页标注官方价 ¥0.3346/次",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
 
@@ -1379,7 +1379,7 @@
       "ratio": 0.5,
       "note": "CC 分组 0.5x 是站内口径",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1392,7 +1392,7 @@
       "ratio": 1.7,
       "note": "CC 分组 1.7x 是站内口径",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1405,7 +1405,7 @@
       "ratio": 2.4,
       "note": "CC 分组 2.4x 是站内口径",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1418,7 +1418,7 @@
       "ratio": 0.5,
       "note": "站内 Grok 分组 0.5x，与按单价折算的 0.0747x 是两种口径",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1431,7 +1431,7 @@
       "ratio": 0.8,
       "note": "站内 Gemini 分组 0.8x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1444,7 +1444,7 @@
       "ratio": 1.5,
       "note": "站内 Gemini 分组 1.5x",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1457,7 +1457,7 @@
       "ratio": 0.85,
       "note": "站内 KIMI-自部署 0.85x，未提供模型单价，相对官方价倍率待确认",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1470,7 +1470,7 @@
       "ratio": 0.85,
       "note": "站内智谱-自部署 0.85x，未提供模型单价",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
     {
@@ -1483,7 +1483,7 @@
       "ratio": 0.95,
       "note": "站内智谱-官 0.95x，未提供模型单价",
       "sourceKind": "user-submitted-pricing",
-      "sourceUrl": "https://apinebula.ai/A89Bk1",
+      "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
 
