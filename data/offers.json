@@ -2437,6 +2437,60 @@
       "sourceKind": "official-website",
       "sourceUrl": "https://kunavo.com/zh/pricing",
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "cscxigua::按量计费::claude-opus-5-5",
+      "stationId": "cscxigua",
+      "groupKey": "按量计费",
+      "groupName": "按量计费",
+      "modelId": "claude-opus-5-5",
+      "pricingMode": "absolute_usd",
+      "inputUsdPer1M": 0.47952,
+      "outputUsdPer1M": 2.39784,
+      "note": "公开目录接口 /hub-api/catalog：claude-opus-5-5 输入 $0.47952、输出 $2.39784 / 1M，官方 $4 / $20（约 0.12x）；官方对照价由该接口同页给出",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://www.cscxigua.com/hub-api/catalog",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "cscxigua::按量计费::claude-sonnet-5-5",
+      "stationId": "cscxigua",
+      "groupKey": "按量计费",
+      "groupName": "按量计费",
+      "modelId": "claude-sonnet-5-5",
+      "pricingMode": "absolute_usd",
+      "inputUsdPer1M": 0.36,
+      "outputUsdPer1M": 1.8,
+      "note": "公开目录接口 /hub-api/catalog：claude-sonnet-5-5 输入 $0.36、输出 $1.80 / 1M，官方 $2 / $10（约 0.18x）",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://www.cscxigua.com/hub-api/catalog",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "cscxigua::按量计费::deepseek-v4.1-flash",
+      "stationId": "cscxigua",
+      "groupKey": "按量计费",
+      "groupName": "按量计费",
+      "modelId": "deepseek-v4.1-flash",
+      "pricingMode": "absolute_usd",
+      "inputUsdPer1M": 0.252,
+      "outputUsdPer1M": 1.008,
+      "note": "DeepSeek 极速版（deepseek-v4.1-flash-ultrafast）输入 $0.252、输出 $1.008 / 1M，官方 $0.3 / $1.2（约 0.84x）",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://www.cscxigua.com/hub-api/catalog",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "cscxigua::免费额度::deepseek-v4.1-flash",
+      "stationId": "cscxigua",
+      "groupKey": "免费额度",
+      "groupName": "免费额度",
+      "modelId": "deepseek-v4.1-flash",
+      "pricingMode": "free",
+      "note": "DeepSeek 超省版（deepseek-v4.1-flash-eco）活动期间不扣余额：服务条款第 3 条与 /guides/free-deepseek.html 明确写「不扣费」「不扣余额」，公开目录接口对该型号返回输入/输出单价 0。同一站点价格页仍把该型号标为「1.0折 $0.03 / $0.12 每百万 token」，与上述口径不一致，此处如实记录；不按 0x 参与数值排序",
+      "sourceKind": "official-terms",
+      "sourceUrl": "https://www.cscxigua.com/guides/free-deepseek.html",
+      "verifiedAt": "2026-12-14"
     }
   ]
 }
