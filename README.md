@@ -245,6 +245,7 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | iAgent | [iAgent](https://ai.iagent.dev/register) | 支持 GPT / Claude，提供 Codex 与 Claude Code 接入示例，可用 CC Switch 导入；按模型、分组与实际用量计费，文档区分基础价与含倍率价；倍率待核验 | 运营方自荐（2026-12-14）；[计费说明](https://ai.iagent.dev/docs/billing)；[Issue #102](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/102) |
 | CoderPlan | [CoderPlan](https://coderplan.ai/register) | OpenAI（chat/completions、responses）与 Anthropic Messages 双协议，51 个型号，可接 Claude Code / Cursor / Codex CLI / Gemini CLI；¥1 = $1 额度，按量付费，额度不过期、未用可退 | 运营方自荐（2026-12-15）；[价格页](https://coderplan.ai/pricing)；[Issue #104](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/104) |
 | RamoFio | [RamoFio](https://ramofio.com/register) | OpenAI 兼容与 Anthropic 兼容，分组示例 CCMax / Kiro / Gemini(Vertex) / GPT(Pro)；按量计费，公开 `/api/pricing`；加入官方群私信运营者可兑 3 个试用额度 | 运营方自荐（2026-12-15）；[价格页](https://ramofio.com/pricing)；[Issue #105](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/105) |
+| 易拓 AI | [易拓 AI](https://www.yituohub.si/sign-up) | OpenAI 兼容；`gpt-codex` 分组可查 `gpt-6.2-sol` / `gpt-6.3-astra`，`claude` 分组可查 `claude-opus-5-5`；按用量计费，¥29 档到账 100 个站内额度；`gpt-6.2-sol` 在 gpt-codex 组为每百万 Token 输入 4、输出 20 个额度（含分组倍率）；模型广场需登录 | 运营方补充（2026-12-15）；[Issue #107](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/107) |
 
 ## 倍率待补充
 

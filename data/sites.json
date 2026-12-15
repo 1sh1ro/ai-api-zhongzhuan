@@ -1354,6 +1354,21 @@
         {"type": "official-pricing", "url": "https://ramofio.com/pricing"},
         {"type": "public-pricing-api", "url": "https://ramofio.com/api/pricing"}
       ]
+    },
+    {
+      "id": "yituo",
+      "name": "易拓 AI",
+      "homepage": "https://www.yituohub.si/",
+      "registrationUrl": "https://www.yituohub.si/sign-up",
+      "tags": ["api-relay", "gpt", "claude", "codex"],
+      "summary": "运营方补充资料（2026-12-15 核对首页与注册页可访问）。OpenAI 兼容接口；`gpt-codex` 分组可查 `gpt-6.2-sol`、`gpt-6.3-astra`，`claude` 分组可查 `claude-opus-5-5`。按用量计费，人民币 29 元档到账 100 个站内额度，单价由模型与分组决定；`gpt-codex` 组内 `gpt-6.2-sol` 为每百万 Token 输入 4、输出 20 个站内额度（含分组倍率，不含缓存与长上下文）。模型广场与钱包需登录，价格标注为人工核验。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-15",
+      "sources": [
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/107"},
+        {"type": "official-website", "url": "https://www.yituohub.si/"},
+        {"type": "official-pricing", "url": "https://www.yituohub.si/pricing"}
+      ]
     }
   ]
 }

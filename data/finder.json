@@ -4,7 +4,7 @@
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 89,
+    "stations": 90,
     "models": 33,
     "offers": 158
   },
@@ -1659,6 +1659,23 @@
         "gemini",
         "codex",
         "claude-code"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "yituo",
+      "name": "易拓 AI",
+      "homepage": "https://www.yituohub.si/",
+      "registrationUrl": "https://www.yituohub.si/sign-up",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "codex"
       ],
       "verifiedAt": "2026-12-15",
       "score": 10,
