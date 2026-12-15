@@ -4,9 +4,9 @@
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 70,
+    "stations": 71,
     "models": 33,
-    "offers": 155
+    "offers": 158
   },
   "stations": [
     {
@@ -28,7 +28,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-10-17",
-      "score": 68.8,
+      "score": 68.7,
       "grade": "B",
       "affiliate": true
     },
@@ -100,7 +100,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-09-26",
-      "score": 56.5,
+      "score": 56.3,
       "grade": "C",
       "affiliate": false
     },
@@ -171,9 +171,9 @@
         "gemini",
         "api-relay"
       ],
-      "verifiedAt": "2026-10-17",
-      "score": 42.6,
-      "grade": "D",
+      "verifiedAt": "2026-12-15",
+      "score": 56.3,
+      "grade": "C",
       "affiliate": false
     },
     {
@@ -498,7 +498,7 @@
         "low-price"
       ],
       "verifiedAt": "2026-09-03",
-      "score": 44.7,
+      "score": 44.3,
       "grade": "D",
       "affiliate": true
     },
@@ -538,7 +538,7 @@
         "claude-code"
       ],
       "verifiedAt": "2026-10-18",
-      "score": 61.6,
+      "score": 61.3,
       "grade": "B",
       "affiliate": true
     },
@@ -560,8 +560,8 @@
         "low-multiplier",
         "api-relay"
       ],
-      "verifiedAt": "2026-11-03",
-      "score": 74.2,
+      "verifiedAt": "2026-12-15",
+      "score": 74.4,
       "grade": "B",
       "affiliate": true
     },
@@ -583,7 +583,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-11-03",
-      "score": 69.3,
+      "score": 69,
       "grade": "B",
       "affiliate": true
     },
@@ -894,7 +894,7 @@
         "codex"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 72.4,
+      "score": 72.6,
       "grade": "B",
       "affiliate": false
     },
@@ -914,7 +914,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 58.7,
+      "score": 57.9,
       "grade": "C",
       "affiliate": false
     },
@@ -932,7 +932,7 @@
         "low-multiplier"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 95.3,
+      "score": 95.5,
       "grade": "A",
       "affiliate": false
     },
@@ -951,7 +951,7 @@
         "subscription"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 78.8,
+      "score": 77.6,
       "grade": "A",
       "affiliate": false
     },
@@ -989,7 +989,7 @@
         "grok"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 55,
+      "score": 54.5,
       "grade": "C",
       "affiliate": false
     },
@@ -1026,7 +1026,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 69.6,
+      "score": 69.4,
       "grade": "B",
       "affiliate": false
     },
@@ -1046,7 +1046,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 72.5,
+      "score": 72.7,
       "grade": "B",
       "affiliate": false
     },
@@ -1065,7 +1065,7 @@
         "gemini"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 51.3,
+      "score": 51,
       "grade": "C",
       "affiliate": false
     },
@@ -1142,7 +1142,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 76.7,
+      "score": 76.8,
       "grade": "A",
       "affiliate": false
     },
@@ -1177,7 +1177,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 49.5,
+      "score": 49.1,
       "grade": "C",
       "affiliate": false
     },
@@ -1192,7 +1192,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 69.5,
+      "score": 70.1,
       "grade": "B",
       "affiliate": false
     },
@@ -1208,8 +1208,8 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 60.2,
-      "grade": "B",
+      "score": 59.9,
+      "grade": "C",
       "affiliate": false
     },
     {
@@ -1226,7 +1226,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 53.5,
+      "score": 53.6,
       "grade": "C",
       "affiliate": false
     },
@@ -1309,9 +1309,29 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 62.5,
+      "score": 63.1,
       "grade": "B",
       "affiliate": true
+    },
+    {
+      "id": "qcode",
+      "name": "QCode.cc",
+      "homepage": "https://qcode.cc/",
+      "registrationUrl": "https://qcode.cc/auth/sign-up",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "claude",
+        "gpt",
+        "gemini",
+        "codex",
+        "claude-code",
+        "domestic-model"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
     }
   ],
   "models": [
@@ -1617,6 +1637,23 @@
       "note": "分组倍率 0.05x × GPT-6.1 Sol 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥0.10 / ¥0.50 每百万 Token"
     },
     {
+      "stationId": "znbcode",
+      "modelId": "gpt-6-sol",
+      "modelName": "GPT-6 Sol",
+      "family": "gpt",
+      "group": "znb-gpt-特惠",
+      "ratio": 0.00896,
+      "perRequestCny": null,
+      "inputCny": null,
+      "outputCny": null,
+      "basis": "converted_ratio",
+      "modelBasis": "assumed",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "分组倍率 0.06x，参考价美元官方价，充值 ¥1=$1，按 6.70 折算约 0.009x"
+    },
+    {
       "stationId": "apiniuma",
       "modelId": "gpt-6.1-sol",
       "modelName": "GPT-6.1 Sol",
@@ -1632,6 +1669,23 @@
       "verifiedAt": "2026-12-03",
       "risk": null,
       "note": "Codex-Gpt-1 分组 0.07354x × 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥0.1471 / ¥0.7354 每百万 Token"
+    },
+    {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.1-sol",
+      "modelName": "GPT-6.1 Sol",
+      "family": "gpt",
+      "group": "Sale 标准短上下文（≤272K）",
+      "ratio": 0.01194,
+      "perRequestCny": null,
+      "inputCny": 0.16,
+      "outputCny": 0.8,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "gpt-6.1-sol / Sale 标准短上下文（≤272K），公开表达式基础输入 2、输出 10 / 1M × 分组 0.08，得到输入 ¥0.16、输出 ¥0.80 / 1M；缓存与长上下文另计"
     },
     {
       "stationId": "otterapi",
@@ -1720,23 +1774,6 @@
         "label": "疑似 Kiro/逆向"
       },
       "note": "站方公开 JSON 标注币种人民币、单位为每百万 Token，分组「claude-kiro」直接列出输入 ¥0.17、输出 ¥0.85"
-    },
-    {
-      "stationId": "znbcode",
-      "modelId": "gpt-6-sol",
-      "modelName": "GPT-6 Sol",
-      "family": "gpt",
-      "group": "znb-gpt-特惠",
-      "ratio": 0.01343,
-      "perRequestCny": null,
-      "inputCny": null,
-      "outputCny": null,
-      "basis": "converted_ratio",
-      "modelBasis": "assumed",
-      "comparable": true,
-      "verifiedAt": "2026-11-03",
-      "risk": null,
-      "note": "分组倍率 0.09x，参考价美元官方价，充值 ¥1=$1，按 6.70 折算约 0.013x"
     },
     {
       "stationId": "beeapi",
@@ -1967,6 +2004,40 @@
       "note": "分组倍率 0.13x × 官方价 $3 / $15；站内 ¥1 = $1，实付 ¥0.39 / ¥1.95 每百万 Token"
     },
     {
+      "stationId": "znbcode",
+      "modelId": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "family": "claude",
+      "group": "znb-claude-特惠",
+      "ratio": 0.02239,
+      "perRequestCny": null,
+      "inputCny": null,
+      "outputCny": null,
+      "basis": "converted_ratio",
+      "modelBasis": "assumed",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "分组倍率 0.15x，折算约 0.022x"
+    },
+    {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.1-sol",
+      "modelName": "GPT-6.1 Sol",
+      "family": "gpt",
+      "group": "Plus 标准短上下文（≤272K）",
+      "ratio": 0.02239,
+      "perRequestCny": null,
+      "inputCny": 0.3,
+      "outputCny": 1.5,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "gpt-6.1-sol / Plus 标准短上下文（≤272K），公开表达式基础输入 2、输出 10 / 1M × 分组 0.15，得到输入 ¥0.30、输出 ¥1.50 / 1M；缓存与长上下文另计"
+    },
+    {
       "stationId": "apiniuma",
       "modelId": "claude-sonnet-5-5",
       "modelName": "Claude Sonnet 5.5",
@@ -1987,23 +2058,6 @@
       "note": "Kiro-Claude-1 分组 0.17648x × 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥0.3530 / ¥1.7648 每百万 Token"
     },
     {
-      "stationId": "linkagi",
-      "modelId": "gpt-6.1-sol",
-      "modelName": "GPT-6.1 Sol",
-      "family": "gpt",
-      "group": "Plus 标准短上下文（≤272K）",
-      "ratio": 0.02687,
-      "perRequestCny": null,
-      "inputCny": 0.36,
-      "outputCny": 1.8,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-10-17",
-      "risk": null,
-      "note": "gpt-6.1-sol / Plus 标准短上下文（≤272K）输入 ¥0.36、输出 ¥1.80 / 1M"
-    },
-    {
       "stationId": "znbcode",
       "modelId": "gpt-6-sol",
       "modelName": "GPT-6 Sol",
@@ -2016,7 +2070,7 @@
       "basis": "converted_ratio",
       "modelBasis": "assumed",
       "comparable": true,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.2x，折算约 0.030x"
     },
@@ -2033,7 +2087,7 @@
       "basis": "converted_ratio",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.2x，折算约 0.030x"
     },
@@ -2101,7 +2155,7 @@
       "basis": "converted_ratio",
       "modelBasis": "assumed",
       "comparable": true,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.3x，折算约 0.045x"
     },
@@ -2379,10 +2433,10 @@
     },
     {
       "stationId": "znbcode",
-      "modelId": "claude-sonnet-5-5",
-      "modelName": "Claude Sonnet 5.5",
-      "family": "claude",
-      "group": "znb-cc-kiro",
+      "modelId": "gpt-6-sol",
+      "modelName": "GPT-6 Sol",
+      "family": "gpt",
+      "group": "znb-gpt-官key",
       "ratio": 0.0597,
       "perRequestCny": null,
       "inputCny": null,
@@ -2390,29 +2444,29 @@
       "basis": "converted_ratio",
       "modelBasis": "assumed",
       "comparable": true,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "分组倍率 0.4x，折算约 0.060x；原「znb-gpt-满血官key」已改名"
+    },
+    {
+      "stationId": "znbcode",
+      "modelId": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "family": "claude",
+      "group": "znb-kiro-稳定",
+      "ratio": 0.0597,
+      "perRequestCny": null,
+      "inputCny": null,
+      "outputCny": null,
+      "basis": "converted_ratio",
+      "modelBasis": "assumed",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
       "risk": {
         "level": "kiro",
         "label": "疑似 Kiro/逆向"
       },
-      "note": "分组倍率 0.4x，折算约 0.060x"
-    },
-    {
-      "stationId": "znbcode",
-      "modelId": "gemini-3.8-flash",
-      "modelName": "Gemini 3.8 Flash",
-      "family": "gemini",
-      "group": "znb-gemini-3.8",
-      "ratio": 0.0597,
-      "perRequestCny": null,
-      "inputCny": 0.3,
-      "outputCny": 1.5,
-      "basis": "converted_ratio",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-11-03",
-      "risk": null,
-      "note": "分组倍率 0.4x，折算约 0.060x"
+      "note": "分组倍率 0.4x，折算约 0.060x；原「znb-cc-kiro」已改名"
     },
     {
       "stationId": "yomiapi",
@@ -2606,23 +2660,6 @@
       "verifiedAt": "2026-10-17",
       "risk": null,
       "note": "grok-4.6 输入 ¥1、输出 ¥3、缓存读取 ¥0.25 / 1M"
-    },
-    {
-      "stationId": "znbcode",
-      "modelId": "gpt-6-sol",
-      "modelName": "GPT-6 Sol",
-      "family": "gpt",
-      "group": "znb-gpt-满血官key",
-      "ratio": 0.07463,
-      "perRequestCny": null,
-      "inputCny": null,
-      "outputCny": null,
-      "basis": "converted_ratio",
-      "modelBasis": "assumed",
-      "comparable": true,
-      "verifiedAt": "2026-11-03",
-      "risk": null,
-      "note": "分组倍率 0.5x，折算约 0.075x"
     },
     {
       "stationId": "otterapi",
@@ -2849,6 +2886,23 @@
       "note": "分组倍率 0.6x × 官方价 $0.2 / $1.2；站内 ¥1 = $1，实付 ¥0.12 / ¥0.72 每百万 Token"
     },
     {
+      "stationId": "znbcode",
+      "modelId": "deepseek-v4.1-flash",
+      "modelName": "DeepSeek V4.1 Flash",
+      "family": "deepseek",
+      "group": "znb-deepseek",
+      "ratio": 0.1,
+      "perRequestCny": null,
+      "inputCny": 0.201,
+      "outputCny": 0.804,
+      "basis": "converted_ratio",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "分组倍率 0.1x，参考价为人民币官方价，不再折算；原「DeepSeek」分组已改名并拆出稳定 / 特惠 / 官key 档"
+    },
+    {
       "stationId": "kaigpt",
       "modelId": "gpt-6-sol",
       "modelName": "GPT-6 Sol",
@@ -3000,6 +3054,40 @@
       "verifiedAt": "2026-12-13",
       "risk": null,
       "note": "官网标注全线官方牌价 1 折，约 0.1x"
+    },
+    {
+      "stationId": "znbcode",
+      "modelId": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "family": "claude",
+      "group": "znb-cursor-稳定",
+      "ratio": 0.10448,
+      "perRequestCny": null,
+      "inputCny": null,
+      "outputCny": null,
+      "basis": "converted_ratio",
+      "modelBasis": "assumed",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "分组倍率 0.7x，折算约 0.10x"
+    },
+    {
+      "stationId": "znbcode",
+      "modelId": "gemini-3.8-flash",
+      "modelName": "Gemini 3.8 Flash",
+      "family": "gemini",
+      "group": "znb-gemini-ultra",
+      "ratio": 0.10448,
+      "perRequestCny": null,
+      "inputCny": 0.525,
+      "outputCny": 2.625,
+      "basis": "converted_ratio",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": null,
+      "note": "分组倍率 0.7x，折算约 0.10x；原「znb-gemini-3.8」已并入 znb-gemini-ultra"
     },
     {
       "stationId": "huanvel",
@@ -3308,26 +3396,6 @@
       "note": "公开价格接口列 claude-fable-5-2 输入 $1.60、输出 $6.40 / 1M，官方 $8 / $40（约 0.17x）"
     },
     {
-      "stationId": "znbcode",
-      "modelId": "claude-opus-5",
-      "modelName": "Claude Opus 5",
-      "family": "claude",
-      "group": "znb-cc-max-满血",
-      "ratio": 0.19403,
-      "perRequestCny": null,
-      "inputCny": null,
-      "outputCny": null,
-      "basis": "converted_ratio",
-      "modelBasis": "assumed",
-      "comparable": true,
-      "verifiedAt": "2026-11-03",
-      "risk": {
-        "level": "ccmax",
-        "label": "疑似 Max 号池"
-      },
-      "note": "分组倍率 1.3x，折算约 0.19x"
-    },
-    {
       "stationId": "horizon-api",
       "modelId": "gpt-6-sol",
       "modelName": "GPT-6 Sol",
@@ -3394,6 +3462,26 @@
       "verifiedAt": "2026-12-13",
       "risk": null,
       "note": "站内 ¥1 = $1 额度，默认分组按官方美元价 × 1.4 扣额度：官方 $2 / $10 对应实付 ¥2.80 / ¥14.00 / 1M（约 0.21x）"
+    },
+    {
+      "stationId": "znbcode",
+      "modelId": "claude-opus-5-5",
+      "modelName": "Claude Opus 5.5",
+      "family": "claude",
+      "group": "znb-cc-max-满血",
+      "ratio": 0.22388,
+      "perRequestCny": null,
+      "inputCny": null,
+      "outputCny": null,
+      "basis": "converted_ratio",
+      "modelBasis": "assumed",
+      "comparable": true,
+      "verifiedAt": "2026-12-15",
+      "risk": {
+        "level": "ccmax",
+        "label": "疑似 Max 号池"
+      },
+      "note": "分组倍率 1.5x，折算约 0.22x"
     },
     {
       "stationId": "zeroshell",
@@ -3499,10 +3587,10 @@
     },
     {
       "stationId": "znbcode",
-      "modelId": "claude-opus-5",
-      "modelName": "Claude Opus 5",
+      "modelId": "claude-opus-5-5",
+      "modelName": "Claude Opus 5.5",
       "family": "claude",
-      "group": "znb-cc-max-正价20",
+      "group": "znb-cc-max-x20-官key",
       "ratio": 0.26866,
       "perRequestCny": null,
       "inputCny": null,
@@ -3510,12 +3598,12 @@
       "basis": "converted_ratio",
       "modelBasis": "assumed",
       "comparable": true,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "risk": {
         "level": "ccmax",
         "label": "疑似 Max 号池"
       },
-      "note": "分组倍率 1.8x，折算约 0.27x"
+      "note": "分组倍率 1.8x，折算约 0.27x；原「znb-cc-max-正价20」已改名"
     },
     {
       "stationId": "apikey-fun",
@@ -3553,27 +3641,10 @@
     },
     {
       "stationId": "znbcode",
-      "modelId": "deepseek-v4.1-flash",
-      "modelName": "DeepSeek V4.1 Flash",
-      "family": "deepseek",
-      "group": "DeepSeek",
-      "ratio": 0.3,
-      "perRequestCny": null,
-      "inputCny": 0.603,
-      "outputCny": 2.412,
-      "basis": "converted_ratio",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-11-03",
-      "risk": null,
-      "note": "分组倍率 0.3x，参考价为人民币官方价，不再折算"
-    },
-    {
-      "stationId": "znbcode",
       "modelId": "glm-5.3",
       "modelName": "GLM-5.3",
       "family": "glm",
-      "group": "GLM",
+      "group": "znb-glm",
       "ratio": 0.3,
       "perRequestCny": null,
       "inputCny": 2.4,
@@ -3581,7 +3652,7 @@
       "basis": "converted_ratio",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.3x，参考价为人民币官方价，不再折算"
     },
@@ -4205,7 +4276,7 @@
       "modelId": "gpt-image-2",
       "modelName": "GPT Image 2",
       "family": "image",
-      "group": "gpt-image-1K特惠",
+      "group": "gpt-image-特惠",
       "ratio": null,
       "perRequestCny": 0.06,
       "inputCny": null,
@@ -4213,9 +4284,9 @@
       "basis": "per_request",
       "modelBasis": "stated",
       "comparable": false,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "risk": null,
-      "note": "只出 1K 图，¥0.06/张"
+      "note": "1K 档 ¥0.06/张；原「gpt-image-1K特惠」已改名"
     },
     {
       "stationId": "znbcode",
@@ -4230,7 +4301,7 @@
       "basis": "per_request",
       "modelBasis": "stated",
       "comparable": false,
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "支持更高分辨率，¥0.12/张"
     }

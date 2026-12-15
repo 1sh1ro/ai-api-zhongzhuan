@@ -139,15 +139,16 @@
       "homepage": "https://api.linktoagi.com/",
       "registrationUrl": "https://api.linktoagi.com/sign-up",
       "tags": ["gpt", "codex", "claude", "gemini", "api-relay"],
-      "summary": "人民币按量计费；Codex Sale 0.15x、Plus 0.18x、Pro 0.25x，Grok 0.2x、DeepSeek 0.4x。gpt-6.1-sol / Plus 标准短上下文（≤272K）输入 ¥0.36、输出 ¥1.80 / 百万 Token；支持 Linux DO 登录。QQ 交流群 342205412，官网和接入文档提供群二维码及试用咨询入口。",
+      "summary": "人民币按量计费（2026-12-15 更新）；Codex Sale 0.08x、Plus 0.15x、Pro 0.25x、Pro+ 0.35x，Grok 0.2x、DeepSeek 与 GLM 0.4x、Gemini 0.8x、Gemini 逆向 0.4x。gpt-6.1-sol 标准短上下文（≤272K）Sale 输入 ¥0.16、输出 ¥0.80 / 百万 Token，Plus 输入 ¥0.30、输出 ¥1.50 / 百万 Token；支持 Linux DO 登录。新用户加入 QQ 群 342205412 并在活动帖留言可申请 5 元 API 体验额度，由客服发放，并非注册自动赠送。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-10-17",
+      "verifiedAt": "2026-12-15",
       "sources": [
         {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/1"},
         {"type": "local-verified", "url": "https://api.linktoagi.com/"},
         {"type": "local-verified", "url": "https://api.linktoagi.com/pricing"},
         {"type": "public-pricing-api", "url": "https://api.linktoagi.com/api/pricing"},
-        {"type": "provider-support", "url": "https://docs.linktoagi.com/about.html"}
+        {"type": "provider-support", "url": "https://docs.linktoagi.com/about.html"},
+        {"type": "provider-promotion", "url": "https://www.v2ex.com/t/1257630"}
       ]
     },
     {
@@ -462,9 +463,9 @@
       "homepage": "https://znbcode.com/",
       "registrationUrl": "https://znbcode.com/register?aff=NAV-1SH1RO",
       "tags": ["gpt", "codex", "claude", "gemini", "grok", "deepseek", "kimi", "domestic-model", "low-multiplier", "api-relay"],
-      "summary": "运营方提交；按量计费，充值 ¥1 = $1 额度，支持支付宝、微信、USDT。站内分组倍率（2026-11-03 公开价格接口）：GPT 0.09x / 0.2x / 0.3x / 0.5x，Claude 0.4x / 1.3x / 1.8x，Grok 0.2x，Gemini 3.8 0.4x；GPT、Claude、Gemini、Grok 的参考价是厂商美元官方价，按汇率 6.70 折算约为官方价的 0.013x–0.27x（gpt-5.6-luna 参考价标人民币，不折算）。DeepSeek、GLM、Kimi 0.3x，参考价是人民币官方价，不再折算。生图按张计费：gpt-image-1K特惠 分组只出 1K、¥0.06，gpt-image-原生 分组支持更高分辨率、¥0.12，nano-banana-2.1 ¥0.08。支持 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 /v1/responses、Gemini /v1beta；注册页、公开价格接口和接入文档均可访问（2026-11-03）。",
+      "summary": "运营方提交（2026-12-15 更新）；按量计费，充值 ¥1 = $1 额度，支持支付宝、微信、USDT。公开价格接口当前列出 30 余个分组：GPT 侧 znb-gpt-特惠 0.06x、plus-不降智 0.2x、pro-不降智 0.3x、官key 0.4x，Claude 侧 znb-claude-特惠 0.15x、kiro-稳定 0.4x、cursor-稳定 0.7x、cc-max-满血 1.5x、cc-max-x20-官key 1.8x，Grok 0.2x、Gemini 0.7x。GPT、Claude、Gemini、Grok 的参考价是厂商美元官方价，按汇率 6.70 折算约为官方价的 0.009x–0.27x。DeepSeek 0.1x、GLM 0.3x、Kimi 0.3x，参考价是人民币官方价，不再折算。生图按张计费：gpt-image-特惠 ¥0.06、gpt-image-原生 ¥0.12。支持 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 /v1/responses、Gemini /v1beta。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-11-03",
+      "verifiedAt": "2026-12-15",
       "sources": [
         {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24"},
         {"type": "official-website", "url": "https://znbcode.com/"},
@@ -1059,6 +1060,22 @@
         {"type": "public-pricing-api", "url": "https://www.cscxigua.com/hub-api/catalog"},
         {"type": "official-terms", "url": "https://www.cscxigua.com/terms.html"},
         {"type": "official-docs", "url": "https://www.cscxigua.com/guides/free-deepseek.html"}
+      ]
+    },
+    {
+      "id": "qcode",
+      "name": "QCode.cc",
+      "homepage": "https://qcode.cc/",
+      "registrationUrl": "https://qcode.cc/auth/sign-up",
+      "tags": ["api-relay", "claude", "gpt", "gemini", "codex", "claude-code", "domestic-model"],
+      "summary": "运营方自荐（2026-11-25，2026-12-15 复核）。按官方价 1.0 倍计费，优惠来自额度购买价：个人套餐 30 天、按每日美元额度，体验版 ¥63（$5/天）起，最高日额 85 为 ¥860/月，尊享版 ¥1768/月不设日额（每月 $4000 封顶、10 并发）；按量包 ¥26 起（$30 额度、7 天有效），名下有个人套餐时不能购买。Anthropic 走 https://api.qcode.cc/api，OpenAI 兼容走 https://api.qcode.cc/openai/v1，Gemini 走 /gemini/v1beta，另有 us / asia 两个接入域名。覆盖 Claude、GPT、Gemini、GLM、Kimi、DeepSeek、Qwen、MiniMax、StepFun；Claude 只走 Anthropic 路径，GPT 只走 OpenAI Chat / Responses，Gemini 只走 Gemini 路径。所有套餐无 4 小时窗口，每 Key 并发 5（尊享版 10）。支付宝 / 微信 / 信用卡 / 加密货币充值，可开普通电子发票，票面不足 ¥2,000 收 ¥80 工本费、超过按票面 5% 收取。无免费额度。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-15",
+      "sources": [
+        {"type": "official-website", "url": "https://qcode.cc/"},
+        {"type": "official-pricing", "url": "https://qcode.cc/pricing"},
+        {"type": "official-model-catalog", "url": "https://qcode.cc/models"},
+        {"type": "official-docs", "url": "https://docs.qcode.cc/"}
       ]
     }
   ]

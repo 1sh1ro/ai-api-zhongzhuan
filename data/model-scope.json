@@ -48,6 +48,8 @@
     "loopai::gpt-pro-main::gpt-6.1-sol",
     "loopai::claude-ccmax::claude-sonnet-5-5",
     "loopai::grok-ultra::grok-4.6",
-    "loopai::gemini-ultra::gemini-3.8-flash"
+    "loopai::gemini-ultra::gemini-3.8-flash",
+    "linkagi::gpt-6.1-sol-plus::gpt-6.1-sol",
+    "linkagi::gpt-6.1-sol-sale::gpt-6.1-sol"
   ]
 }
