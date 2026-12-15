@@ -4,7 +4,7 @@
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 71,
+    "stations": 89,
     "models": 33,
     "offers": 158
   },
@@ -1327,6 +1327,338 @@
         "codex",
         "claude-code",
         "domestic-model"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "codeilab",
+      "name": "CodeI Lab",
+      "homepage": "https://www.codeilab.com/",
+      "registrationUrl": "https://www.codeilab.com/",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "codex",
+        "claude-code"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "yisama",
+      "name": "YisamaAPI",
+      "homepage": "https://api.yisama.asia/",
+      "registrationUrl": "https://api.yisama.asia/sign-up",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "gemini",
+        "codex",
+        "domestic-model",
+        "image-workbench"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "agentgate",
+      "name": "AgentGate",
+      "homepage": "https://agentgate.cc/",
+      "registrationUrl": "https://agentgate.cc/sign-up",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "gemini",
+        "codex",
+        "claude-code",
+        "domestic-model"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "jiuge",
+      "name": "九歌 API",
+      "homepage": "https://api.tdcqcx.cn/",
+      "registrationUrl": "https://api.tdcqcx.cn/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "new-api"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "nexotoken",
+      "name": "NexoToken",
+      "homepage": "https://www.nexotoken.net/",
+      "registrationUrl": "https://www.nexotoken.net/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "gemini",
+        "codex"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "niceai",
+      "name": "NiceAI",
+      "homepage": "https://niceai.dev/",
+      "registrationUrl": "https://niceai.dev/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "claude",
+        "gpt",
+        "gemini",
+        "codex",
+        "claude-code"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "wamo",
+      "name": "WAMO · 万模汇",
+      "homepage": "https://aiwmh.com/",
+      "registrationUrl": "https://aiwmh.com/sign-up",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "domestic-model",
+        "codex"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "xiaochen",
+      "name": "小辰 AI 中转站",
+      "homepage": "https://api.208314.xyz/",
+      "registrationUrl": "https://api.208314.xyz/login",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "domestic-model",
+        "glm",
+        "kimi",
+        "deepseek",
+        "new-api"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "pingcode",
+      "name": "PingCode AI",
+      "homepage": "https://pingcode.ai/",
+      "registrationUrl": "https://pingcode.ai/login",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "gemini",
+        "domestic-model",
+        "codex"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "x-dun",
+      "name": "x-盾中转站",
+      "homepage": "https://key.x-dun.com/",
+      "registrationUrl": "https://key.x-dun.com/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "litehub",
+      "name": "LiteHub API",
+      "homepage": "https://www.litehub.cc/",
+      "registrationUrl": "https://www.litehub.cc/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 9,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "origincoder",
+      "name": "OriginCoder",
+      "homepage": "https://origincoder.com/",
+      "registrationUrl": "https://origincoder.com/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "gemini",
+        "codex",
+        "claude-code"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "superai",
+      "name": "SuperAI",
+      "homepage": "https://superai.sbs/",
+      "registrationUrl": "https://superai.sbs/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "gemini",
+        "deepseek"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "tokenworks-dev",
+      "name": "TokenWorks（tokenworks.dev）",
+      "homepage": "https://tokenworks.dev/zh/",
+      "registrationUrl": "https://tokenworks.dev/register",
+      "status": "automated-access-blocked",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "codex",
+        "new-api"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 9,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "chaselux",
+      "name": "追光API（ChaseLux）",
+      "homepage": "https://chaselux.com/",
+      "registrationUrl": "https://chaselux.com/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "claude",
+        "gpt",
+        "gemini",
+        "grok",
+        "domestic-model",
+        "codex",
+        "claude-code"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "iagent",
+      "name": "iAgent",
+      "homepage": "https://ai.iagent.dev/",
+      "registrationUrl": "https://ai.iagent.dev/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "gpt",
+        "claude",
+        "codex",
+        "claude-code"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "coderplan",
+      "name": "CoderPlan",
+      "homepage": "https://coderplan.ai/",
+      "registrationUrl": "https://coderplan.ai/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "claude",
+        "gpt",
+        "gemini",
+        "grok",
+        "codex",
+        "claude-code",
+        "domestic-model"
+      ],
+      "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "ramofio",
+      "name": "RamoFio",
+      "homepage": "https://ramofio.com/",
+      "registrationUrl": "https://ramofio.com/register",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "claude",
+        "gpt",
+        "gemini",
+        "codex",
+        "claude-code"
       ],
       "verifiedAt": "2026-12-15",
       "score": 10,
