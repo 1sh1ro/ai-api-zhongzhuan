@@ -2481,16 +2481,18 @@
       "verifiedAt": "2026-12-14"
     },
     {
-      "id": "cscxigua::免费额度::deepseek-v4.1-flash",
+      "id": "cscxigua::按量计费-超省版::deepseek-v4.1-flash",
       "stationId": "cscxigua",
-      "groupKey": "免费额度",
-      "groupName": "免费额度",
+      "groupKey": "按量计费-超省版",
+      "groupName": "按量计费 · 超省版",
       "modelId": "deepseek-v4.1-flash",
-      "pricingMode": "free",
-      "note": "DeepSeek 超省版（deepseek-v4.1-flash-eco）活动期间不扣余额：服务条款第 3 条与 /guides/free-deepseek.html 明确写「不扣费」「不扣余额」，公开目录接口对该型号返回输入/输出单价 0。同一站点价格页仍把该型号标为「1.0折 $0.03 / $0.12 每百万 token」，与上述口径不一致，此处如实记录；不按 0x 参与数值排序",
-      "sourceKind": "official-terms",
-      "sourceUrl": "https://www.cscxigua.com/guides/free-deepseek.html",
-      "verifiedAt": "2026-12-14"
+      "pricingMode": "absolute_usd",
+      "inputUsdPer1M": 0.036,
+      "outputUsdPer1M": 0.144,
+      "note": "DeepSeek 超省版 1214（deepseek-v4.1-flash-eco）输入 $0.036、输出 $0.144 / 1M，官方 $0.3 / $1.2（约 0.12x）；2026-12-15 起取消活动期免费，改为按实际用量计费",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://www.cscxigua.com/hub-api/catalog",
+      "verifiedAt": "2026-12-15"
     }
   ]
 }
