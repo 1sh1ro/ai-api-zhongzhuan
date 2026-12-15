@@ -610,12 +610,13 @@
       "homepage": "https://teapotrouter.com/",
       "registrationUrl": "https://teapotrouter.com/",
       "tags": ["api-gateway", "api-relay", "gpt", "claude"],
-      "summary": "按量付费双协议网关，一个 Key 同时支持 Claude Code 与 OpenAI SDK / Codex；价格公开，提供免登录 JSON 接口 /api/pricing，当前模型 gpt-6.1-sol、gpt-6-astra；域名 2026-10-17 注册的新站，接受待核验标注。首页可访问（2026-11-04）。",
+      "summary": "运营方提交（2026-12-15 更新）。按量付费双协议网关，一个 Key 同时支持 Claude Code 与 OpenAI SDK / Codex；免登录 JSON 接口 /api/pricing 列出 13 个型号，标准账户按分组折扣计价：Codex 组为官方价 0.065 倍、Claude Code 组为 0.34 倍。最低充值 $3，余额永不过期，每笔请求在工作台账本逐条可查；首充可参与抽奖，最高加赠 60% 额度。域名 2026-10-17 注册。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-11-04",
+      "verifiedAt": "2026-12-15",
       "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/36"},
-        {"type": "public-pricing-api", "url": "https://teapotrouter.com/api/pricing"}
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/106"},
+        {"type": "public-pricing-api", "url": "https://teapotrouter.com/api/pricing"},
+        {"type": "official-pricing", "url": "https://teapotrouter.com/zh/pricing"}
       ]
     },
     {
@@ -744,13 +745,13 @@
       "homepage": "https://otterapi.top/",
       "registrationUrl": "https://otterapi.top/register",
       "tags": ["api-relay", "gpt", "claude", "codex", "low-multiplier"],
-      "summary": "运营方自荐：纯按量计费，站内额度 ¥1 = $1；同时提供 OpenAI Responses、Chat Completions 与 Anthropic Messages 入口。分组 plus 福利-不降智 0.08、cc-kiro 0.13、Claude AWS 0.35。注册或用兑换码 OTTER01 可领 $0.1 试用额度（每账号限一次）。数据截至 2026-12-03。",
+      "summary": "运营方自荐（2026-12-15 更新）。纯按量计费，站内额度 ¥1 = $1；同时提供 OpenAI Responses、Chat Completions 与 Anthropic Messages 入口。公开价格源 /pricing.json 当前列出 51 个型号、20 个分组、220 条分组报价，其中 plus 福利-不降智 0.08、cc-kiro 0.13、cc-kiro-正价 0.48、Gemini 反重力-Cursor 0.5、Grok Ultra 0.22。注册或用兑换码 OTTER01 可领 $0.1 试用额度（每账号限一次）。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-15",
       "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/62"},
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/100"},
         {"type": "official-website", "url": "https://otterapi.top/"},
-        {"type": "public-pricing-api", "url": "https://otterapi.top/api/v1/model-plaza"}
+        {"type": "public-pricing-api", "url": "https://otterapi.top/pricing.json"}
       ]
     },
     {
@@ -804,11 +805,11 @@
       "homepage": "https://11book.ai/",
       "registrationUrl": "https://11book.ai/login",
       "tags": ["api-relay", "gpt", "claude", "codex"],
-      "summary": "运营方自荐：OpenAI 兼容 Chat Completions 与 Responses，另有 claudecode 分组；按美元余额扣费，站内 ¥7.3 = $1 额度，codex 分组 0.065、claudecode 与 default 分组 0.34。注册仅允许白名单域名邮箱，需验证码与人机验证。数据截至 2026-12-03。",
+      "summary": "运营方自荐（2026-12-15 更新）。OpenAI 兼容 Chat Completions 与 Responses，另有 claudecode / default / vip 分组；按美元余额扣费，站内 ¥7.3 = $1 额度，codex 分组 0.065、claudecode 与 default 分组 0.34、vip 1.0。公开价格接口 /api/pricing 当前列出 33 个型号。注册仅允许白名单域名邮箱，需验证码与人机验证。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-15",
       "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/73"},
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/103"},
         {"type": "official-website", "url": "https://11book.ai/"},
         {"type": "public-pricing-api", "url": "https://11book.ai/api/pricing"}
       ]
@@ -980,11 +981,12 @@
       "homepage": "https://kunavo.com/zh",
       "registrationUrl": "https://kunavo.com/zh/app/signup",
       "tags": ["api-gateway", "gpt", "claude", "image-workbench", "api-relay"],
-      "summary": "运营者提交；OpenAI 兼容网关，支持 Chat Completions、Responses 与 Anthropic Messages，公开 llms.txt 列出型号与端点。预付余额 $10 起充，按分模型单价计费：Claude Sonnet 5.5 输入 $1.40、输出 $7.00 每百万 Token（约官方价 0.7x），缓存单列，未提供全站统一倍率。注册支持 Google 登录与工作邮箱登录链接，无邀请码。",
+      "summary": "运营者提交（2026-12-15 更新）。OpenAI 兼容网关，支持 Chat Completions、Responses 与 Anthropic Messages。公开价格源 /pricing.json 按型号给出美元单价，未设全站统一倍率：Claude 系列统一为官方价 0.7 倍，GPT 系列为 0.4 倍，缓存单价单列。预付余额 $10 起充，注册支持 Google 登录与工作邮箱登录链接，无邀请码。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-15",
       "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/92"},
+        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/101"},
+        {"type": "public-pricing-api", "url": "https://kunavo.com/pricing.json"},
         {"type": "official-website", "url": "https://kunavo.com/zh"}
       ]
     },
