@@ -461,7 +461,7 @@
       "id": "znbcode",
       "name": "znbcode",
       "homepage": "https://znbcode.com/",
-      "registrationUrl": "https://znbcode.com/register?aff=NAV-1SH1RO",
+      "registrationUrl": "https://znbcode.com/register?aff=5QT5Y74LCPFN",
       "tags": ["gpt", "codex", "claude", "gemini", "grok", "deepseek", "kimi", "domestic-model", "low-multiplier", "api-relay"],
       "summary": "运营方提交（2026-12-15 更新）；按量计费，充值 ¥1 = $1 额度，支持支付宝、微信、USDT。公开价格接口当前列出 30 余个分组：GPT 侧 znb-gpt-特惠 0.06x、plus-不降智 0.2x、pro-不降智 0.3x、官key 0.4x，Claude 侧 znb-claude-特惠 0.15x、kiro-稳定 0.4x、cursor-稳定 0.7x、cc-max-满血 1.5x、cc-max-x20-官key 1.8x，Grok 0.2x、Gemini 0.7x。GPT、Claude、Gemini、Grok 的参考价是厂商美元官方价，按汇率 6.70 折算约为官方价的 0.009x–0.27x。DeepSeek 0.1x、GLM 0.3x、Kimi 0.3x，参考价是人民币官方价，不再折算。生图按张计费：gpt-image-特惠 ¥0.06、gpt-image-原生 ¥0.12。支持 Anthropic /v1/messages、OpenAI /v1/chat/completions 与 /v1/responses、Gemini /v1beta。",
       "status": "registration-page-reachable",
