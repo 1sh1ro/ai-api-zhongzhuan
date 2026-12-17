@@ -121,6 +121,7 @@
   <url><loc>https://ai.xulas.fun/stations/coderplan.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://ai.xulas.fun/stations/ramofio.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://ai.xulas.fun/stations/yituo.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ai.xulas.fun/stations/minimax-relay-supplier.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://ai.xulas.fun/models/gpt-6-astra.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai.xulas.fun/models/gpt-6-1-sol.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai.xulas.fun/models/gpt-6-1-terra.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
@@ -154,4 +155,6 @@
   <url><loc>https://ai.xulas.fun/models/domestic-model.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai.xulas.fun/models/kimi-k3.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://ai.xulas.fun/models/kimi-k3-1-pro.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.xulas.fun/models/minimax-m3-1-flash.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ai.xulas.fun/models/minimax-m3.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 </urlset>

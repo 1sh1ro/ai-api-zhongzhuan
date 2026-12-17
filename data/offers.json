@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-17",
   "note": "报价来源于 README 六张价格表与各站点公开价格接口。每条报价保留原文口径、来源链接与核验日期；pricingMode 说明折算方式。",
   "offers": [
     {
@@ -262,7 +262,6 @@
       "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
-
     {
       "id": "apikey-fun::claude-plus::claude-sonnet-5-5",
       "stationId": "apikey-fun",
@@ -378,7 +377,6 @@
       "sourceUrl": "https://apikey.fun/api/v1/pricing/groups",
       "verifiedAt": "2026-09-03"
     },
-
     {
       "id": "aizzz::gpt-fupin::gpt-6-sol",
       "stationId": "aizzz",
@@ -483,7 +481,6 @@
       "sourceUrl": "https://api.aizzz.xyz/pricing",
       "verifiedAt": "2026-08-29"
     },
-
     {
       "id": "aijws::guomo::domestic-model",
       "stationId": "aijws",
@@ -510,7 +507,6 @@
       "sourceUrl": "https://api.aijws.com/keys",
       "verifiedAt": "2026-08-27"
     },
-
     {
       "id": "horizon-api::gpt-sale::gpt-6-sol",
       "stationId": "horizon-api",
@@ -567,7 +563,6 @@
       "sourceUrl": "https://api.honglin.asia/profile",
       "verifiedAt": "2026-08-29"
     },
-
     {
       "id": "fastai-token::openai-welfare::gpt-6-sol",
       "stationId": "fastai-token",
@@ -633,7 +628,6 @@
       "sourceUrl": "https://www.fastaitoken.com/available-channels",
       "verifiedAt": "2026-08-27"
     },
-
     {
       "id": "molifang::plus::gpt-6-sol",
       "stationId": "molifang",
@@ -660,8 +654,6 @@
       "sourceUrl": "https://molifangapi.com/",
       "verifiedAt": "2026-08-27"
     },
-
-
     {
       "id": "znbcode::gpt-tehui::gpt-6-sol",
       "stationId": "znbcode",
@@ -856,7 +848,6 @@
       "sourceUrl": "https://znbcode.com/api/v1/model-plaza",
       "verifiedAt": "2026-12-15"
     },
-
     {
       "id": "yangwang::gpt-luna::gpt-6-luna",
       "stationId": "yangwang",
@@ -922,7 +913,6 @@
       "sourceUrl": "https://ai.yangwang.name/",
       "verifiedAt": "2026-08-29"
     },
-
     {
       "id": "hezu-bus::krio::claude-opus-5",
       "stationId": "hezu-bus",
@@ -988,7 +978,6 @@
       "sourceUrl": "https://hezu.ink/register",
       "verifiedAt": "2026-08-29"
     },
-
     {
       "id": "kaigpt::openai::gpt-6-sol",
       "stationId": "kaigpt",
@@ -1015,7 +1004,6 @@
       "sourceUrl": "https://gptzzz.ai/model-plaza",
       "verifiedAt": "2026-09-26"
     },
-
     {
       "id": "anticode::chatgpt-sale::gpt-6-sol",
       "stationId": "anticode",
@@ -1081,7 +1069,6 @@
       "sourceUrl": "https://anticode.cn/pricing",
       "verifiedAt": "2026-08-27"
     },
-
     {
       "id": "linkagi::gpt-6.1-sol-plus::gpt-6.1-sol",
       "stationId": "linkagi",
@@ -1136,7 +1123,6 @@
       "sourceUrl": "https://api.linktoagi.com/api/pricing",
       "verifiedAt": "2026-12-15"
     },
-
     {
       "id": "dayway::gpt-5.6-sol::gpt-5.6-sol",
       "stationId": "dayway",
@@ -1151,7 +1137,6 @@
       "sourceUrl": "https://dayway.site/pricing",
       "verifiedAt": "2026-08-23"
     },
-
     {
       "id": "4router::gptpro::gpt-6-sol",
       "stationId": "4router",
@@ -1204,7 +1189,6 @@
       "sourceUrl": "https://4router.net/pricing",
       "verifiedAt": "2026-08-27"
     },
-
     {
       "id": "zerouter::gpt-5.5::gpt-5.5",
       "stationId": "zerouter",
@@ -1313,7 +1297,6 @@
       "sourceUrl": "https://www.zerouter.ai/pricing",
       "verifiedAt": "2026-10-18"
     },
-
     {
       "id": "modelrush::deepseek::deepseek-v4.1-flash",
       "stationId": "modelrush",
@@ -1341,7 +1324,6 @@
       "sourceUrl": "https://modelrush.ai/pricing",
       "verifiedAt": "2026-09-25"
     },
-
     {
       "id": "beeapi::grok::grok-4.6",
       "stationId": "beeapi",
@@ -1356,7 +1338,6 @@
       "sourceUrl": "https://beeapi.ai/",
       "verifiedAt": "2026-09-26"
     },
-
     {
       "id": "krill-ai::week::gpt-6-sol",
       "stationId": "krill-ai",
@@ -1383,7 +1364,6 @@
       "sourceUrl": "https://www.krill-ai.net/",
       "verifiedAt": "2026-08-27"
     },
-
     {
       "id": "aike-api::doubao::doubao-pro",
       "stationId": "aike-api",
@@ -1397,7 +1377,6 @@
       "sourceUrl": "https://ai.wisech.com/pricing",
       "verifiedAt": "2026-08-27"
     },
-
     {
       "id": "onomeo::free::deepseek-v4.1-flash",
       "stationId": "onomeo",
@@ -1410,7 +1389,6 @@
       "sourceUrl": "https://onomeo.com/zh/models",
       "verifiedAt": "2026-09-25"
     },
-
     {
       "id": "api-nebula::cc-05::claude-opus-5",
       "stationId": "api-nebula",
@@ -1528,7 +1506,6 @@
       "sourceUrl": "https://api.yhlxj.ai/A89Bk1",
       "verifiedAt": "2026-10-17"
     },
-
     {
       "id": "znbcode::cc-max-official::claude-opus-5-5",
       "stationId": "znbcode",
@@ -1543,7 +1520,6 @@
       "sourceUrl": "https://znbcode.com/api/v1/model-plaza",
       "verifiedAt": "2026-12-15"
     },
-
     {
       "id": "aizzz::gpt-tejia::gpt-6-sol",
       "stationId": "aizzz",
@@ -1648,7 +1624,6 @@
       "sourceUrl": "https://api.aizzz.xyz/pricing",
       "verifiedAt": "2026-08-29"
     },
-
     {
       "id": "hezu-bus::claude-russia::claude-opus-5",
       "stationId": "hezu-bus",
@@ -1675,7 +1650,6 @@
       "sourceUrl": "https://hezu.ink/register",
       "verifiedAt": "2026-08-29"
     },
-
     {
       "id": "4router::gift::gpt-6-sol",
       "stationId": "4router",
@@ -1689,8 +1663,6 @@
       "sourceUrl": "https://4router.net/pricing",
       "verifiedAt": "2026-08-27"
     },
-
-
     {
       "id": "fastai-token::openai-backup::gpt-6-sol",
       "stationId": "fastai-token",
@@ -1704,7 +1676,6 @@
       "sourceUrl": "https://www.fastaitoken.com/available-channels",
       "verifiedAt": "2026-08-27"
     },
-
     {
       "id": "zerouter::gpt-5.6-terra::gpt-5.6-terra",
       "stationId": "zerouter",
@@ -1718,7 +1689,6 @@
       "sourceUrl": "https://www.zerouter.ai/pricing",
       "verifiedAt": "2026-10-18"
     },
-
     {
       "id": "relaycore::gpt-welfare::gpt-6-sol",
       "stationId": "relaycore",
@@ -1803,7 +1773,6 @@
       "sourceUrl": "https://relaycore.cn/model-market",
       "verifiedAt": "2026-11-03"
     },
-
     {
       "id": "keyzhi::gpt-ref::gpt-6-sol",
       "stationId": "keyzhi",
@@ -3179,6 +3148,34 @@
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://kunavo.com/pricing.json",
       "verifiedAt": "2026-12-15"
+    },
+    {
+      "id": "minimax-relay-supplier::自有账号池直供::minimax-m3-1-flash",
+      "stationId": "minimax-relay-supplier",
+      "groupKey": "自有账号池直供",
+      "groupName": "自有账号池直供",
+      "modelId": "minimax-m3-1-flash",
+      "pricingMode": "absolute_usd",
+      "inputUsdPer1M": 0.05,
+      "outputUsdPer1M": 0.18,
+      "note": "MiniMax-M3.1-Flash 输入 $0.05 / 输出 $0.18 每 1M（官方 $0.15 / $0.60，按输入:输出 3:1 加权约 0.31x）；批量输出可到 $0.15",
+      "sourceKind": "public-pricing-json",
+      "sourceUrl": "https://relay.xawd.my.id/pricing.json",
+      "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "minimax-relay-supplier::自有账号池直供::minimax-m3",
+      "stationId": "minimax-relay-supplier",
+      "groupKey": "自有账号池直供",
+      "groupName": "自有账号池直供",
+      "modelId": "minimax-m3",
+      "pricingMode": "absolute_usd",
+      "inputUsdPer1M": 0.15,
+      "outputUsdPer1M": 0.54,
+      "note": "MiniMax-M3 输入 $0.15 / 输出 $0.54 每 1M（官方 $0.30 / $1.20，按输入:输出 3:1 加权约 0.49x）；批量输出可到 $0.50",
+      "sourceKind": "public-pricing-json",
+      "sourceUrl": "https://relay.xawd.my.id/pricing.json",
+      "verifiedAt": "2026-12-17"
     }
   ]
 }

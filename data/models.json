@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-17",
   "note": "官方基准价，单位美元/百万 Token（智谱按人民币/百万 Token）。价格为厂商公开定价页的标准（短上下文）档，不含 Batch、区域端点、加急等溢价。",
   "models": [
     {
@@ -442,6 +442,34 @@
       "officialNote": "定价页价格表未公开渲染，暂缺官方基准",
       "officialSourceUrl": "https://platform.kimi.com/docs/pricing/chat",
       "officialCheckedAt": "2026-11-03"
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "vendor": "MiniMax",
+      "family": "domestic",
+      "displayName": "MiniMax M3.1 Flash",
+      "official": {
+        "currency": "USD",
+        "inputPer1M": 0.15,
+        "outputPer1M": 0.6,
+        "cacheReadPer1M": 0.015
+      },
+      "officialSourceUrl": "https://platform.minimax.io/docs/guides/pricing",
+      "officialCheckedAt": "2026-12-17"
+    },
+    {
+      "id": "minimax-m3",
+      "vendor": "MiniMax",
+      "family": "domestic",
+      "displayName": "MiniMax M3",
+      "official": {
+        "currency": "USD",
+        "inputPer1M": 0.3,
+        "outputPer1M": 1.2,
+        "cacheReadPer1M": 0.06
+      },
+      "officialSourceUrl": "https://platform.minimax.io/docs/guides/pricing",
+      "officialCheckedAt": "2026-12-17"
     }
   ]
 }

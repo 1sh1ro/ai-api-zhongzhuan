@@ -50,6 +50,8 @@
     "loopai::grok-ultra::grok-4.6",
     "loopai::gemini-ultra::gemini-3.8-flash",
     "linkagi::gpt-6.1-sol-plus::gpt-6.1-sol",
-    "linkagi::gpt-6.1-sol-sale::gpt-6.1-sol"
+    "linkagi::gpt-6.1-sol-sale::gpt-6.1-sol",
+    "minimax-relay-supplier::自有账号池直供::minimax-m3-1-flash",
+    "minimax-relay-supplier::自有账号池直供::minimax-m3"
   ]
 }

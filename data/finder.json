@@ -4,9 +4,9 @@
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 90,
-    "models": 33,
-    "offers": 158
+    "stations": 91,
+    "models": 35,
+    "offers": 160
   },
   "stations": [
     {
@@ -1681,6 +1681,25 @@
       "score": 10,
       "grade": "D",
       "affiliate": false
+    },
+    {
+      "id": "minimax-relay-supplier",
+      "name": "MiniMax 直供推理中转",
+      "homepage": "https://relay.xawd.my.id/",
+      "registrationUrl": "https://relay.xawd.my.id/",
+      "status": "manual-verification-required",
+      "tags": [
+        "domestic-model",
+        "api-relay",
+        "minimax",
+        "paid-relay",
+        "openai-compatible",
+        "anthropic-compatible"
+      ],
+      "verifiedAt": "2026-12-17",
+      "score": 67.7,
+      "grade": "B",
+      "affiliate": false
     }
   ],
   "models": [
@@ -1914,6 +1933,20 @@
       "family": "kimi",
       "officialInputCny": null,
       "officialOutputCny": null
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "family": "domestic",
+      "officialInputCny": 1,
+      "officialOutputCny": 4.02
+    },
+    {
+      "id": "minimax-m3",
+      "name": "MiniMax M3",
+      "family": "domestic",
+      "officialInputCny": 2.01,
+      "officialOutputCny": 8.04
     }
   ],
   "offers": [
@@ -4023,6 +4056,26 @@
       "note": "页面 2.2x，约 3.1 折（约 0.31x）"
     },
     {
+      "stationId": "minimax-relay-supplier",
+      "modelId": "minimax-m3-1-flash",
+      "modelName": "MiniMax M3.1 Flash",
+      "family": "domestic",
+      "group": "自有账号池直供",
+      "ratio": 0.325,
+      "perRequestCny": null,
+      "inputCny": 0.335,
+      "outputCny": 1.206,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-17",
+      "risk": {
+        "level": "pool",
+        "label": "号池"
+      },
+      "note": "MiniMax-M3.1-Flash 输入 $0.05 / 输出 $0.18 每 1M（官方 $0.15 / $0.60，按输入:输出 3:1 加权约 0.31x）；批量输出可到 $0.15"
+    },
+    {
       "stationId": "teapot-router",
       "modelId": "claude-sonnet-5-5",
       "modelName": "Claude Sonnet 5.5",
@@ -4310,6 +4363,26 @@
       "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "按量计费：gpt-6-luna 输入 $0.04、输出 $0.20 / 1M（官方 $0.1 / $0.5，0.4x）"
+    },
+    {
+      "stationId": "minimax-relay-supplier",
+      "modelId": "minimax-m3",
+      "modelName": "MiniMax M3",
+      "family": "domestic",
+      "group": "自有账号池直供",
+      "ratio": 0.4875,
+      "perRequestCny": null,
+      "inputCny": 1.005,
+      "outputCny": 3.618,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-17",
+      "risk": {
+        "level": "pool",
+        "label": "号池"
+      },
+      "note": "MiniMax-M3 输入 $0.15 / 输出 $0.54 每 1M（官方 $0.30 / $1.20，按输入:输出 3:1 加权约 0.49x）；批量输出可到 $0.50"
     },
     {
       "stationId": "zerouter",
