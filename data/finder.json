@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-15",
+  "builtAt": "2026-12-19",
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 90,
+    "stations": 89,
     "models": 33,
     "offers": 158
   },
@@ -1494,23 +1494,6 @@
         "gemini",
         "domestic-model",
         "codex"
-      ],
-      "verifiedAt": "2026-12-15",
-      "score": 10,
-      "grade": "D",
-      "affiliate": false
-    },
-    {
-      "id": "x-dun",
-      "name": "x-盾中转站",
-      "homepage": "https://key.x-dun.com/",
-      "registrationUrl": "https://key.x-dun.com/register",
-      "status": "registration-page-reachable",
-      "tags": [
-        "api-relay",
-        "claude",
-        "gpt",
-        "gemini"
       ],
       "verifiedAt": "2026-12-15",
       "score": 10,

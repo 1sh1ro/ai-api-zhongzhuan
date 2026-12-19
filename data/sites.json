@@ -1219,21 +1219,6 @@
       ]
     },
     {
-      "id": "x-dun",
-      "name": "x-盾中转站",
-      "homepage": "https://key.x-dun.com/",
-      "registrationUrl": "https://key.x-dun.com/register",
-      "tags": ["api-relay", "claude", "gpt", "gemini"],
-      "summary": "运营方自荐（2026-12-15 核对首页、注册页与价格页可访问）。OpenAI 兼容，Base URL `https://key.x-dun.com/v1`，一把 Key 覆盖 Claude / GPT / Gemini 三个系列共 31 个模型。按模型标价直接扣费，价格页即实际扣费价；人民币 1:1 充值，最低 ¥40，注册送 ¥1 一次性体验额度。",
-      "status": "registration-page-reachable",
-      "verifiedAt": "2026-12-15",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/86"},
-        {"type": "official-website", "url": "https://key.x-dun.com/"},
-        {"type": "official-pricing", "url": "https://key.x-dun.com/prices"}
-      ]
-    },
-    {
       "id": "litehub",
       "name": "LiteHub API",
       "homepage": "https://www.litehub.cc/",
