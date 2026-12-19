@@ -4,7 +4,7 @@
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 89,
+    "stations": 90,
     "models": 33,
     "offers": 158
   },
@@ -1661,6 +1661,25 @@
         "codex"
       ],
       "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "outrun",
+      "name": "Outrun AI",
+      "homepage": "https://outrun.to/",
+      "registrationUrl": "https://outrun.to/overview",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-gateway",
+        "gpt",
+        "claude",
+        "gemini",
+        "grok",
+        "image"
+      ],
+      "verifiedAt": "2026-12-19",
       "score": 10,
       "grade": "D",
       "affiliate": false
