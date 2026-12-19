@@ -1354,6 +1354,37 @@
         {"type": "official-website", "url": "https://www.yituohub.si/"},
         {"type": "official-pricing", "url": "https://www.yituohub.si/pricing"}
       ]
+    },
+    {
+      "id": "outrun",
+      "name": "Outrun AI",
+      "homepage": "https://outrun.to/",
+      "registrationUrl": "https://outrun.to/overview",
+      "tags": [
+        "api-gateway",
+        "gpt",
+        "claude",
+        "gemini",
+        "grok",
+        "image"
+      ],
+      "summary": "运营方自荐（2026-12-19）。预付费 OpenAI 兼容 AI API，一个 Key 可调用 117 个文本、图像、视频与语音模型；兼容 OpenAI Chat Completions 与 Responses，另支持 Anthropic Messages 与 Gemini native 格式，Base URL https://api.outrun.to/v1。按美元余额用量计费，无订阅、无月费；文本按 Token、图像按张、视频按输出秒数计费。公开价格接口 https://api.outrun.to/pricing 无需 Key 即可读取，价格页 https://outrun.to/pricing。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-19",
+      "sources": [
+        {
+          "type": "official-website",
+          "url": "https://outrun.to/"
+        },
+        {
+          "type": "official-docs",
+          "url": "https://outrun.to/docs/api"
+        },
+        {
+          "type": "public-pricing-api",
+          "url": "https://api.outrun.to/pricing"
+        }
+      ]
     }
   ]
 }
