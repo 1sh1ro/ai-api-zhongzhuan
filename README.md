@@ -49,7 +49,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | RelayCore | [RelayCore](https://relaycore.cn/register?aff=4YHY9CYXQSGH) | `GPT \| 福利` 分组页面标注 x0.05；`gpt-6-sol` / `gpt-6.1-sol` / `gpt-6-astra` / `gpt-5.6-terra` / `gpt-6.1-terra` 最终价按官方价复算约 0.05x；`gpt-5.6-sol` 基础价 $5 / $30 高于官方 $4 / $20，复算约 0.066x | 官网与模型广场可访问（2026-11-03）；[模型广场](https://relaycore.cn/model-market)；[Issue #19](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/19) |
 | ToToAPI | [ToToAPI](https://totoapi.cc/register) | 特惠 0.055x、稳定 0.092x、企业 0.12x；代表型号 gpt-6-astra、gpt-6.2-sol、gpt-6.1-sol、gpt-6-sol；注册送 $0.5，缓存写入免费 | 站长自荐（2026-12-11）；[模型广场](https://totoapi.cc/model-plaza)；[Issue #90](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/90) |
 | Key智API | [Key智API](https://aitokey.top/register?aff=572GKPJ8SWDX) | 运营方给出的 GPT 参考倍率 0.055x（指定分组的站内参考值，未按官方价折算）；模型广场需登录，实际以站内展示为准 | 注册页可访问（2026-11-04）；[Issue #31](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/31)；[Issue #41](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/41) |
-| 杨的中转小站 | [杨的中转小站](https://ai.yangwang.name/dashboard) | GPT luna 0.02x；ChatGPT Plus 福利 0.03x；PRO 0.15x | Issue 自述与用户截图；[Issue #4](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/4) |
 | Token-X | [Token-X](https://token-x.com/sign-up?aff=H4g2) | CodeX-Pro 订阅基础倍率 0.045x；月卡叠加 5—6.6 折后最低 0.0225x；试运营主要提供 GPT 系列模型，统一使用自建 Pro 20× 号池 | 用户提供套餐及活动信息；[Token-X](https://token-x.com/) |
 | API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | `gpt-6-sol` / `gpt-6.1-sol` 输入 ¥0.78、输出 ¥3.90 / 1M；`gpt-6-astra` ¥3.90 / ¥19.50；`gpt-5.6-sol` ¥1.95 / ¥11.70；输入/输出均约 0.0583x。站内 CODEX 分组 0.39x 单独记录 | 用户提供价格快照（2026-10-17）[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 | FastAI 模型 | [FastAI](https://www.fastaitoken.com/register?aff=AAYGR6B5HJA8) | OpenAI 福利 0.06x；普通 0.2x、备用 0.25x、Pro 0.3x | 限时标注；[可用渠道](https://www.fastaitoken.com/available-channels) |
@@ -109,7 +108,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | AIZZZ | [AIZZZ](https://api.aizzz.xyz/sign-up?aff=zAnM) | GROK 0.2x | 登录后可见；[模型广场](https://api.aizzz.xyz/pricing) |
 | LinkAGI | [LinkAGI](https://api.linktoagi.com/sign-up) | Grok 0.2x | 运营方更新（2026-12-15）；[公开价格 JSON](https://api.linktoagi.com/api/pricing) |
 | 合租巴士 | [合租巴士](https://hezu.ink/register) | `grok-特惠` 0.3x | 用户补充；[当前入口](https://hezubus.cc/p/) |
-| 杨的中转小站 | [杨的中转小站](https://ai.yangwang.name/dashboard) | 接入 Grok 4.6；倍率未单列 | Issue 自述；[Issue #4](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/4) |
 
 ## Gemini 倍率
 
@@ -148,7 +146,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | Horizon API | [Horizon API](https://api.honglin.asia/register?aff=FFEYRLUHUVMH) | image 页面倍率 1x，按 1:5 充值比折算约 0.2x | 用户提供截图；[注册页](https://api.honglin.asia/register?aff=FFEYRLUHUVMH) |
 | FastAI 模型 | [FastAI](https://www.fastaitoken.com/register?aff=AAYGR6B5HJA8) | 视频分组 1x | 登录后可见；具体可用模型以[可用渠道](https://www.fastaitoken.com/available-channels)为准 |
 | OrcaRouter | [OrcaRouter](https://www.orcarouter.ai/ref/ref_feec389da7083bc9a430) | 免费模型中含 `fish-audio/s2.1-pro-free` | [免费模型页](https://www.orcarouter.ai/zh-CN/offers)；[文档](https://docs.orcarouter.ai/) |
-| 杨的中转小站 | [杨的中转小站](https://ai.yangwang.name/dashboard) | Issue 自述提供免费生图，倍率未列 | [Issue #4](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/4) |
 | DayWay | [DayWay](https://dayway.site/) | 提供绘图工作台；该信息描述的是工作台，不等同于已核实的图像 API 分组 | 用户价格快照；[模型广场](https://dayway.site/pricing) |
 
 ## DeepSeek 与国产模型倍率
@@ -161,7 +158,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | TeamoRouter | [前往 TeamoRouter →](https://teamorouter.com/?i=5ffc6af2c3) | 99.9% off | GLM-5.3-Flash-Free、DeepSeek V4.1 Flash Free：输入 $0.0001 / 输出 $0.0004–0.0006。GLM-5.3、Kimi K3.1 Pro、Qwen3.8 Max 为 5 折 | 官网价格页（2026-11-11）；[价格页](https://teamorouter.com/models)；[Issue #48](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/48) |
 | Horizon API | [Horizon API](https://api.honglin.asia/register?aff=FFEYRLUHUVMH) | 国模羊毛 0.0002x（页面 0.001x，按 1:5 折算） | 截图标注限 GPT 订阅用户使用 | 用户提供截图；[注册页](https://api.honglin.asia/register?aff=FFEYRLUHUVMH) |
 | AIJWS | [AIJWS](https://api.aijws.com/register?aff=RMW5KZQC2PWJ) | `[限时]国模` 0.001x | 国产模型；部分分组受额度和稳定性影响 | [密钥分组选项](https://api.aijws.com/keys) |
-| 杨的中转小站 | [杨的中转小站](https://ai.yangwang.name/dashboard) | GLM-5.3/DeepSeek 低至 0.01x | 注册送余额；容量有限 | Issue 自述；[Issue #4](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/4) |
 | 水果 AI 中转站 | [水果 AI 中转站](https://www.cscxigua.com/a/u72c3d96205300659) | DeepSeek 超省版 0.12x（`deepseek-v4.1-flash-eco` 输入 $0.036、输出 $0.144 / 1M，官方 $0.30 / $1.20，1.2 折，2026-12-15 起按量计费）；极速版 0.84x（`deepseek-v4.1-flash-ultrafast` 输入 $0.252、输出 $1.008） | 运营方自荐（2026-12-14）；[公开目录接口](https://www.cscxigua.com/hub-api/catalog)；[Issue #91](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/91) |
 | AIZZZ | [AIZZZ](https://api.aizzz.xyz/sign-up?aff=zAnM) | 国产模型 0.3x；DeepSeek 0.7x | 登录后可见 | [模型广场](https://api.aizzz.xyz/pricing) |
 | znbcode | [znbcode](https://znbcode.com/register?aff=5QT5Y74LCPFN) | DeepSeek 0.1x、GLM / Kimi 0.3x | `znb-deepseek` 下的 `deepseek-v4.1-flash`，`znb-glm` 下的 `glm-5.3` / `glm-5.3-flash`，`znb-kimi` 下的 `kimi-k3` / `kimi-k3.1-pro`；参考价为人民币官方价，不再折算 | 运营方提交（2026-12-15）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24) |
