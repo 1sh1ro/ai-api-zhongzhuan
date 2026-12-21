@@ -2,7 +2,7 @@
 
 欢迎通过 Issue 或 Pull Request 补充 AI API 公益站、Token 中转站和 New API 服务。
 
-如果这个项目帮到了你，提交前先点一个 Star 支持一下：仓库的曝光和更多站点收录都靠它。
+提交 Issue 前请先点一个 Star，谢谢。
 
 ## 提交信息
 
