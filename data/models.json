@@ -18,11 +18,25 @@
       "officialCheckedAt": "2026-11-03"
     },
     {
+      "id": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "family": "gpt",
+      "displayName": "GPT-6.3 Astra",
+      "latest": true,
+      "official": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "outputPer1M": 40,
+        "cacheReadPer1M": 0.4
+      },
+      "officialSourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "officialCheckedAt": "2026-12-21"
+    },
+    {
       "id": "gpt-6.1-sol",
       "vendor": "OpenAI",
       "family": "gpt",
       "displayName": "GPT-6.1 Sol",
-      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 2,

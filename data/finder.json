@@ -5,8 +5,8 @@
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
     "stations": 81,
-    "models": 33,
-    "offers": 156
+    "models": 34,
+    "offers": 175
   },
   "stations": [
     {
@@ -135,8 +135,8 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 55.8,
-      "grade": "C",
+      "score": 66,
+      "grade": "B",
       "affiliate": false
     },
     {
@@ -469,7 +469,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 74.2,
+      "score": 74,
       "grade": "B",
       "affiliate": true
     },
@@ -822,7 +822,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 57,
+      "score": 57.9,
       "grade": "C",
       "affiliate": false
     },
@@ -840,7 +840,7 @@
         "low-multiplier"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 95.5,
+      "score": 91.1,
       "grade": "A",
       "affiliate": false
     },
@@ -915,7 +915,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 69.1,
+      "score": 61.2,
       "grade": "B",
       "affiliate": false
     },
@@ -1198,7 +1198,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 62.8,
+      "score": 62.4,
       "grade": "B",
       "affiliate": true
     },
@@ -1528,6 +1528,13 @@
       "officialOutputCny": 335
     },
     {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "officialInputCny": 53.6,
+      "officialOutputCny": 268
+    },
+    {
       "id": "gpt-6.1-sol",
       "name": "GPT-6.1 Sol",
       "family": "gpt",
@@ -1839,6 +1846,23 @@
       "note": "分组倍率 0.06x，参考价美元官方价，充值 ¥1=$1，按 6.70 折算约 0.009x"
     },
     {
+      "stationId": "znbcode",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "znb-gpt-特惠",
+      "ratio": 0.00896,
+      "perRequestCny": null,
+      "inputCny": 0.48,
+      "outputCny": 2.4,
+      "basis": "converted_ratio",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra 分组倍率 0.06x，充值 ¥1=$1，按 6.70 折算约 0.009x"
+    },
+    {
       "stationId": "apiniuma",
       "modelId": "gpt-6.1-sol",
       "modelName": "GPT-6.1 Sol",
@@ -1888,6 +1912,23 @@
       "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.08x × 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥0.16 / ¥0.80 每百万 Token"
+    },
+    {
+      "stationId": "otterapi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "plus 不降智（0.08倍率）",
+      "ratio": 0.01194,
+      "perRequestCny": null,
+      "inputCny": 0.64,
+      "outputCny": 3.2,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / plus 不降智（0.08倍率），官方 $8/$40 × 0.08，站内 ¥1 = $1，实付 ¥0.64 / ¥3.20 每百万 Token"
     },
     {
       "stationId": "otterapi",
@@ -1978,6 +2019,23 @@
       "note": "用户提供 Grok 0.014x，官网公开页暂未列出该价格，待核验"
     },
     {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Sale 标准短上下文（≤272K）",
+      "ratio": 0.01493,
+      "perRequestCny": null,
+      "inputCny": 0.8,
+      "outputCny": 4,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / Sale 标准短上下文（≤272K），公开表达式基准输入 8、输出 40 / 1M × 分组 0.1，按既有口径折算系数 0.1493，得到输入 ¥0.80、输出 ¥4.00 / 1M；缓存与长上下文另计"
+    },
+    {
       "stationId": "huanvel",
       "modelId": "grok-4.6",
       "modelName": "Grok 4.6",
@@ -2050,6 +2108,23 @@
         "label": "疑似 Kiro/逆向"
       },
       "note": "Kiro-Claude-1 分组 0.1147x × 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥0.2294 / ¥1.1471 每百万 Token"
+    },
+    {
+      "stationId": "otterapi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "优质pro不降智（0.12倍率）",
+      "ratio": 0.01791,
+      "perRequestCny": null,
+      "inputCny": 0.96,
+      "outputCny": 4.8,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / 优质pro不降智（0.12倍率），官方 $8/$40 × 0.12，实付 ¥0.96 / ¥4.80 每百万 Token"
     },
     {
       "stationId": "otterapi",
@@ -2223,6 +2298,40 @@
       "note": "gpt-6.1-sol / Plus 标准短上下文（≤272K），公开表达式基础输入 2、输出 10 / 1M × 分组 0.15，得到输入 ¥0.30、输出 ¥1.50 / 1M；缓存与长上下文另计"
     },
     {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Plus 标准短上下文（≤272K）",
+      "ratio": 0.02388,
+      "perRequestCny": null,
+      "inputCny": 1.28,
+      "outputCny": 6.4,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / Plus 标准短上下文（≤272K），表达式基准 $8/$40 × 分组 0.16 × 折算系数 0.1493，得到输入 ¥1.28、输出 ¥6.40 / 1M"
+    },
+    {
+      "stationId": "otterapi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "高性能pro不降智（0.16倍率）",
+      "ratio": 0.02388,
+      "perRequestCny": null,
+      "inputCny": 1.28,
+      "outputCny": 6.4,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / 高性能pro不降智（0.16倍率），官方 $8/$40 × 0.16，实付 ¥1.28 / ¥6.40 每百万 Token"
+    },
+    {
       "stationId": "apiniuma",
       "modelId": "claude-sonnet-5-5",
       "modelName": "Claude Sonnet 5.5",
@@ -2258,6 +2367,23 @@
       "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.2x，折算约 0.030x"
+    },
+    {
+      "stationId": "znbcode",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "znb-gpt-plus-不降智",
+      "ratio": 0.02985,
+      "perRequestCny": null,
+      "inputCny": 1.6,
+      "outputCny": 8,
+      "basis": "converted_ratio",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra 分组倍率 0.2x，折算约 0.030x"
     },
     {
       "stationId": "znbcode",
@@ -2328,6 +2454,23 @@
       "note": "分组倍率 0.22x × 站方基准 ¥2 / ¥6；站内 ¥1 = $1，实付 ¥0.44 / ¥1.32 每百万 Token"
     },
     {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Pro 标准短上下文（≤272K）",
+      "ratio": 0.03731,
+      "perRequestCny": null,
+      "inputCny": 2,
+      "outputCny": 10,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / Pro 标准短上下文（≤272K），表达式基准 $8/$40 × 分组 0.25 × 折算系数 0.1493，得到输入 ¥2.00、输出 ¥10.00 / 1M"
+    },
+    {
       "stationId": "znbcode",
       "modelId": "gpt-6-sol",
       "modelName": "GPT-6 Sol",
@@ -2343,6 +2486,23 @@
       "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.3x，折算约 0.045x"
+    },
+    {
+      "stationId": "znbcode",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "znb-gpt-pro-不降智",
+      "ratio": 0.04478,
+      "perRequestCny": null,
+      "inputCny": 2.4,
+      "outputCny": 12,
+      "basis": "converted_ratio",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra 分组倍率 0.3x，折算约 0.045x"
     },
     {
       "stationId": "dayway",
@@ -2515,6 +2675,23 @@
       "note": "公开价格接口列 grok-4.7 输入 $0.10、输出 $0.30 / 1M（约 0.05x）"
     },
     {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Pro+ 标准短上下文（≤272K）",
+      "ratio": 0.05224,
+      "perRequestCny": null,
+      "inputCny": 2.8,
+      "outputCny": 14,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / Pro+ 标准短上下文（≤272K），表达式基准 $8/$40 × 分组 0.35 × 折算系数 0.1493，得到输入 ¥2.80、输出 ¥14.00 / 1M"
+    },
+    {
       "stationId": "totoapi",
       "modelId": "gpt-6-astra",
       "modelName": "GPT-6 Astra",
@@ -2635,6 +2812,23 @@
     },
     {
       "stationId": "znbcode",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "znb-gpt-官key",
+      "ratio": 0.0597,
+      "perRequestCny": null,
+      "inputCny": 3.2,
+      "outputCny": 16,
+      "basis": "converted_ratio",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra 分组倍率 0.4x，折算约 0.060x"
+    },
+    {
+      "stationId": "znbcode",
       "modelId": "claude-sonnet-5-5",
       "modelName": "Claude Sonnet 5.5",
       "family": "claude",
@@ -2652,6 +2846,23 @@
         "label": "疑似 Kiro/逆向"
       },
       "note": "分组倍率 0.4x，折算约 0.060x；原「znb-cc-kiro」已改名"
+    },
+    {
+      "stationId": "yomiapi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "GPT 特惠线路优化",
+      "ratio": 0.06,
+      "perRequestCny": null,
+      "inputCny": 3.216,
+      "outputCny": 16.08,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra 分组倍率 0.06x × 官方价 $8 / $40；站内充值 ¥6.95 = $1 额度，实付 ¥3.216 / ¥16.08 每百万 Token"
     },
     {
       "stationId": "yomiapi",
@@ -2794,6 +3005,23 @@
         "label": "疑似 Kiro/逆向"
       },
       "note": "分组倍率 0.48x × 官方价 $10 / $50；站内 ¥1 = $1，实付 ¥4.80 / ¥24.00 每百万 Token"
+    },
+    {
+      "stationId": "apiniuma",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Codex-Gpt-1",
+      "ratio": 0.07354,
+      "perRequestCny": null,
+      "inputCny": 3.9417,
+      "outputCny": 19.7087,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra Codex-Gpt-1 分组 0.07354x × 官方价 $8 / $40；站内 ¥1 = $1，实付 ¥3.9417 / ¥19.7087 每百万 Token"
     },
     {
       "stationId": "zerouter",
@@ -3017,6 +3245,40 @@
       "note": "页面 0.4x，充值比 1:5，折算 0.08x"
     },
     {
+      "stationId": "yomiapi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "GPT Plus线路",
+      "ratio": 0.08,
+      "perRequestCny": null,
+      "inputCny": 4.288,
+      "outputCny": 21.44,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra 分组倍率 0.08x × 官方价 $8 / $40；充值 ¥6.95 = $1，实付 ¥4.288 / ¥21.44 每百万 Token"
+    },
+    {
+      "stationId": "otterapi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "满血不降智gpt-官key（0.6倍率）",
+      "ratio": 0.08955,
+      "perRequestCny": null,
+      "inputCny": 4.8,
+      "outputCny": 24,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra / 满血不降智gpt-官key（0.6倍率），官方 $8/$40 × 0.6，实付 ¥4.80 / ¥24.00 每百万 Token"
+    },
+    {
       "stationId": "otterapi",
       "modelId": "claude-fable-5-2",
       "modelName": "Claude Fable 5.2",
@@ -3120,6 +3382,23 @@
       "verifiedAt": "2026-09-26",
       "risk": null,
       "note": "官网标注按官方价 10% 计费（0.1x）"
+    },
+    {
+      "stationId": "yomiapi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "GPT Pro 高性能线路",
+      "ratio": 0.1,
+      "perRequestCny": null,
+      "inputCny": 5.36,
+      "outputCny": 26.8,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra 分组倍率 0.1x × 官方价 $8 / $40；充值 ¥6.95 = $1，实付 ¥5.36 / ¥26.80 每百万 Token"
     },
     {
       "stationId": "impact-relay",
@@ -3326,6 +3605,40 @@
       "note": "页面 0.8x，约 1.1 折（约 0.11x）"
     },
     {
+      "stationId": "cscxigua",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "按量计费",
+      "ratio": 0.114,
+      "perRequestCny": null,
+      "inputCny": 6.1104,
+      "outputCny": 30.552,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "公开目录接口 /hub-api/catalog：gpt-6.3-astra 输入 $0.912、输出 $4.56 / 1M，官方 $8 / $40（约 0.114x）；官方对照价由该接口同页给出"
+    },
+    {
+      "stationId": "apiniuma",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Codex-Gpt-2",
+      "ratio": 0.11766,
+      "perRequestCny": null,
+      "inputCny": 6.3066,
+      "outputCny": 31.5329,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra Codex-Gpt-2 分组 0.11766x × 官方价 $8 / $40；实付 ¥6.3066 / ¥31.5329 每百万 Token"
+    },
+    {
       "stationId": "api-nebula",
       "modelId": "gemini-4-argon",
       "modelName": "Gemini 4 Argon",
@@ -3443,6 +3756,23 @@
       "verifiedAt": "2026-09-03",
       "risk": null,
       "note": "页面 1x，按 Grok 4.6/4.5 展示价与官方价折算约 0.14x"
+    },
+    {
+      "stationId": "apiniuma",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Codex-Gpt-3",
+      "ratio": 0.14706,
+      "perRequestCny": null,
+      "inputCny": 7.8824,
+      "outputCny": 39.4121,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-21",
+      "risk": null,
+      "note": "gpt-6.3-astra Codex-Gpt-3 分组 0.14706x × 官方价 $8 / $40；实付 ¥7.8824 / ¥39.4121 每百万 Token"
     },
     {
       "stationId": "zerouter",
