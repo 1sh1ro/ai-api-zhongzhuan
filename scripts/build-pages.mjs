@@ -9,6 +9,7 @@ import {
   formatCny,
   formatMultiplier,
   formatDiscount,
+  formatTokensPerYuan,
   FAMILY_LABELS,
   officialCny,
 } from "../assets/pricing.js";
@@ -368,6 +369,8 @@ function offerTable(rowsForTable, { showStation = false, showModel = false }) {
           <th class="col-num">综合倍率</th>
           <th class="col-num">输入 ¥/M</th>
           <th class="col-num">输出 ¥/M</th>
+          <th class="col-num">¥1 输入 Token</th>
+          <th class="col-num">¥1 输出 Token</th>
           <th>来源</th>
           <th>核验</th>
         </tr>`;
@@ -384,6 +387,8 @@ function offerTable(rowsForTable, { showStation = false, showModel = false }) {
           <td class="col-num">${row.comparable ? `<strong class="ratio ${row.effectiveBlended < 1 ? "is-low" : ""}">${formatMultiplier(row.effectiveBlended)}</strong>` : '<span class="ratio-muted">—</span>'}</td>
           <td class="col-num">${formatCny(row.inputCny)}</td>
           <td class="col-num">${formatCny(row.outputCny)}</td>
+          <td class="col-num">${formatTokensPerYuan(row.inputCny)}</td>
+          <td class="col-num">${formatTokensPerYuan(row.outputCny)}</td>
           <td>${sourceCell(row)}</td>
           <td class="date-cell">${formatDate(row.verifiedAt)}</td>
         </tr>`;
@@ -749,7 +754,7 @@ function writeLlmsFiles() {
       if (!list.length) return null;
       const best = list[0];
       const station = siteById.get(best.stationId)?.name || best.stationId;
-      return `- ${model.displayName}：最低 ${formatMultiplier(best.effectiveBlended)}（${station}，${list.length} 站可比） · ${BASE}/models/${modelSlug(model.id)}.html`;
+      return `- ${model.displayName}：最低 ${formatMultiplier(best.effectiveBlended)}（${station}，${list.length} 站可比；¥1 输入 ${formatTokensPerYuan(best.inputCny)} / 输出 ${formatTokensPerYuan(best.outputCny)} Token） · ${BASE}/models/${modelSlug(model.id)}.html`;
     })
     .filter(Boolean);
 
@@ -796,6 +801,7 @@ ${leaderLines.join("\n")}
 - 综合倍率：站点单价 ÷ 官方单价（均为人民币 / 百万 tokens）。1.00x 等于官方价，0.10x 约为官方价的一折。
 - 充值系数：充 1 元人民币能换多少站内额度。
 - 分组倍率：同一模型不同线路的站内乘数，需结合充值系数才能和官方价比较。
+- 一块钱能买多少 Token：¥1 可买 Token 数 = 1,000,000 ÷ 该站点每百万 Token 的人民币单价，输入与输出分开计算。
 `;
 
   const stationLines = sites
@@ -884,6 +890,50 @@ const modelLeaders = models
   .sort((a, b) => b.count - a.count || a.model.displayName.localeCompare(b.model.displayName, "zh-CN"))
   .slice(0, 12);
 
+const modelVersion = (model) => {
+  const match = String(model.displayName).match(/\d+(?:\.\d+)?/);
+  return match ? Number(match[0]) : 0;
+};
+const latestModels = models
+  .filter((model) => model.latest)
+  .sort((a, b) => {
+    const order = Object.keys(FAMILY_LABELS);
+    const indexOf = (family) => (order.indexOf(family) === -1 ? order.length : order.indexOf(family));
+    return indexOf(a.family) - indexOf(b.family) || modelVersion(b) - modelVersion(a) || a.displayName.localeCompare(b.displayName, "zh-CN");
+  })
+  .map((model) => ({ model, best: bestStationRowsForModel(model.id)[0] || null }));
+
+const latestRowsHtml = latestModels
+  .map(({ model, best }) => {
+    const rate = model.official ? (model.official.currency === "CNY" ? 1 : config.fxCnyPerUsd) : 1;
+    const inputCny = model.official ? model.official.inputPer1M * rate : null;
+    const outputCny = model.official ? model.official.outputPer1M * rate : null;
+    const stationCell = best
+      ? `<a class="station-name" href="stations/${esc(best.stationId)}.html">${esc(siteById.get(best.stationId)?.name || best.stationId)}</a>`
+      : '<span class="ratio-muted">暂无可比报价</span>';
+    return `                <tr><td><a class="station-name" href="models/${esc(modelSlug(model.id))}.html">${esc(model.displayName)}</a></td><td class="col-num">${inputCny == null ? "—" : formatCny(inputCny)}</td><td class="col-num">${outputCny == null ? "—" : formatCny(outputCny)}</td><td>${stationCell}</td><td class="col-num">${best ? formatMultiplier(best.effectiveBlended) : "—"}</td><td class="col-num">${best ? formatTokensPerYuan(best.inputCny) : "—"}</td><td class="col-num">${best ? formatTokensPerYuan(best.outputCny) : "—"}</td></tr>`;
+  })
+  .join("\n");
+
+const latestSection = `<section class="panel" id="latest">
+          <div class="panel-head">
+            <div>
+              <p class="kicker">01 / LATEST MODELS</p>
+              <h2>最新模型：一块钱能买多少 Token</h2>
+            </div>
+            <p class="panel-desc">每个系列只取最新一代模型，按该模型当前最低价站点折算。¥1 输入 Token = 1,000,000 ÷ 该站点输入单价（人民币/百万 Token），输出同理；美元报价按 1 USD = ¥${esc(config.fxCnyPerUsd)} 折算。</p>
+          </div>
+          <p class="table-note">输入与输出分开计算，只反映标价，不包含缓存命中、长上下文加价和赠送额度。没有可比报价的模型显示「—」。</p>
+          <div class="table-wrap">
+            <table class="rank-table">
+              <thead><tr><th>模型</th><th class="col-num">官方输入 ¥/M</th><th class="col-num">官方输出 ¥/M</th><th>最低价站点</th><th class="col-num">本模型倍率</th><th class="col-num">¥1 输入 Token</th><th class="col-num">¥1 输出 Token</th></tr></thead>
+              <tbody>
+${latestRowsHtml}
+              </tbody>
+            </table>
+          </div>
+        </section>`;
+
 const snapshot = `<!-- SNAPSHOT:START -->
         <section class="panel" id="snapshot">
           <div class="panel-head">
@@ -896,12 +946,12 @@ const snapshot = `<!-- SNAPSHOT:START -->
           <p class="table-note">收录 ${sites.length} 个站点、${rows.length} 条报价，其中 ${comparable.length} 条口径统一可比。下表每个模型单独比较，列出该模型当前最低价的站点。</p>
           <div class="table-wrap">
             <table class="rank-table">
-              <thead><tr><th>模型</th><th class="col-num">官方输入 ¥/M</th><th class="col-num">官方输出 ¥/M</th><th>最低站点</th><th class="col-num">本模型倍率</th><th class="col-num">可比站点</th></tr></thead>
+              <thead><tr><th>模型</th><th class="col-num">官方输入 ¥/M</th><th class="col-num">官方输出 ¥/M</th><th>最低站点</th><th class="col-num">本模型倍率</th><th class="col-num">¥1 输入 Token</th><th class="col-num">¥1 输出 Token</th><th class="col-num">可比站点</th></tr></thead>
               <tbody>
 ${modelLeaders
   .map(({ model, best, count }) => {
     const rate = model.official ? (model.official.currency === "CNY" ? 1 : config.fxCnyPerUsd) : 1;
-    return `                <tr><td><a class="station-name" href="models/${esc(modelSlug(model.id))}.html">${esc(model.displayName)}</a></td><td class="col-num">${model.official ? formatCny(model.official.inputPer1M * rate) : "—"}</td><td class="col-num">${model.official ? formatCny(model.official.outputPer1M * rate) : "—"}</td><td><a class="station-name" href="stations/${esc(best.stationId)}.html">${esc(siteById.get(best.stationId)?.name || best.stationId)}</a></td><td class="col-num"><strong class="ratio is-low">${formatMultiplier(best.effectiveBlended)}</strong></td><td class="col-num">${count}</td></tr>`;
+    return `                <tr><td><a class="station-name" href="models/${esc(modelSlug(model.id))}.html">${esc(model.displayName)}</a></td><td class="col-num">${model.official ? formatCny(model.official.inputPer1M * rate) : "—"}</td><td class="col-num">${model.official ? formatCny(model.official.outputPer1M * rate) : "—"}</td><td><a class="station-name" href="stations/${esc(best.stationId)}.html">${esc(siteById.get(best.stationId)?.name || best.stationId)}</a></td><td class="col-num"><strong class="ratio is-low">${formatMultiplier(best.effectiveBlended)}</strong></td><td class="col-num">${formatTokensPerYuan(best.inputCny)}</td><td class="col-num">${formatTokensPerYuan(best.outputCny)}</td><td class="col-num">${count}</td></tr>`;
   })
   .join("\n")}
               </tbody>
@@ -918,6 +968,7 @@ ${modelLeaders
             <p class="table-note">说明：<a href="method.html">收录原则与核验方法</a> · <a href="faq.html">常见问题</a> · <a href="changelog.html">数据变更记录</a> · <a href="popular/index.html">人气榜</a> · <a href="topics/index.html">专题</a></p>
           </details>
         </section>
+        ${latestSection}
         <!-- SNAPSHOT:END -->`;
 
 const registrationBlock = `<!-- REGISTRATIONS:START --><!-- REGISTRATIONS:END -->`;
@@ -985,13 +1036,13 @@ if (indexHtml.includes("<!-- RECOMMEND:START -->") && indexHtml.includes("<!-- R
 const defaultModel = modelLeaders[0];
 if (defaultModel && indexHtml.includes("<!-- RANK-PRERENDER:START -->")) {
   const defaultRows = bestStationRowsForModel(defaultModel.model.id);
-  const rankHead = `              <thead id="rank-head"><tr><th class="col-rank">#</th><th>站点</th><th class="col-num">评分</th><th>分组</th><th class="col-num">本模型倍率</th><th class="col-num">输入 ¥/M</th><th class="col-num">输出 ¥/M</th><th class="col-num">相对官方价</th><th>核验</th></tr></thead>`;
+  const rankHead = `              <thead id="rank-head"><tr><th class="col-rank">#</th><th>站点</th><th class="col-num">评分</th><th>分组</th><th class="col-num">本模型倍率</th><th class="col-num">输入 ¥/M</th><th class="col-num">输出 ¥/M</th><th class="col-num">¥1 输入 Token</th><th class="col-num">¥1 输出 Token</th><th class="col-num">相对官方价</th><th>核验</th></tr></thead>`;
   const rankBody = `              <tbody id="rank-body">
 ${defaultRows
   .map((row, index) => {
     const score = stationScores.get(row.stationId);
     const discount = row.effectiveBlended != null ? formatDiscount(row.effectiveBlended) : "—";
-    return `                <tr><td class="col-rank">${String(index + 1).padStart(2, "0")}</td><td><a class="station-name" href="stations/${esc(row.stationId)}.html">${esc(siteById.get(row.stationId)?.name || row.stationId)}</a></td><td class="col-num">${score ? score.total.toFixed(1) : "—"}</td><td class="group-cell">${esc(row.groupName)}</td><td class="col-num"><strong class="ratio ${row.effectiveBlended < 1 ? "is-low" : ""}">${formatMultiplier(row.effectiveBlended)}</strong></td><td class="col-num">${formatCny(row.inputCny)}</td><td class="col-num">${formatCny(row.outputCny)}</td><td class="col-num">${esc(discount)}</td><td class="date-cell">${formatDate(row.verifiedAt)}</td></tr>`;
+    return `                <tr><td class="col-rank">${String(index + 1).padStart(2, "0")}</td><td><a class="station-name" href="stations/${esc(row.stationId)}.html">${esc(siteById.get(row.stationId)?.name || row.stationId)}</a></td><td class="col-num">${score ? score.total.toFixed(1) : "—"}</td><td class="group-cell">${esc(row.groupName)}</td><td class="col-num"><strong class="ratio ${row.effectiveBlended < 1 ? "is-low" : ""}">${formatMultiplier(row.effectiveBlended)}</strong></td><td class="col-num">${formatCny(row.inputCny)}</td><td class="col-num">${formatCny(row.outputCny)}</td><td class="col-num">${formatTokensPerYuan(row.inputCny)}</td><td class="col-num">${formatTokensPerYuan(row.outputCny)}</td><td class="col-num">${esc(discount)}</td><td class="date-cell">${formatDate(row.verifiedAt)}</td></tr>`;
   })
   .join("\n")}
               </tbody>`;

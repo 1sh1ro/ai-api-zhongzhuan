@@ -5,10 +5,11 @@ import {
   formatCny,
   formatMultiplier,
   formatDiscount,
+  formatTokensPerYuan,
 } from './assets/pricing.js';
 import { scoreStation, buildModelPercentiles } from './assets/scoring.js';
 
-const ASSET_VERSION = '2026-11-11e';
+const ASSET_VERSION = '2026-12-21a';
 
 const FAMILY_LABELS = {
   gpt: 'GPT',
@@ -248,6 +249,8 @@ const HEAD_STATION = `
     <th class="col-num">本模型倍率</th>
     <th class="col-num">输入 ¥/M</th>
     <th class="col-num">输出 ¥/M</th>
+    <th class="col-num">¥1 输入 Token</th>
+    <th class="col-num">¥1 输出 Token</th>
     <th class="col-num">相对官方价</th>
     <th>核验</th>
   </tr>`;
@@ -261,6 +264,8 @@ const HEAD_OFFER = `
     <th class="col-num">综合倍率</th>
     <th class="col-num">输入 ¥/M</th>
     <th class="col-num">输出 ¥/M</th>
+    <th class="col-num">¥1 输入 Token</th>
+    <th class="col-num">¥1 输出 Token</th>
     <th class="col-num">相对官方价</th>
     <th>口径</th>
     <th>备注</th>
@@ -324,7 +329,7 @@ function renderStationView() {
   const options = modelRankOptions();
   if (options.length === 0) {
     el.head.innerHTML = '';
-    renderEmptyTable(9);
+    renderEmptyTable(11);
     el.note.textContent = '暂无可比模型。';
     return;
   }
@@ -355,6 +360,8 @@ function renderStationView() {
         <td class="col-num">${ratioCell(row)}</td>
         <td class="col-num">${formatCny(row.inputCny)}</td>
         <td class="col-num">${formatCny(row.outputCny)}</td>
+        <td class="col-num">${formatTokensPerYuan(row.inputCny)}</td>
+        <td class="col-num">${formatTokensPerYuan(row.outputCny)}</td>
         <td class="col-num"><span class="discount">${formatDiscount(row.effectiveBlended)}</span></td>
         <td class="date-cell">${formatDate(row.verifiedAt)}</td>
       </tr>`;
@@ -363,7 +370,7 @@ function renderStationView() {
 
   const model = state.models.find((item) => item.id === selected);
   el.note.textContent = `${model ? model.displayName : selected} 有 ${rows.length} 个站点给出可换算的报价，按本模型倍率升序。换一个模型请用上方的模型选择，跨模型的倍率不做比较。`;
-  if (rows.length === 0) renderEmptyTable(9);
+  if (rows.length === 0) renderEmptyTable(11);
 }
 
 function renderOfferView() {
@@ -389,6 +396,8 @@ function renderOfferView() {
         <td class="col-num">${ratioCell(row)}</td>
         <td class="col-num">${formatCny(row.inputCny)}</td>
         <td class="col-num">${formatCny(row.outputCny)}</td>
+        <td class="col-num">${formatTokensPerYuan(row.inputCny)}</td>
+        <td class="col-num">${formatTokensPerYuan(row.outputCny)}</td>
         <td class="col-num"><span class="discount">${row.comparable ? formatDiscount(row.effectiveBlended) : '—'}</span></td>
         <td><span class="basis basis-${row.basis}">${escapeHTML(row.basisLabel)}</span></td>
         <td class="note-cell" title="${escapeHTML(row.note)}">${escapeHTML(row.note)}</td>
@@ -399,7 +408,7 @@ function renderOfferView() {
 
   const comparable = rows.filter((row) => row.comparable).length;
   el.note.textContent = `共 ${rows.length} 条报价，其中 ${comparable} 条口径统一参与排名。带「站内分组倍率」标签的条目因充值口径未披露，只展示原值。`;
-  if (rows.length === 0) renderEmptyTable(10);
+  if (rows.length === 0) renderEmptyTable(13);
 }
 
 function renderRanking() {

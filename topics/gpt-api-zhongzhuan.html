@@ -24,8 +24,8 @@
     <meta name="twitter:title" content="GPT API 中转站对比：官方价、综合倍率与核验记录 · AI API 比价雷达" />
     <meta name="twitter:description" content="以 OpenAI 官方价为基准，对比各中转站 GPT 系列的综合倍率、来源和核验日期，并提示号池类分组风险。" />
     <meta name="twitter:image" content="https://ai.xulas.fun/assets/og-cover.png" />
-    <link rel="stylesheet" href="../styles.css?v=2026-12-19a" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GPT API 中转怎么比价","description":"以 OpenAI 官方价为基准，对比各中转站 GPT 系列的综合倍率、来源和核验日期，并提示号池类分组风险。","dateModified":"2026-12-19","datePublished":"2026-11-11","author":{"@type":"Organization","name":"AI API 比价雷达"},"mainEntityOfPage":"https://ai.xulas.fun/topics/gpt-api-zhongzhuan.html"}</script>
+    <link rel="stylesheet" href="../styles.css?v=2026-12-21a" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GPT API 中转怎么比价","description":"以 OpenAI 官方价为基准，对比各中转站 GPT 系列的综合倍率、来源和核验日期，并提示号池类分组风险。","dateModified":"2026-12-21","datePublished":"2026-11-11","author":{"@type":"Organization","name":"AI API 比价雷达"},"mainEntityOfPage":"https://ai.xulas.fun/topics/gpt-api-zhongzhuan.html"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"GPT API 中转能替代官方 API 吗？","acceptedAnswer":{"@type":"Answer","text":"开发测试和批处理可以明显降低成本。生产环境、用户数据或需要发票时，仍建议官方 API，或至少保留可切换的官方通道。"}},{"@type":"Question","name":"为什么同一站点会有好几档 GPT 价格？","acceptedAnswer":{"@type":"Answer","text":"不同分组对应不同线路或上游，便宜的分组往往限制更多。请看分组名、来源和核验日期，不要只记一个最低数字。"}},{"@type":"Question","name":"怎么确认中转出来的真是该型号？","acceptedAnswer":{"@type":"Answer","text":"本站目前只记录公开价格和来源，不做真实调用验真。需要自己用小额请求核对模型标识、用量字段和输出质量。"}}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://ai.xulas.fun/"},{"@type":"ListItem","position":2,"name":"专题","item":"https://ai.xulas.fun/topics/"},{"@type":"ListItem","position":3,"name":"GPT API 中转","item":"https://ai.xulas.fun/topics/gpt-api-zhongzhuan.html"}]}</script>
   </head>
@@ -82,6 +82,8 @@
           <th class="col-num">综合倍率</th>
           <th class="col-num">输入 ¥/M</th>
           <th class="col-num">输出 ¥/M</th>
+          <th class="col-num">¥1 输入 Token</th>
+          <th class="col-num">¥1 输出 Token</th>
           <th>来源</th>
           <th>核验</th>
         </tr></thead><tbody>
@@ -94,6 +96,8 @@
           <td class="col-num"><strong class="ratio is-low">0.0043x</strong></td>
           <td class="col-num">¥0.058</td>
           <td class="col-num">¥0.290</td>
+          <td class="col-num">1724 万</td>
+          <td class="col-num">345 万</td>
           <td><a href="https://beiluoxi.xyz/api/provider/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.03</td>
         </tr>
@@ -106,6 +110,8 @@
           <td class="col-num"><strong class="ratio is-low">0.0071x</strong></td>
           <td class="col-num">¥0.096</td>
           <td class="col-num">¥0.478</td>
+          <td class="col-num">1046 万</td>
+          <td class="col-num">209 万</td>
           <td><a href="https://www.plusapi.cn/api/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.03</td>
         </tr>
@@ -118,6 +124,8 @@
           <td class="col-num"><strong class="ratio is-low">0.0075x</strong></td>
           <td class="col-num">¥0.100</td>
           <td class="col-num">¥0.500</td>
+          <td class="col-num">1000 万</td>
+          <td class="col-num">200 万</td>
           <td><a href="https://api.dxlingxiapi.top/api/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.03</td>
         </tr>
@@ -128,6 +136,8 @@
           <td><span class="basis basis-converted_ratio">分组倍率折算</span></td>
           <td class="raw-cell">0.060x 站内倍率</td>
           <td class="col-num"><strong class="ratio is-low">0.0090x</strong></td>
+          <td class="col-num">—</td>
+          <td class="col-num">—</td>
           <td class="col-num">—</td>
           <td class="col-num">—</td>
           <td><a href="https://znbcode.com/api/v1/model-plaza" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
@@ -142,6 +152,8 @@
           <td class="col-num"><strong class="ratio is-low">0.011x</strong></td>
           <td class="col-num">¥0.147</td>
           <td class="col-num">¥0.735</td>
+          <td class="col-num">680 万</td>
+          <td class="col-num">136 万</td>
           <td><a href="https://apiniuma.com/api/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.03</td>
         </tr>
@@ -154,6 +166,8 @@
           <td class="col-num"><strong class="ratio is-low">0.012x</strong></td>
           <td class="col-num">¥0.160</td>
           <td class="col-num">¥0.800</td>
+          <td class="col-num">625 万</td>
+          <td class="col-num">125 万</td>
           <td><a href="https://api.linktoagi.com/api/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -166,6 +180,8 @@
           <td class="col-num"><strong class="ratio is-low">0.012x</strong></td>
           <td class="col-num">¥0.160</td>
           <td class="col-num">¥0.800</td>
+          <td class="col-num">625 万</td>
+          <td class="col-num">125 万</td>
           <td><a href="https://otterapi.top/pricing.json" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -178,6 +194,8 @@
           <td class="col-num"><strong class="ratio is-low">0.012x</strong></td>
           <td class="col-num">¥0.160</td>
           <td class="col-num">¥0.800</td>
+          <td class="col-num">625 万</td>
+          <td class="col-num">125 万</td>
           <td><a href="https://otterapi.top/pricing.json" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -190,6 +208,8 @@
           <td class="col-num"><strong class="ratio is-low">0.012x</strong></td>
           <td class="col-num">¥0.800</td>
           <td class="col-num">¥4.00</td>
+          <td class="col-num">125 万</td>
+          <td class="col-num">25 万</td>
           <td><a href="https://otterapi.top/pricing.json" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -202,6 +222,8 @@
           <td class="col-num"><strong class="ratio is-low">0.012x</strong></td>
           <td class="col-num">¥0.160</td>
           <td class="col-num">¥0.960</td>
+          <td class="col-num">625 万</td>
+          <td class="col-num">104 万</td>
           <td><a href="https://otterapi.top/pricing.json" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -214,6 +236,8 @@
           <td class="col-num"><strong class="ratio is-low">0.016x</strong></td>
           <td class="col-num">¥0.400</td>
           <td class="col-num">¥2.40</td>
+          <td class="col-num">250 万</td>
+          <td class="col-num">41.7 万</td>
           <td><a href="https://otterapi.top/pricing.json" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -226,6 +250,8 @@
           <td class="col-num"><strong class="ratio is-low">0.018x</strong></td>
           <td class="col-num">¥0.120</td>
           <td class="col-num">¥0.600</td>
+          <td class="col-num">833 万</td>
+          <td class="col-num">167 万</td>
           <td><a href="https://otterapi.top/pricing.json" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -238,6 +264,8 @@
           <td class="col-num"><strong class="ratio is-low">0.022x</strong></td>
           <td class="col-num">¥0.300</td>
           <td class="col-num">¥1.50</td>
+          <td class="col-num">333 万</td>
+          <td class="col-num">66.7 万</td>
           <td><a href="https://api.linktoagi.com/api/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.15</td>
         </tr>
@@ -248,6 +276,8 @@
           <td><span class="basis basis-converted_ratio">分组倍率折算</span></td>
           <td class="raw-cell">0.200x 站内倍率</td>
           <td class="col-num"><strong class="ratio is-low">0.030x</strong></td>
+          <td class="col-num">—</td>
+          <td class="col-num">—</td>
           <td class="col-num">—</td>
           <td class="col-num">—</td>
           <td><a href="https://znbcode.com/api/v1/model-plaza" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
@@ -262,6 +292,8 @@
           <td class="col-num"><strong class="ratio is-low">0.030x</strong></td>
           <td class="col-num">¥0.400</td>
           <td class="col-num">¥2.00</td>
+          <td class="col-num">250 万</td>
+          <td class="col-num">50 万</td>
           <td><a href="https://huanvel.com/api/v1/model-plaza" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.03</td>
         </tr>
@@ -272,6 +304,8 @@
           <td><span class="basis basis-converted_ratio">分组倍率折算</span></td>
           <td class="raw-cell">0.300x 站内倍率</td>
           <td class="col-num"><strong class="ratio is-low">0.045x</strong></td>
+          <td class="col-num">—</td>
+          <td class="col-num">—</td>
           <td class="col-num">—</td>
           <td class="col-num">—</td>
           <td><a href="https://znbcode.com/api/v1/model-plaza" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
@@ -286,6 +320,8 @@
           <td class="col-num"><strong class="ratio is-low">0.045x</strong></td>
           <td class="col-num">¥1.15</td>
           <td class="col-num">¥6.90</td>
+          <td class="col-num">87 万</td>
+          <td class="col-num">14.5 万</td>
           <td><a href="https://dayway.site/pricing" rel="nofollow noopener" target="_blank">用户提交 ↗</a></td>
           <td class="date-cell">2026.08.23</td>
         </tr>
@@ -298,6 +334,8 @@
           <td class="col-num"><strong class="ratio is-low">0.050x</strong></td>
           <td class="col-num">¥0.670</td>
           <td class="col-num">¥3.35</td>
+          <td class="col-num">149 万</td>
+          <td class="col-num">29.9 万</td>
           <td><a href="https://relaycore.cn/model-market" rel="nofollow noopener" target="_blank">模型广场 ↗</a></td>
           <td class="date-cell">2026.11.03</td>
         </tr>
@@ -310,6 +348,8 @@
           <td class="col-num"><strong class="ratio is-low">0.050x</strong></td>
           <td class="col-num">¥0.670</td>
           <td class="col-num">¥3.35</td>
+          <td class="col-num">149 万</td>
+          <td class="col-num">29.9 万</td>
           <td><a href="https://relaycore.cn/model-market" rel="nofollow noopener" target="_blank">模型广场 ↗</a></td>
           <td class="date-cell">2026.11.03</td>
         </tr>
@@ -322,6 +362,8 @@
           <td class="col-num"><strong class="ratio is-low">0.050x</strong></td>
           <td class="col-num">¥3.35</td>
           <td class="col-num">¥16.75</td>
+          <td class="col-num">29.9 万</td>
+          <td class="col-num">6 万</td>
           <td><a href="https://relaycore.cn/model-market" rel="nofollow noopener" target="_blank">模型广场 ↗</a></td>
           <td class="date-cell">2026.11.03</td>
         </tr>
@@ -334,6 +376,8 @@
           <td class="col-num"><strong class="ratio is-low">0.050x</strong></td>
           <td class="col-num">¥0.670</td>
           <td class="col-num">¥4.02</td>
+          <td class="col-num">149 万</td>
+          <td class="col-num">24.9 万</td>
           <td><a href="https://relaycore.cn/model-market" rel="nofollow noopener" target="_blank">模型广场 ↗</a></td>
           <td class="date-cell">2026.11.03</td>
         </tr>
@@ -346,6 +390,8 @@
           <td class="col-num"><strong class="ratio is-low">0.050x</strong></td>
           <td class="col-num">¥0.335</td>
           <td class="col-num">¥1.68</td>
+          <td class="col-num">299 万</td>
+          <td class="col-num">59.7 万</td>
           <td><a href="https://relaycore.cn/model-market" rel="nofollow noopener" target="_blank">模型广场 ↗</a></td>
           <td class="date-cell">2026.11.03</td>
         </tr>
@@ -358,6 +404,8 @@
           <td class="col-num"><strong class="ratio is-low">0.050x</strong></td>
           <td class="col-num">¥3.35</td>
           <td class="col-num">¥16.75</td>
+          <td class="col-num">29.9 万</td>
+          <td class="col-num">6 万</td>
           <td><a href="https://impact-relay.com/api/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.13</td>
         </tr>
@@ -370,6 +418,8 @@
           <td class="col-num"><strong class="ratio is-low">0.050x</strong></td>
           <td class="col-num">¥0.670</td>
           <td class="col-num">¥3.35</td>
+          <td class="col-num">149 万</td>
+          <td class="col-num">29.9 万</td>
           <td><a href="https://impact-relay.com/api/pricing" rel="nofollow noopener" target="_blank">站方价格接口 ↗</a></td>
           <td class="date-cell">2026.12.13</td>
         </tr></tbody></table></div><p class="table-note">完整系列表见 <a href="../families/gpt.html">gpt 系列页</a>。</p>
@@ -394,10 +444,10 @@
           <span>AI API 比价雷达 · RELAY PRICE RADAR</span>
           <p class="disclosure">部分注册链接带有推广参数，已在对应站点页标明。排序与综合评分不按推广收益计算。本站只整理公开信息，不运营、不担保任何第三方中转服务。</p>
         </div>
-        <span>数据构建 2026-12-19a · 最后更新 2026-12-19 · <a href="../skill/">选站技能</a> · <a href="../llms.txt">llms.txt</a></span>
+        <span>数据构建 2026-12-21a · 最后更新 2026-12-21 · <a href="../skill/">选站技能</a> · <a href="../llms.txt">llms.txt</a></span>
       </footer>
     </div>
-    <script src="../assets/score-tip.js?v=2026-12-19a" defer></script>
-    <script type="module" src="../assets/popularity.js?v=2026-12-19a"></script>
+    <script src="../assets/score-tip.js?v=2026-12-21a" defer></script>
+    <script type="module" src="../assets/popularity.js?v=2026-12-21a"></script>
   </body>
 </html>

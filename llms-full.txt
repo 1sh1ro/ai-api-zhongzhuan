@@ -1,6 +1,6 @@
 # AI API 比价雷达
 
-> 中文开源目录：以厂商官方价为分母，把各中转站的充值系数、分组倍率与绝对单价折算成综合倍率。最后更新 2026-12-19（构建 2026-12-19a）。
+> 中文开源目录：以厂商官方价为分母，把各中转站的充值系数、分组倍率与绝对单价折算成综合倍率。最后更新 2026-12-21（构建 2026-12-21a）。
 
 - 网站：https://ai.xulas.fun/
 - 站点索引：https://ai.xulas.fun/stations/index.html
@@ -27,37 +27,38 @@
 
 ## 各模型当前最低可比价
 
-- GPT-6 Astra：最低 0.012x（OtterAPI，7 站可比） · https://ai.xulas.fun/models/gpt-6-astra.html
-- GPT-6.1 Sol：最低 0.0043x（北洛API，17 站可比） · https://ai.xulas.fun/models/gpt-6-1-sol.html
-- GPT-6.1 Terra：最低 0.018x（OtterAPI，3 站可比） · https://ai.xulas.fun/models/gpt-6-1-terra.html
-- GPT-6 Luna：最低 0.090x（OtterAPI，2 站可比） · https://ai.xulas.fun/models/gpt-6-luna.html
-- GPT-6 Sol：最低 0.0090x（znbcode，8 站可比） · https://ai.xulas.fun/models/gpt-6-sol.html
-- GPT-5.6 Sol：最低 0.016x（OtterAPI，5 站可比） · https://ai.xulas.fun/models/gpt-5-6-sol.html
-- GPT-5.6 Terra：最低 0.012x（OtterAPI，3 站可比） · https://ai.xulas.fun/models/gpt-5-6-terra.html
-- GPT-5.6 Luna：最低 0.090x（OtterAPI，1 站可比） · https://ai.xulas.fun/models/gpt-5-6-luna.html
-- GPT-5.5：最低 0.074x（Zerouter，1 站可比） · https://ai.xulas.fun/models/gpt-5-5.html
-- Claude Fable 5：最低 0.072x（OtterAPI，6 站可比） · https://ai.xulas.fun/models/claude-fable-5.html
-- Claude Fable 5.1：最低 0.072x（OtterAPI，4 站可比） · https://ai.xulas.fun/models/claude-fable-5-1.html
-- Claude Fable 5.2：最低 0.090x（OtterAPI，6 站可比） · https://ai.xulas.fun/models/claude-fable-5-2.html
-- Claude Opus 5.5：最低 0.019x（OtterAPI，10 站可比） · https://ai.xulas.fun/models/claude-opus-5-5.html
-- Claude Opus 5：最低 0.019x（OtterAPI，7 站可比） · https://ai.xulas.fun/models/claude-opus-5.html
-- Claude Opus 4.8：最低 0.019x（OtterAPI，5 站可比） · https://ai.xulas.fun/models/claude-opus-4-8.html
-- Claude Sonnet 5.5：最低 0.013x（北洛API，20 站可比） · https://ai.xulas.fun/models/claude-sonnet-5-5.html
-- Claude Sonnet 5：最低 0.019x（OtterAPI，5 站可比） · https://ai.xulas.fun/models/claude-sonnet-5.html
-- Claude Sonnet 4.6：最低 0.019x（OtterAPI，4 站可比） · https://ai.xulas.fun/models/claude-sonnet-4-6.html
-- Gemini 4 Argon：最低 0.119x（API Nebula，2 站可比） · https://ai.xulas.fun/models/gemini-4-argon.html
-- Gemini 3.8 Flash：最低 0.075x（OtterAPI，6 站可比） · https://ai.xulas.fun/models/gemini-3-8-flash.html
-- Gemini 3.1 Pro Preview：最低 0.119x（API Nebula，1 站可比） · https://ai.xulas.fun/models/gemini-3-1-pro-preview.html
-- Grok 4.7：最低 0.033x（OtterAPI，3 站可比） · https://ai.xulas.fun/models/grok-4-7.html
-- Grok 4.6：最低 0.015x（huanvel，7 站可比） · https://ai.xulas.fun/models/grok-4-6.html
-- DeepSeek V4.1 Flash：最低 0.0002x（Horizon API，4 站可比） · https://ai.xulas.fun/models/deepseek-v4-1-flash.html
-- GLM-5.3：最低 0.300x（znbcode，1 站可比） · https://ai.xulas.fun/models/glm-5-3.html
+- GPT-6 Astra：最低 0.012x（OtterAPI，7 站可比；¥1 输入 125 万 / 输出 25 万 Token） · https://ai.xulas.fun/models/gpt-6-astra.html
+- GPT-6.1 Sol：最低 0.0043x（北洛API，17 站可比；¥1 输入 1724 万 / 输出 345 万 Token） · https://ai.xulas.fun/models/gpt-6-1-sol.html
+- GPT-6.1 Terra：最低 0.018x（OtterAPI，3 站可比；¥1 输入 833 万 / 输出 167 万 Token） · https://ai.xulas.fun/models/gpt-6-1-terra.html
+- GPT-6 Luna：最低 0.090x（OtterAPI，2 站可比；¥1 输入 1667 万 / 输出 333 万 Token） · https://ai.xulas.fun/models/gpt-6-luna.html
+- GPT-6 Sol：最低 0.0090x（znbcode，8 站可比；¥1 输入 — / 输出 — Token） · https://ai.xulas.fun/models/gpt-6-sol.html
+- GPT-5.6 Sol：最低 0.016x（OtterAPI，5 站可比；¥1 输入 250 万 / 输出 41.7 万 Token） · https://ai.xulas.fun/models/gpt-5-6-sol.html
+- GPT-5.6 Terra：最低 0.012x（OtterAPI，3 站可比；¥1 输入 625 万 / 输出 104 万 Token） · https://ai.xulas.fun/models/gpt-5-6-terra.html
+- GPT-5.6 Luna：最低 0.090x（OtterAPI，1 站可比；¥1 输入 833 万 / 输出 139 万 Token） · https://ai.xulas.fun/models/gpt-5-6-luna.html
+- GPT-5.5：最低 0.074x（Zerouter，1 站可比；¥1 输入 40.3 万 / 输出 6.7 万 Token） · https://ai.xulas.fun/models/gpt-5-5.html
+- Claude Fable 5：最低 0.072x（OtterAPI，6 站可比；¥1 输入 20.8 万 / 输出 4.2 万 Token） · https://ai.xulas.fun/models/claude-fable-5.html
+- Claude Fable 5.1：最低 0.072x（OtterAPI，4 站可比；¥1 输入 20.8 万 / 输出 4.2 万 Token） · https://ai.xulas.fun/models/claude-fable-5-1.html
+- Claude Fable 5.2：最低 0.090x（OtterAPI，6 站可比；¥1 输入 20.8 万 / 输出 4.2 万 Token） · https://ai.xulas.fun/models/claude-fable-5-2.html
+- Claude Opus 5.5：最低 0.019x（OtterAPI，10 站可比；¥1 输入 192 万 / 输出 38.5 万 Token） · https://ai.xulas.fun/models/claude-opus-5-5.html
+- Claude Opus 5：最低 0.019x（OtterAPI，7 站可比；¥1 输入 154 万 / 输出 30.8 万 Token） · https://ai.xulas.fun/models/claude-opus-5.html
+- Claude Opus 4.8：最低 0.019x（OtterAPI，5 站可比；¥1 输入 154 万 / 输出 30.8 万 Token） · https://ai.xulas.fun/models/claude-opus-4-8.html
+- Claude Sonnet 5.5：最低 0.013x（北洛API，20 站可比；¥1 输入 588 万 / 输出 118 万 Token） · https://ai.xulas.fun/models/claude-sonnet-5-5.html
+- Claude Sonnet 5：最低 0.019x（OtterAPI，5 站可比；¥1 输入 385 万 / 输出 76.9 万 Token） · https://ai.xulas.fun/models/claude-sonnet-5.html
+- Claude Sonnet 4.6：最低 0.019x（OtterAPI，4 站可比；¥1 输入 256 万 / 输出 51.3 万 Token） · https://ai.xulas.fun/models/claude-sonnet-4-6.html
+- Gemini 4 Argon：最低 0.119x（API Nebula，2 站可比；¥1 输入 62.5 万 / 输出 12.5 万 Token） · https://ai.xulas.fun/models/gemini-4-argon.html
+- Gemini 3.8 Flash：最低 0.075x（OtterAPI，6 站可比；¥1 输入 267 万 / 输出 53.3 万 Token） · https://ai.xulas.fun/models/gemini-3-8-flash.html
+- Gemini 3.1 Pro Preview：最低 0.119x（API Nebula，1 站可比；¥1 输入 62.5 万 / 输出 10.4 万 Token） · https://ai.xulas.fun/models/gemini-3-1-pro-preview.html
+- Grok 4.7：最低 0.033x（OtterAPI，3 站可比；¥1 输入 227 万 / 输出 75.8 万 Token） · https://ai.xulas.fun/models/grok-4-7.html
+- Grok 4.6：最低 0.015x（huanvel，7 站可比；¥1 输入 500 万 / 输出 167 万 Token） · https://ai.xulas.fun/models/grok-4-6.html
+- DeepSeek V4.1 Flash：最低 0.0002x（Horizon API，4 站可比；¥1 输入 25 亿 / 输出 6.25 亿 Token） · https://ai.xulas.fun/models/deepseek-v4-1-flash.html
+- GLM-5.3：最低 0.300x（znbcode，1 站可比；¥1 输入 41.7 万 / 输出 11.9 万 Token） · https://ai.xulas.fun/models/glm-5-3.html
 
 ## 关键术语
 
 - 综合倍率：站点单价 ÷ 官方单价（均为人民币 / 百万 tokens）。1.00x 等于官方价，0.10x 约为官方价的一折。
 - 充值系数：充 1 元人民币能换多少站内额度。
 - 分组倍率：同一模型不同线路的站内乘数，需结合充值系数才能和官方价比较。
+- 一块钱能买多少 Token：¥1 可买 Token 数 = 1,000,000 ÷ 该站点每百万 Token 的人民币单价，输入与输出分开计算。
 
 
 ## 全部站点

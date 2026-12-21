@@ -248,7 +248,7 @@ button { cursor: pointer; }
 
 /* ---------- table ---------- */
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 11px; }
-.rank-table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 940px; }
+.rank-table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 1040px; }
 .rank-table thead th {
   position: sticky; top: 0; z-index: 1;
   background: var(--surface-2);

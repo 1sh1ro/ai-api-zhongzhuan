@@ -258,3 +258,19 @@ export function formatDiscount(value) {
   }
   return `贵 ${(-saved).toFixed(0)}%`;
 }
+
+// 每百万 Token 的人民币单价倒推一块钱能买的 Token 数。
+export function tokensPerYuan(cnyPer1M) {
+  if (cnyPer1M == null || !(cnyPer1M > 0)) return null;
+  return 1000000 / cnyPer1M;
+}
+
+export function formatTokensPerYuan(cnyPer1M) {
+  const tokens = tokensPerYuan(cnyPer1M);
+  if (tokens == null) return '—';
+  const trim = (text) => (text.includes('.') ? text.replace(/\.?0+$/, '') : text);
+  if (tokens >= 1e8) return `${trim((tokens / 1e8).toFixed(2))} 亿`;
+  if (tokens >= 1e6) return `${Math.round(tokens / 1e4)} 万`;
+  if (tokens >= 1e4) return `${trim((tokens / 1e4).toFixed(1))} 万`;
+  return Math.round(tokens).toLocaleString('zh-CN');
+}

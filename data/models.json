@@ -22,6 +22,7 @@
       "vendor": "OpenAI",
       "family": "gpt",
       "displayName": "GPT-6.1 Sol",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 2,
@@ -36,6 +37,7 @@
       "vendor": "OpenAI",
       "family": "gpt",
       "displayName": "GPT-6.1 Terra",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 1,
@@ -172,6 +174,7 @@
       "vendor": "Anthropic",
       "family": "claude",
       "displayName": "Claude Fable 5.2",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 8,
@@ -186,6 +189,7 @@
       "vendor": "Anthropic",
       "family": "claude",
       "displayName": "Claude Opus 5.5",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 4,
@@ -228,6 +232,7 @@
       "vendor": "Anthropic",
       "family": "claude",
       "displayName": "Claude Sonnet 5.5",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 2,
@@ -270,6 +275,7 @@
       "vendor": "Google",
       "family": "gemini",
       "displayName": "Gemini 4 Argon",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 2,
@@ -285,6 +291,7 @@
       "vendor": "Google",
       "family": "gemini",
       "displayName": "Gemini 4 Barium",
+      "latest": true,
       "official": null,
       "officialNote": "定价页未列出该型号",
       "officialSourceUrl": "https://aistudio.google.com/docs/pricing",
@@ -323,6 +330,7 @@
       "vendor": "xAI",
       "family": "grok",
       "displayName": "Grok 4.7",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 2,
@@ -365,6 +373,7 @@
       "vendor": "DeepSeek",
       "family": "deepseek",
       "displayName": "DeepSeek V4.1 Flash",
+      "latest": true,
       "official": {
         "currency": "USD",
         "inputPer1M": 0.3,
@@ -380,6 +389,7 @@
       "vendor": "智谱",
       "family": "glm",
       "displayName": "GLM-5.3",
+      "latest": true,
       "official": {
         "currency": "CNY",
         "inputPer1M": 8,
@@ -394,6 +404,7 @@
       "vendor": "智谱",
       "family": "glm",
       "displayName": "GLM-5.3-Flash",
+      "latest": true,
       "official": {
         "currency": "CNY",
         "inputPer1M": 0.8,
@@ -408,6 +419,7 @@
       "vendor": "字节跳动",
       "family": "doubao",
       "displayName": "豆包 Pro",
+      "latest": true,
       "official": null,
       "officialNote": "官方价未采集，暂不参与倍率排名",
       "officialSourceUrl": "https://www.volcengine.com/product/doubao",
@@ -438,6 +450,7 @@
       "vendor": "月之暗面",
       "family": "kimi",
       "displayName": "Kimi K3.1 Pro",
+      "latest": true,
       "official": null,
       "officialNote": "定价页价格表未公开渲染，暂缺官方基准",
       "officialSourceUrl": "https://platform.kimi.com/docs/pricing/chat",

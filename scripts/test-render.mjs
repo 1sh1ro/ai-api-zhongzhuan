@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { buildRows, comparableRows } from "../assets/pricing.js";
+import { formatTokensPerYuan } from "../assets/pricing.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJSON = (relative) => JSON.parse(fs.readFileSync(path.join(root, relative), "utf8"));
@@ -21,6 +22,8 @@ const requiredIds = [
 ];
 for (const id of requiredIds) assert(html.includes(`id="${id}"`), `index.html 缺少 #${id}`);
 assert(/type="module" src="app\.js(\?v=[^"]+)?"/.test(html), "index.html 必须以 module 方式加载 app.js");
+assert(html.includes('id="latest"'), "index.html 缺少最新模型比价区块");
+assert(html.includes("¥1 输入 Token") && html.includes("¥1 输出 Token"), "index.html 缺少 ¥1 Token 列");
 for (const asset of ["styles.css", "app.js", "assets/pricing.js", "data/sites.json", "data/models.json", "data/offers.json", "data/pricing-config.json"]) {
   assert(fs.existsSync(path.join(root, asset)), `缺少资源文件 ${asset}`);
 }
@@ -89,6 +92,24 @@ assert((node("#model-select").innerHTML.match(/<option/g) || []).length >= 5, "�
 assert(!node("#rank-body").innerHTML.includes("Codex"), "页面不应再出现 Codex 系列");
 assert(!node("#rank-body").innerHTML.includes("省 100%"), "折扣不应显示为省 100%");
 assert(node("#model-grid").innerHTML.includes("GPT-6 Sol"), "模型对照应包含 GPT-6 Sol");
+assert(node("#rank-head").innerHTML.includes("¥1 输入 Token"), "模型排行表头应有 ¥1 输入 Token");
+assert(node("#rank-head").innerHTML.includes("¥1 输出 Token"), "模型排行表头应有 ¥1 输出 Token");
+const defaultModelId = [...stationsByModel.entries()]
+  .filter(([, set]) => set.size >= 2)
+  .sort((a, b) => b[1].size - a[1].size || models.find((model) => model.id === a[0]).displayName.localeCompare(models.find((model) => model.id === b[0]).displayName, "zh-CN"))[0][0];
+const defaultBest = new Map();
+for (const row of rows) {
+  if (!row.comparable || row.modelId !== defaultModelId) continue;
+  const current = defaultBest.get(row.stationId);
+  if (!current || row.effectiveBlended < current.effectiveBlended) defaultBest.set(row.stationId, row);
+}
+for (const row of defaultBest.values()) {
+  if (row.inputCny != null) assert(node("#rank-body").innerHTML.includes(formatTokensPerYuan(row.inputCny)), `${row.stationId} 缺少 ¥1 输入 Token`);
+  if (row.outputCny != null) assert(node("#rank-body").innerHTML.includes(formatTokensPerYuan(row.outputCny)), `${row.stationId} 缺少 ¥1 输出 Token`);
+}
+const stationViewRows = node("#rank-body").innerHTML.match(/<tr[\s>][\s\S]*?<\/tr>/g) || [];
+assert(stationViewRows.length > 0, "模型排行应有数据行");
+for (const rowHtml of stationViewRows) assert((rowHtml.match(/<td/g) || []).length === 11, "模型排行每行应有 11 列");
 assert(node("#site-grid").innerHTML.includes("AIZZZ"), "站点目录应包含 AIZZZ");
 assert(node("#site-grid").innerHTML.includes("apikey.fun/register?aff="), "站点目录应保留推广链接");
 const recommendHtml = node("#recommend-list")?.innerHTML || "";
@@ -120,6 +141,10 @@ assert(node("#rank-head").innerHTML.includes("口径"), "报价明细表头应�
 assert(node("#rank-head").innerHTML.includes("备注"), "报价明细表头应包含备注列");
 const defaultOfferRows = node("#rank-body").innerHTML.match(/<tr/g)?.length || 0;
 assert(defaultOfferRows === comparableRows(rows).length, `默认只看可比时应展示 ${comparableRows(rows).length} 条，实际 ${defaultOfferRows}`);
+assert(node("#rank-head").innerHTML.includes("¥1 输入 Token"), "报价明细表头应有 ¥1 输入 Token");
+const offerViewRows = node("#rank-body").innerHTML.match(/<tr[\s>][\s\S]*?<\/tr>/g) || [];
+assert(offerViewRows.length > 0, "报价明细应有数据行");
+for (const rowHtml of offerViewRows) assert((rowHtml.match(/<td/g) || []).length === 13, "报价明细每行应有 13 列");
 
 const basisHandler = node("#basis-filter").listeners.change?.[0];
 basisHandler({ target: { value: "all" } });
