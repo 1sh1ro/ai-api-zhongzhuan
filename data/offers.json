@@ -858,72 +858,6 @@
     },
 
     {
-      "id": "yangwang::gpt-luna::gpt-6-luna",
-      "stationId": "yangwang",
-      "groupKey": "GPT luna",
-      "groupName": "GPT luna",
-      "modelId": "gpt-6-luna",
-      "pricingMode": "ratio",
-      "ratio": 0.02,
-      "note": "GPT luna 0.02x，个人自建非盈利公益站",
-      "sourceKind": "user-submitted",
-      "sourceUrl": "https://ai.yangwang.name/",
-      "verifiedAt": "2026-08-29"
-    },
-    {
-      "id": "yangwang::plus-welfare::gpt-6-sol",
-      "stationId": "yangwang",
-      "groupKey": "ChatGPT Plus 福利",
-      "groupName": "ChatGPT Plus 福利",
-      "modelId": "gpt-6-sol",
-      "pricingMode": "ratio",
-      "ratio": 0.03,
-      "note": "ChatGPT Plus 福利 0.03x",
-      "sourceKind": "user-submitted",
-      "sourceUrl": "https://ai.yangwang.name/",
-      "verifiedAt": "2026-08-29"
-    },
-    {
-      "id": "yangwang::pro::gpt-6-sol",
-      "stationId": "yangwang",
-      "groupKey": "PRO",
-      "groupName": "PRO",
-      "modelId": "gpt-6-sol",
-      "pricingMode": "ratio",
-      "ratio": 0.15,
-      "note": "PRO 0.15x",
-      "sourceKind": "user-submitted",
-      "sourceUrl": "https://ai.yangwang.name/",
-      "verifiedAt": "2026-08-29"
-    },
-    {
-      "id": "yangwang::glm::glm-5.3",
-      "stationId": "yangwang",
-      "groupKey": "GLM/DeepSeek",
-      "groupName": "GLM/DeepSeek",
-      "modelId": "glm-5.3",
-      "pricingMode": "ratio",
-      "ratio": 0.01,
-      "note": "GLM-5.3/DeepSeek 国模分组低至 0.01x",
-      "sourceKind": "user-submitted",
-      "sourceUrl": "https://ai.yangwang.name/",
-      "verifiedAt": "2026-08-29"
-    },
-    {
-      "id": "yangwang::deepseek::deepseek-v4.1-flash",
-      "stationId": "yangwang",
-      "groupKey": "GLM/DeepSeek",
-      "groupName": "GLM/DeepSeek",
-      "modelId": "deepseek-v4.1-flash",
-      "pricingMode": "ratio",
-      "ratio": 0.01,
-      "note": "GLM-5.3/DeepSeek 国模分组低至 0.01x",
-      "sourceKind": "user-submitted",
-      "sourceUrl": "https://ai.yangwang.name/",
-      "verifiedAt": "2026-08-29"
-    },
-
-    {
       "id": "hezu-bus::krio::claude-opus-5",
       "stationId": "hezu-bus",
       "groupKey": "claudecode-krio逆向",
@@ -1383,34 +1317,6 @@
       "sourceUrl": "https://www.krill-ai.net/",
       "verifiedAt": "2026-08-27"
     },
-
-    {
-      "id": "aike-api::doubao::doubao-pro",
-      "stationId": "aike-api",
-      "groupKey": "豆包分组",
-      "groupName": "豆包分组",
-      "modelId": "doubao-pro",
-      "pricingMode": "ratio",
-      "ratio": 1,
-      "note": "豆包分组 1x，部分模型动态计费",
-      "sourceKind": "local-verified",
-      "sourceUrl": "https://ai.wisech.com/pricing",
-      "verifiedAt": "2026-08-27"
-    },
-
-    {
-      "id": "onomeo::free::deepseek-v4.1-flash",
-      "stationId": "onomeo",
-      "groupKey": "免费模型额度",
-      "groupName": "免费模型额度",
-      "modelId": "deepseek-v4.1-flash",
-      "pricingMode": "free",
-      "note": "17 个免费模型，每账号每 5 小时 30 次，每密钥每分钟 12 次；注册不用绑卡",
-      "sourceKind": "official-model-list",
-      "sourceUrl": "https://onomeo.com/zh/models",
-      "verifiedAt": "2026-09-25"
-    },
-
     {
       "id": "api-nebula::cc-05::claude-opus-5",
       "stationId": "api-nebula",
@@ -2300,34 +2206,6 @@
       "note": "站方公开 JSON 标注币种人民币、单位为每百万 Token，分组「claude-kiro」直接列出输入 ¥0.17、输出 ¥0.85",
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://beiluoxi.xyz/api/provider/pricing",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "r8api::gpt-sale::gpt-6.1-sol",
-      "stationId": "r8api",
-      "groupKey": "ChatGPT（限时特价）",
-      "groupName": "ChatGPT（限时特价）",
-      "modelId": "gpt-6.1-sol",
-      "pricingMode": "absolute_cny",
-      "inputCnyPer1M": 1.4,
-      "outputCnyPer1M": 7,
-      "note": "分组倍率 0.1x × 官方价 $2 / $10；站内充值 ¥7 = $1 额度，实付 ¥1.40 / ¥7.00 每百万 Token",
-      "sourceKind": "public-pricing-api",
-      "sourceUrl": "https://r8api.com/api/pricing",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "r8api::claude-sale::claude-sonnet-5-5",
-      "stationId": "r8api",
-      "groupKey": "Claude（限时特价）",
-      "groupName": "Claude（限时特价）",
-      "modelId": "claude-sonnet-5-5",
-      "pricingMode": "absolute_cny",
-      "inputCnyPer1M": 2.8,
-      "outputCnyPer1M": 14,
-      "note": "分组倍率 0.2x × 官方价 $2 / $10；站内充值 ¥7 = $1 额度，实付 ¥2.80 / ¥14.00 每百万 Token",
-      "sourceKind": "public-pricing-api",
-      "sourceUrl": "https://r8api.com/api/pricing",
       "verifiedAt": "2026-12-03"
     },
     {

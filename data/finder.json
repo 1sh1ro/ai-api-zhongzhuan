@@ -4,9 +4,9 @@
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 89,
+    "stations": 81,
     "models": 33,
-    "offers": 158
+    "offers": 156
   },
   "stations": [
     {
@@ -28,7 +28,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-10-17",
-      "score": 68.7,
+      "score": 68.6,
       "grade": "B",
       "affiliate": true
     },
@@ -100,7 +100,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-09-26",
-      "score": 56.3,
+      "score": 56.1,
       "grade": "C",
       "affiliate": false
     },
@@ -122,43 +122,6 @@
       "affiliate": false
     },
     {
-      "id": "otter-link",
-      "name": "otter Link",
-      "homepage": "https://otterl.com/",
-      "registrationUrl": "https://otterl.com/",
-      "status": "registration-page-reachable",
-      "tags": [
-        "gpt",
-        "claude",
-        "gemini",
-        "domestic-model",
-        "image-workbench",
-        "api-gateway",
-        "api-relay"
-      ],
-      "verifiedAt": "2026-09-26",
-      "score": 10,
-      "grade": "D",
-      "affiliate": false
-    },
-    {
-      "id": "helpcoder",
-      "name": "helpcoder（帮帮）",
-      "homepage": "https://helpcoder.cc/",
-      "registrationUrl": "https://helpcoder.cc/register",
-      "status": "registration-page-reachable",
-      "tags": [
-        "gpt",
-        "codex",
-        "new-api",
-        "api-relay"
-      ],
-      "verifiedAt": "2026-09-26",
-      "score": 9,
-      "grade": "D",
-      "affiliate": false
-    },
-    {
       "id": "linkagi",
       "name": "LinkAGI",
       "homepage": "https://api.linktoagi.com/",
@@ -172,7 +135,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 56.3,
+      "score": 55.8,
       "grade": "C",
       "affiliate": false
     },
@@ -189,22 +152,6 @@
       ],
       "verifiedAt": "2026-08-29",
       "score": 20,
-      "grade": "D",
-      "affiliate": false
-    },
-    {
-      "id": "aike-api",
-      "name": "艾可 API",
-      "homepage": "https://ai.wisech.com/",
-      "registrationUrl": "https://ai.wisech.com/register",
-      "status": "registration-page-reachable",
-      "tags": [
-        "domestic-model",
-        "discounted-pricing",
-        "api-relay"
-      ],
-      "verifiedAt": "2026-08-27",
-      "score": 16,
       "grade": "D",
       "affiliate": false
     },
@@ -241,26 +188,6 @@
       ],
       "verifiedAt": "2026-08-29",
       "score": 24.5,
-      "grade": "D",
-      "affiliate": true
-    },
-    {
-      "id": "onomeo",
-      "name": "onomeo",
-      "homepage": "https://onomeo.com/zh",
-      "registrationUrl": "https://onomeo.com/?ref=AC-9W6NGP",
-      "status": "registration-page-reachable",
-      "tags": [
-        "public-benefit",
-        "free-api",
-        "api-relay",
-        "gpt",
-        "claude",
-        "gemini",
-        "deepseek"
-      ],
-      "verifiedAt": "2026-09-25",
-      "score": 23,
       "grade": "D",
       "affiliate": true
     },
@@ -443,25 +370,6 @@
       "affiliate": true
     },
     {
-      "id": "yangwang",
-      "name": "杨的中转小站",
-      "homepage": "https://ai.yangwang.name/",
-      "registrationUrl": "https://ai.yangwang.name/dashboard",
-      "status": "manual-verification-required",
-      "tags": [
-        "public-benefit",
-        "free-image",
-        "gpt",
-        "grok",
-        "low-multiplier",
-        "api-relay"
-      ],
-      "verifiedAt": "2026-08-29",
-      "score": 19,
-      "grade": "D",
-      "affiliate": false
-    },
-    {
       "id": "token-x",
       "name": "Token-X",
       "homepage": "https://token-x.com/",
@@ -498,7 +406,7 @@
         "low-price"
       ],
       "verifiedAt": "2026-09-03",
-      "score": 44.3,
+      "score": 44.1,
       "grade": "D",
       "affiliate": true
     },
@@ -538,7 +446,7 @@
         "claude-code"
       ],
       "verifiedAt": "2026-10-18",
-      "score": 61.3,
+      "score": 61.4,
       "grade": "B",
       "affiliate": true
     },
@@ -561,7 +469,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 74.4,
+      "score": 74.2,
       "grade": "B",
       "affiliate": true
     },
@@ -583,7 +491,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-11-03",
-      "score": 69,
+      "score": 68.9,
       "grade": "B",
       "affiliate": true
     },
@@ -763,7 +671,7 @@
         "claude"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 61.4,
+      "score": 61.3,
       "grade": "B",
       "affiliate": false
     },
@@ -894,7 +802,7 @@
         "codex"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 72.6,
+      "score": 72.5,
       "grade": "B",
       "affiliate": false
     },
@@ -914,7 +822,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 57.9,
+      "score": 57,
       "grade": "C",
       "affiliate": false
     },
@@ -951,7 +859,7 @@
         "subscription"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 77.6,
+      "score": 77,
       "grade": "A",
       "affiliate": false
     },
@@ -975,25 +883,6 @@
       "affiliate": false
     },
     {
-      "id": "r8api",
-      "name": "R8API",
-      "homepage": "https://r8api.com/",
-      "registrationUrl": "https://r8api.com/register",
-      "status": "registration-page-reachable",
-      "tags": [
-        "api-relay",
-        "gpt",
-        "claude",
-        "deepseek",
-        "glm",
-        "grok"
-      ],
-      "verifiedAt": "2026-12-03",
-      "score": 54.5,
-      "grade": "C",
-      "affiliate": false
-    },
-    {
       "id": "11book",
       "name": "11book",
       "homepage": "https://11book.ai/",
@@ -1006,7 +895,7 @@
         "codex"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 59.9,
+      "score": 59.7,
       "grade": "C",
       "affiliate": false
     },
@@ -1026,7 +915,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 69.4,
+      "score": 69.1,
       "grade": "B",
       "affiliate": false
     },
@@ -1046,7 +935,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 72.7,
+      "score": 72.6,
       "grade": "B",
       "affiliate": false
     },
@@ -1065,7 +954,7 @@
         "gemini"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 51,
+      "score": 51.2,
       "grade": "C",
       "affiliate": false
     },
@@ -1142,7 +1031,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 76.8,
+      "score": 76.5,
       "grade": "A",
       "affiliate": false
     },
@@ -1177,7 +1066,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 49.1,
+      "score": 49.3,
       "grade": "C",
       "affiliate": false
     },
@@ -1208,7 +1097,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 59.9,
+      "score": 59.4,
       "grade": "C",
       "affiliate": false
     },
@@ -1309,7 +1198,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 63.1,
+      "score": 62.8,
       "grade": "B",
       "affiliate": true
     },
@@ -1553,23 +1442,6 @@
       "affiliate": false
     },
     {
-      "id": "tokenworks-dev",
-      "name": "TokenWorks（tokenworks.dev）",
-      "homepage": "https://tokenworks.dev/zh/",
-      "registrationUrl": "https://tokenworks.dev/register",
-      "status": "automated-access-blocked",
-      "tags": [
-        "api-relay",
-        "gpt",
-        "codex",
-        "new-api"
-      ],
-      "verifiedAt": "2026-12-15",
-      "score": 9,
-      "grade": "D",
-      "affiliate": false
-    },
-    {
       "id": "chaselux",
       "name": "追光API（ChaseLux）",
       "homepage": "https://chaselux.com/",
@@ -1623,25 +1495,6 @@
         "codex",
         "claude-code",
         "domestic-model"
-      ],
-      "verifiedAt": "2026-12-15",
-      "score": 10,
-      "grade": "D",
-      "affiliate": false
-    },
-    {
-      "id": "ramofio",
-      "name": "RamoFio",
-      "homepage": "https://ramofio.com/",
-      "registrationUrl": "https://ramofio.com/register",
-      "status": "registration-page-reachable",
-      "tags": [
-        "api-relay",
-        "claude",
-        "gpt",
-        "gemini",
-        "codex",
-        "claude-code"
       ],
       "verifiedAt": "2026-12-15",
       "score": 10,
@@ -3439,23 +3292,6 @@
       "note": "累计充值满 ¥50 后的充值价 0.7x × 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥1.40 / ¥7.00 每百万 Token；标准价 1.0x，邀请价 0.6x"
     },
     {
-      "stationId": "r8api",
-      "modelId": "gpt-6.1-sol",
-      "modelName": "GPT-6.1 Sol",
-      "family": "gpt",
-      "group": "ChatGPT（限时特价）",
-      "ratio": 0.10448,
-      "perRequestCny": null,
-      "inputCny": 1.4,
-      "outputCny": 7,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-03",
-      "risk": null,
-      "note": "分组倍率 0.1x × 官方价 $2 / $10；站内充值 ¥7 = $1 额度，实付 ¥1.40 / ¥7.00 每百万 Token"
-    },
-    {
       "stationId": "impact-relay",
       "modelId": "gemini-3.8-flash",
       "modelName": "Gemini 3.8 Flash",
@@ -3743,23 +3579,6 @@
       "verifiedAt": "2026-08-29",
       "risk": null,
       "note": "页面 1x，充值比 1:5，折算 0.2x"
-    },
-    {
-      "stationId": "r8api",
-      "modelId": "claude-sonnet-5-5",
-      "modelName": "Claude Sonnet 5.5",
-      "family": "claude",
-      "group": "Claude（限时特价）",
-      "ratio": 0.20896,
-      "perRequestCny": null,
-      "inputCny": 2.8,
-      "outputCny": 14,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-03",
-      "risk": null,
-      "note": "分组倍率 0.2x × 官方价 $2 / $10；站内充值 ¥7 = $1 额度，实付 ¥2.80 / ¥14.00 每百万 Token"
     },
     {
       "stationId": "loopai",

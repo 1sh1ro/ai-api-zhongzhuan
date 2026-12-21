@@ -102,38 +102,6 @@
       ]
     },
     {
-      "id": "otter-link",
-      "name": "otter Link",
-      "homepage": "https://otterl.com/",
-      "registrationUrl": "https://otterl.com/",
-      "tags": ["gpt", "claude", "gemini", "domestic-model", "image-workbench", "api-gateway", "api-relay"],
-      "summary": "New API 多模型中转。2026-09-26 公开价格 API 返回 49 个模型及 11 个分组，覆盖 GPT、Claude、Gemini、国产模型和画图；接口内的站内倍率不直接等同相对官方价格的有效倍率。官网状态 API 的 2026-09-21 公告称首充赠送 12% 及多档充值赠额，规则以站内公告为准。公开页面可访问，未注册或调用。",
-      "status": "registration-page-reachable",
-      "verifiedAt": "2026-09-26",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/7"},
-        {"type": "official-website", "url": "https://otterl.com/"},
-        {"type": "public-pricing-api", "url": "https://otterl.com/api/pricing"},
-        {"type": "site-status", "url": "https://otterl.com/api/status"}
-      ]
-    },
-    {
-      "id": "helpcoder",
-      "name": "helpcoder（帮帮）",
-      "homepage": "https://helpcoder.cc/",
-      "registrationUrl": "https://helpcoder.cc/register",
-      "tags": ["gpt", "codex", "new-api", "api-relay"],
-      "summary": "New API GPT/Codex 中转。2026-09-26 公开价格 API 返回 14 个模型，公开状态接口显示签到功能已启用。Issue #6 于 2026-08-31 自述新用户注册额度折合约 US$200；本次未复验该额度，故仅作为历史用户报告，不视为当前优惠。注册页可访问，未登录、注册或调用。",
-      "status": "registration-page-reachable",
-      "verifiedAt": "2026-09-26",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/6"},
-        {"type": "official-registration", "url": "https://helpcoder.cc/register"},
-        {"type": "public-pricing-api", "url": "https://helpcoder.cc/api/pricing"},
-        {"type": "site-status", "url": "https://helpcoder.cc/api/status"}
-      ]
-    },
-    {
       "id": "linkagi",
       "name": "LinkAGI",
       "homepage": "https://api.linktoagi.com/",
@@ -168,21 +136,6 @@
       ]
     },
     {
-      "id": "aike-api",
-      "name": "艾可 API",
-      "homepage": "https://ai.wisech.com/",
-      "registrationUrl": "https://ai.wisech.com/register",
-      "tags": ["domestic-model", "discounted-pricing", "api-relay"],
-      "summary": "当前模型广场可见 default、欢乐马、豆包分组均为 1x；部分模型动态计费。",
-      "status": "registration-page-reachable",
-      "verifiedAt": "2026-08-27",
-      "sources": [
-        {"type": "linux-do", "url": "https://linux.do/t/topic/2514782"},
-        {"type": "local-verified", "url": "https://ai.wisech.com/"},
-        {"type": "local-verified", "url": "https://ai.wisech.com/pricing"}
-      ]
-    },
-    {
       "id": "4router",
       "name": "4Router",
       "homepage": "https://4router.net/",
@@ -209,23 +162,6 @@
       "sources": [
         {"type": "user-submitted-and-local-verified", "url": "https://api.aizzz.xyz/"},
         {"type": "local-verified", "url": "https://api.aizzz.xyz/pricing"}
-      ]
-    },
-    {
-      "id": "onomeo",
-      "name": "onomeo",
-      "homepage": "https://onomeo.com/zh",
-      "registrationUrl": "https://onomeo.com/?ref=AC-9W6NGP",
-      "tags": ["public-benefit", "free-api", "api-relay", "gpt", "claude", "gemini", "deepseek"],
-      "summary": "公测中的 AI 接口与网页对话服务（运营方 2026-10-10 更新，维护者未复核）。免费用量按次数计，不用签到、没有站内积分：17 个免费模型，每个账号每 5 小时 30 次、每把密钥每分钟 12 次，注册不用绑卡；网页画图每个账号每天 10 张免费。Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（5 美元起充，美元余额不过期），仅向充过值的账号开放；付款后 35 天内免费模型上限为每 5 小时 90 次。经邀请链接注册并在两个不同日期使用后，邀请双方的免费模型上限提高到每 5 小时 45 次（7 天），并各得 2 次网页对话中的大模型免费回答。免费模型由第三方服务商提供，数据处理方式因模型而异（见模型页）。公测中，不保证所有功能都能正常使用，正在大量收集用户反馈，欢迎提交。",
-      "status": "registration-page-reachable",
-      "verifiedAt": "2026-09-25",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/14"},
-        {"type": "official-website", "url": "https://onomeo.com/zh"},
-        {"type": "official-model-list", "url": "https://onomeo.com/zh/models"},
-        {"type": "official-docs", "url": "https://onomeo.com/zh/integrations"},
-        {"type": "official-terms", "url": "https://onomeo.com/zh/terms"}
       ]
     },
     {
@@ -383,20 +319,6 @@
       "sources": [
         {"type": "user-submitted", "url": "https://molifangapi.com/"},
         {"type": "local-verified", "url": "https://molifangapi.com/"}
-      ]
-    },
-    {
-      "id": "yangwang",
-      "name": "杨的中转小站",
-      "homepage": "https://ai.yangwang.name/",
-      "registrationUrl": "https://ai.yangwang.name/dashboard",
-      "tags": ["public-benefit", "free-image", "gpt", "grok", "low-multiplier", "api-relay"],
-      "summary": "Issue 自述为个人自建非盈利公益站：提供免费生图、每日低倍率 GPT-5.6 全模型 Plus 号，接入 Grok 4.6；GLM-5.3/DeepSeek 国模分组低至 0.01x，注册送余额，但容量有限且稳定性不作承诺。",
-      "status": "manual-verification-required",
-      "verifiedAt": "2026-08-29",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/4"},
-        {"type": "user-submitted", "url": "https://ai.yangwang.name/"}
       ]
     },
     {
@@ -783,21 +705,6 @@
         {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/65"},
         {"type": "official-website", "url": "https://beiluoxi.xyz/"},
         {"type": "public-pricing-api", "url": "https://beiluoxi.xyz/api/provider/pricing"}
-      ]
-    },
-    {
-      "id": "r8api",
-      "name": "R8API",
-      "homepage": "https://r8api.com/",
-      "registrationUrl": "https://r8api.com/register",
-      "tags": ["api-relay", "gpt", "claude", "deepseek", "glm", "grok"],
-      "summary": "运营方自荐：美元按量计费，站内充值 ¥7 = $1 额度。公开价格接口列出 GPT / Claude / DeepSeek / GLM / Grok，分组含 ChatGPT（限时特价）0.1、Claude（限时特价）0.2、DeepSeek（稳定快速）0.3。最低充值 $1，支持支付宝、微信支付与 USDT。数据截至 2026-12-03。",
-      "status": "registration-page-reachable",
-      "verifiedAt": "2026-12-03",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/67"},
-        {"type": "official-website", "url": "https://r8api.com/"},
-        {"type": "public-pricing-api", "url": "https://r8api.com/api/pricing"}
       ]
     },
     {
@@ -1264,20 +1171,6 @@
       ]
     },
     {
-      "id": "tokenworks-dev",
-      "name": "TokenWorks（tokenworks.dev）",
-      "homepage": "https://tokenworks.dev/zh/",
-      "registrationUrl": "https://tokenworks.dev/register",
-      "tags": ["api-relay", "gpt", "codex", "new-api"],
-      "summary": "运营方自荐（2026-12-13）。OpenAI 兼容的 New API 站点，Base URL `https://tokenworks.dev/v1`，当前公开型号为 `gpt-6.2-astra`、`gpt-6.3-astra`，标价输入 $0.15、输出 $0.75 / 百万 Token。充值走 TRON 链 USDT / USDC，1 USDT = $1 额度，无最低金额；支付宝需走单独店铺，账户余额不互通。新账户 $0.50 额度。站方自述为第三方转发、非官方直连，上游会附加系统提示词并按输入 token 计费，`max_tokens` 不生效。与已收录的 TokenWorks（token8341.com）无关，仅重名。本次自动访问该域名超时，注册与调用未实测。",
-      "status": "automated-access-blocked",
-      "verifiedAt": "2026-12-15",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/96"},
-        {"type": "official-website", "url": "https://tokenworks.dev/zh/"}
-      ]
-    },
-    {
       "id": "chaselux",
       "name": "追光API（ChaseLux）",
       "homepage": "https://chaselux.com/",
@@ -1322,22 +1215,6 @@
         {"type": "official-website", "url": "https://coderplan.ai/"},
         {"type": "official-pricing", "url": "https://coderplan.ai/pricing"},
         {"type": "public-pricing-api", "url": "https://coderplan.ai/api/pricing"}
-      ]
-    },
-    {
-      "id": "ramofio",
-      "name": "RamoFio",
-      "homepage": "https://ramofio.com/",
-      "registrationUrl": "https://ramofio.com/register",
-      "tags": ["api-relay", "claude", "gpt", "gemini", "codex", "claude-code"],
-      "summary": "运营方自荐（2026-12-15 核对官网、注册页与价格页可访问）。同时提供 OpenAI 兼容与 Anthropic 兼容接口，分组示例：`claude-sonnet-5-5` 可选 CCMax / Kiro，`gemini-3.8-flash` 可选 Gemini(Vertex)，`gpt-6.2-sol` 可选 GPT(Pro)。按量收费，价格按型号与分组公示，公开 `/api/pricing` 可读；使用日志可查看每次请求的用量与实际扣费。新用户加入 WhatsApp 或 Discord 官方群、私信运营者申请兑换码，可免费兑换 3 个站内试用额度，无需先充值。运营方提供的注册链接带 `utm_source` 统计参数，此处使用不带参数的裸链接。",
-      "status": "registration-page-reachable",
-      "verifiedAt": "2026-12-15",
-      "sources": [
-        {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/105"},
-        {"type": "official-website", "url": "https://ramofio.com/"},
-        {"type": "official-pricing", "url": "https://ramofio.com/pricing"},
-        {"type": "public-pricing-api", "url": "https://ramofio.com/api/pricing"}
       ]
     },
     {

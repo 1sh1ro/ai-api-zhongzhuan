@@ -64,7 +64,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | DayWay | [DayWay](https://dayway.site/) | 代表性倍率 0.23x；代表模型 `gpt-5.6-sol`：输入 ¥1.15/1M、输出 ¥6.90/1M；API 接入 URL：`https://dayway.site/v1`；支持支付宝、发票和绘图工作台 | 用户提供价格快照（数据截至 2026-08-23）；[Issue #3](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/3)；[模型广场](https://dayway.site/pricing) |
 | 4Router | [4Router](https://4router.net/register) | `GptPro` 0.45x；`GptPro-Fast` 0.8x；`gift` 0.01x 当前不可选 | [模型价格](https://4router.net/pricing) |
 | YonshoreAPI | [YonshoreAPI](https://api.yonshore.com/register) | 公开价格接口当前返回 12 个 GPT/Claude 模型 ID 和按模型、上下文计价公式；未将 tiered expression 折算成单一倍率 | [公开价格 JSON](https://api.yonshore.com/api/pricing)；[Issue #10](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/10) |
-| HelpCoder | [HelpCoder](https://helpcoder.cc/register) | 公开价格接口当前列出 14 个 GPT/Codex 模型；Issue #6 报告的注册额度为 2026-08-31 用户实测，本次未复验金额 | [公开价格 JSON](https://helpcoder.cc/api/pricing)；[站点状态](https://helpcoder.cc/api/status)；[Issue #6](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/6) |
 | TeamoRouter | [前往 TeamoRouter →](https://teamorouter.com/?i=5ffc6af2c3) | GPT-6 Astra 78% off（输入 $2.17、输出 $10.85 / 百万 Token，官网标价 $10 / $50）。Codex 走 OpenAI 兼容 `/v1`，按量计费，Codex 本身不免费 | 首页与价格页可访问（2026-11-11）；[价格页](https://teamorouter.com/models)；[Issue #48](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/48) |
 
 ## Claude 倍率
@@ -127,7 +126,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | APIKEY.FUN | [APIKEY.FUN](https://apikey.fun/register?aff=GLVRZSHR5MKQ) | 公开模型/价格信息包含 Gemini；当前记录未列出单独倍率 | [价格页](https://apikey.fun/pricing)；[公开分组数据](https://apikey.fun/api/v1/pricing/groups) |
 | LinkAGI | [LinkAGI](https://api.linktoagi.com/sign-up) | Gemini 0.8x、Gemini 逆向 0.4x | 运营方更新（2026-12-15）；[公开价格 JSON](https://api.linktoagi.com/api/pricing) |
 | TokenWorks | [TokenWorks](https://api.token8341.com/sign-up) | 官方价格页列有 Gemini 2.5 Pro、Gemini 2.5 Flash；按具体输入/输出单价计费 | [模型价格](https://www.token8341.com/zh/pricing)；[API 文档](https://www.token8341.com/zh/docs) |
-| otter Link | [otter Link](https://otterl.com/) | 当前公开模型分组含 Gemini；价格接口内的站内模型倍率不直接等同于相对官方价倍率 | [公开价格 JSON](https://otterl.com/api/pricing) |
 
 ## 多模态模型
 
@@ -139,7 +137,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | znbcode | [znbcode](https://znbcode.com/register?aff=5QT5Y74LCPFN) | 按张计费：`gpt-image-特惠` 分组 `gpt-image-2` / `gpt-image-2.5` / `gpt-image-2.5-flare` / `gpt-image-2.5-sunburst` ¥0.06/张；更高分辨率用 `gpt-image-原生` 分组（`gpt-image-2` / `gpt-image-2.5-flare` / `gpt-image-2.5-sunburst`）¥0.12/张；`gemini-nano-banana-2.1` ¥0.08/张；另有 grok-imagine 生图与视频分组 | 运营方提交（2026-12-15）；[公开分组价格 JSON](https://znbcode.com/api/v1/model-plaza)；[Issue #24](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/24)；[生图文档](https://znbcode.com/docs/image/generate) |
 | ModelRush | [ModelRush](https://modelrush.ai/) | 文本、图片、视频和语音统一 API；提供图片生成/编辑、视频生成、语音合成/转录等接口，按模型列价 | [模型目录](https://modelrush.ai/models)；[实时价格](https://modelrush.ai/pricing)；[API 文档](https://modelrush.ai/docs) |
 | TokenWorks | [TokenWorks](https://api.token8341.com/sign-up) | 官方目录包含图片生成、视频生成、TTS/ASR、嵌入与重排模型；模型价格按用量列出 | [模型价格](https://www.token8341.com/zh/pricing)；[API 文档](https://www.token8341.com/zh/docs) |
-| otter Link | [otter Link](https://otterl.com/) | 公开模型列表含“画图”分组及 Gemini 图像模型；各分组模型与倍率以实时价格接口为准 | [公开价格 JSON](https://otterl.com/api/pricing) |
 | AIZZZ | [AIZZZ](https://api.aizzz.xyz/sign-up?aff=zAnM) | GPT 生图专用 0.135x；Adobe 生图 0.33x；MiniMax/可灵视频 1x；AzGPT 生图 2x | 登录后可见；[模型广场](https://api.aizzz.xyz/pricing) |
 | APIKEY.FUN | [APIKEY.FUN](https://apikey.fun/register?aff=GLVRZSHR5MKQ) | Grok 4.6/4.5 支持图片和视频；ChatGPT 生图页面按张计费 | [价格页](https://apikey.fun/pricing)；[公开分组数据](https://apikey.fun/api/v1/pricing/groups) |
 | AIJWS | [AIJWS](https://api.aijws.com/register?aff=RMW5KZQC2PWJ) | 图片 0.01x | 登录后可见，分组稳定性和额度有限制；[密钥分组选项](https://api.aijws.com/keys) |
@@ -165,7 +162,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | APIKEY.FUN | [APIKEY.FUN](https://apikey.fun/register?aff=GLVRZSHR5MKQ) | 智谱 0.5x；DeepSeek 0.75x（自部署精选）/0.9x（官方满血） | [价格页](https://apikey.fun/pricing)；[公开分组数据](https://apikey.fun/api/v1/pricing/groups) |
 | 合租巴士 | [合租巴士](https://hezu.ink/register) | `glm` 0.7x | 国产模型分组 | 用户补充；[当前入口](https://hezubus.cc/p/) |
 | FastAI 模型 | [FastAI](https://www.fastaitoken.com/register?aff=AAYGR6B5HJA8) | 国产模型 0.7x | 具体模型以可用渠道为准 | [可用渠道](https://www.fastaitoken.com/available-channels) |
-| 艾可 API | [艾可 API](https://ai.wisech.com/register) | `豆包分组` 1x | 部分模型动态计费 | [模型广场](https://ai.wisech.com/pricing) |
 | API Nebula | [API Nebula](https://api.yhlxj.ai/A89Bk1) | 相对官方价倍率待确认（不参加数值排序）；站内分组：KIMI-自部署 0.85x、智谱-自部署 0.85x、智谱-官 0.95x | 用户提供的供应商/分组列表包含 Moonshot AI、智谱，未提供相应模型单价，不据此声明支持 DeepSeek | 用户提供价格快照（2026-10-17）；自动访问 403；[折算明细](docs/apinebula-pricing-2026-10-17.md) |
 
 
@@ -188,7 +184,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | TokenWorks | [TokenWorks](https://api.token8341.com/sign-up) | 官方定价目录汇总 20 家模型厂商，展示官方价与本站按量价；包含文本、图片、视频、语音等模型 | [模型价格](https://www.token8341.com/zh/pricing)；[关于页面](https://www.token8341.com/zh/about)；[API 文档](https://www.token8341.com/zh/docs) |
 | KaiGPT | [KaiGPT](https://gptzzz.ai/register) | OpenAI 与 Claude 主流模型官网标注 0.1x；账户模型和具体价格需从模型广场核对 | [官网](https://gptzzz.ai/)；[模型广场](https://gptzzz.ai/model-plaza)；[文档](https://gptzzz.ai/docs/) |
 | YonshoreAPI | [YonshoreAPI](https://api.yonshore.com/register) | 多个 GPT 与 Claude 模型、Responses/Messages 接口；公开价格 API 按模型和上下文提供计价配置 | [公开价格 JSON](https://api.yonshore.com/api/pricing)；[Issue #10](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/10) |
-| otter Link | [otter Link](https://otterl.com/) | 公开价格接口列出 49 个模型、11 个分组，覆盖 GPT、Claude、Gemini、绘图及国产模型 | [公开价格 JSON](https://otterl.com/api/pricing)；[站点状态/公告](https://otterl.com/api/status)；[Issue #7](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/7) |
 | AIZZZ | [AIZZZ](https://api.aizzz.xyz/sign-up?aff=zAnM) | 其他分组：Gemini 0.3x、Adobe 渠道生图 0.33x、default/即梦/香蕉2/MiniMax/可灵视频 1x、AzGPT 生图 2x | 登录后可见；[模型广场](https://api.aizzz.xyz/pricing) |
 | MoLiFang | [MoLiFang](https://molifangapi.com/register?aff=6FBBCBLMAV7C) | Plus 0.08x；稳定Pro 0.17x；系统按渠道动态选择 | 用户提供；本地访问核验 |
 | Krill AI | [Krill AI](https://www.krill-ai.com/register?invite=0FZVR9NRFB) | 公告显示 10 人拼团并使用 88 折码后，周卡 0.15x、月卡 0.14x；另有 77 折活动但未展示折后倍率 | [当前会话域名](https://www.krill-ai.net/) |
@@ -215,7 +210,6 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | OtterAPI | [OtterAPI](https://otterapi.top/register) | 纯按量计费，站内 ¥1 = $1；三种协议入口；公开价格源列出 51 个型号、20 个分组，plus 福利-不降智 0.08x、cc-kiro 0.13x、cc-kiro-正价 0.48x、Gemini 反重力-Cursor 0.5x、Grok Ultra 0.22x；兑换码 OTTER01 可领 $0.1 试用额度 | 运营方自荐（2026-12-15）；[公开价格 JSON](https://otterapi.top/pricing.json)；[Issue #100](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/100) |
 | huanvel | [huanvel](https://huanvel.com/register) | 站内 ¥1 = $1，按官方美元价乘分组倍率；标准价 1.0x，累计充值 ¥50 后 Claude 0.7x / GPT 0.2x，邀请价 0.6x / 0.15x，Grok 固定 0.1x；另有 ¥180 / 30 天起的拼车套餐 | 运营方自荐（2026-12-03）；[公开价格 JSON](https://huanvel.com/api/pricing)；[Issue #61](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/61) |
 | 北洛API | [北洛API](https://beiluoxi.xyz/register) | 公开定价 JSON 标注币种人民币、单位为每百万 Token；分组含全模型不降智-价格战（GPT-6.1 Sol ¥0.058 / ¥0.29）与 claude-kiro（Sonnet 5.5 ¥0.17 / ¥0.85）；注册页对自动请求返回 403 | 运营方自荐（2026-12-03）；[公开定价 JSON](https://beiluoxi.xyz/api/provider/pricing)；[Issue #65](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/65) |
-| R8API | [R8API](https://r8api.com/register) | 美元按量计费，站内充值 ¥7 = $1；公开价格接口覆盖 GPT、Claude、DeepSeek、GLM、Grok，ChatGPT（限时特价）0.1x、Claude（限时特价）0.2x；最低充值 $1 | 运营方自荐（2026-12-03）；[公开价格 JSON](https://r8api.com/api/pricing)；[Issue #67](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/67) |
 | 11book | [11book](https://11book.ai/login) | OpenAI 兼容 Chat Completions 与 Responses，另有 claudecode / default / vip 分组；站内 ¥7.3 = $1，codex 0.065x、claudecode 与 default 0.34x、vip 1.0x；公开价格接口当前 33 个型号；注册仅允许白名单域名邮箱 | 运营方自荐（2026-12-15）；[公开价格 JSON](https://11book.ai/api/pricing)；[Issue #103](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/103) |
 | 超稳 API | [超稳 API](https://apiniuma.com/register) | 公开价格接口列出 96 个分组、284 个模型，站内 ¥1 = $1；GPT-6.1 Sol 可用 Codex-Gpt-1（0.07354x）等分组，Claude Sonnet 5.5 可用 Kiro-Claude-1（0.17648x）等分组 | 运营方自荐（2026-12-03）；[公开价格 JSON](https://apiniuma.com/api/pricing)；[Issue #51](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/51) |
 | 千流 API | [千流 API](https://www.plusapi.cn/register) | 公开价格接口列出 96 个分组，站内 ¥1 = $1；GPT-6.1 Sol 的 Codex-Gpt-1 分组 0.0478x，Claude Sonnet 5.5 的 Kiro-Claude-1 分组 0.1147x、Claude-Code-1 分组 0.1471x | 运营方自荐（2026-12-03）；[公开价格 JSON](https://www.plusapi.cn/api/pricing)；[Issue #69](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/69) |
@@ -233,11 +227,9 @@ AI API 公益站与 Token 中转站导航 / 比价雷达，整理免费 API、�
 | LiteHub API | [LiteHub API](https://www.litehub.cc/register) | OpenAI 兼容，主打 GPT 系列，GPT-Pro 分组 0.14x；起充 ¥10，微信支付，支持退款、不开发票；有签到、新用户试用额度与首充立返 5% | 运营方自荐（2026-12-15）；[价格页](https://www.litehub.cc/pricing)；[Issue #89](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/89) |
 | OriginCoder | [OriginCoder](https://origincoder.com/register) | OpenAI 兼容，另支持 Claude 与 Gemini 原生协议，可接 Codex；全球站按美元计 Token，DeepSeek Flash 当前输入输出均为 $0，其余型号另计费 | 运营方自荐（2026-12-13）；[模型广场](https://origincoder.com/model-plaza)；[Issue #94](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/94) |
 | SuperAI | [SuperAI](https://superai.sbs/register) | OpenAI 兼容，Base URL `https://api.superai.sbs/v1`，站方称 115 个模型；站内 ¥1 = 1 额度，最低充值 ¥5；站方标注最低倍率 GPT 0.06x / Claude 0.1x / DeepSeek 0.12x / Gemini 0.55x，注册送 ¥0.08 | 运营方自荐（2026-12-15）；[价格页](https://superai.sbs/pricing)；[Issue #95](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/95) |
-| TokenWorks（tokenworks.dev） | [TokenWorks](https://tokenworks.dev/register) | OpenAI 兼容的 New API 站点，公开型号 `gpt-6.2-astra` / `gpt-6.3-astra`，标价输入 $0.15、输出 $0.75；USDT / USDC 充值，1 USDT = $1；新账户 $0.50；站方自述第三方转发、上游附加系统提示词且 `max_tokens` 不生效；与已收录的 token8341.com 无关；本次自动访问超时 | 运营方自荐（2026-12-13）；[Issue #96](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/96) |
 | 追光API（ChaseLux） | [追光API](https://chaselux.com/register) | OpenAI SDK 兼容，支持 Claude / GPT / Gemini / Grok / DeepSeek / Kimi / GLM，站方称 29 个计费分组，公开分模型倍率；此前的 ¥10 福利需专属推广码且首充后解锁 | 运营方自荐（2026-12-15）；[模型广场](https://chaselux.com/model-plaza)；[Issue #99](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/99) |
 | iAgent | [iAgent](https://ai.iagent.dev/register) | 支持 GPT / Claude，提供 Codex 与 Claude Code 接入示例，可用 CC Switch 导入；按模型、分组与实际用量计费，文档区分基础价与含倍率价；倍率待核验 | 运营方自荐（2026-12-14）；[计费说明](https://ai.iagent.dev/docs/billing)；[Issue #102](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/102) |
 | CoderPlan | [CoderPlan](https://coderplan.ai/register) | OpenAI（chat/completions、responses）与 Anthropic Messages 双协议，51 个型号，可接 Claude Code / Cursor / Codex CLI / Gemini CLI；¥1 = $1 额度，按量付费，额度不过期、未用可退 | 运营方自荐（2026-12-15）；[价格页](https://coderplan.ai/pricing)；[Issue #104](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/104) |
-| RamoFio | [RamoFio](https://ramofio.com/register) | OpenAI 兼容与 Anthropic 兼容，分组示例 CCMax / Kiro / Gemini(Vertex) / GPT(Pro)；按量计费，公开 `/api/pricing`；加入官方群私信运营者可兑 3 个试用额度 | 运营方自荐（2026-12-15）；[价格页](https://ramofio.com/pricing)；[Issue #105](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/105) |
 | 易拓 AI | [易拓 AI](https://www.yituohub.si/sign-up) | OpenAI 兼容；`gpt-codex` 分组可查 `gpt-6.2-sol` / `gpt-6.3-astra`，`claude` 分组可查 `claude-opus-5-5`；按用量计费，¥29 档到账 100 个站内额度；`gpt-6.2-sol` 在 gpt-codex 组为每百万 Token 输入 4、输出 20 个额度（含分组倍率）；模型广场需登录 | 运营方补充（2026-12-15）；[Issue #107](https://github.com/1sh1ro/ai-api-zhongzhuan/issues/107) |
 
 ## 倍率待补充
@@ -329,5 +321,3 @@ npx skills add 1sh1ro/ai-api-zhongzhuan --skill relay-finder
 仓库的信息密度和检索关键词参考了 [bubblevv/ai-api-gongyi-nav](https://github.com/bubblevv/ai-api-gongyi-nav)，本站内容与数据结构为独立整理。
 
 <a id="modelrush"></a>
-
-

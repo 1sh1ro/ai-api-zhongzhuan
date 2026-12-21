@@ -17,7 +17,7 @@
 
 ## 当前规模
 
-收录 89 个站点、231 条报价，其中 152 条口径统一可比；官方基准模型 27 个；折算汇率 1 USD = 6.7 CNY。
+收录 81 个站点、222 条报价，其中 150 条口径统一可比；官方基准模型 27 个；折算汇率 1 USD = 6.7 CNY。
 
 口径没有公开充值系数的报价只展示原值，不进入排名。低倍率不等于可用、稳定或模型真实。中转站能看到经它转发的请求，不要提交密钥、证件或私有代码。部分注册链接带推广参数，已在站点页标明，不影响排序。本站不运营任何中转服务。
 
@@ -28,7 +28,7 @@
 ## 各模型当前最低可比价
 
 - GPT-6 Astra：最低 0.012x（OtterAPI，7 站可比） · https://ai.xulas.fun/models/gpt-6-astra.html
-- GPT-6.1 Sol：最低 0.0043x（北洛API，18 站可比） · https://ai.xulas.fun/models/gpt-6-1-sol.html
+- GPT-6.1 Sol：最低 0.0043x（北洛API，17 站可比） · https://ai.xulas.fun/models/gpt-6-1-sol.html
 - GPT-6.1 Terra：最低 0.018x（OtterAPI，3 站可比） · https://ai.xulas.fun/models/gpt-6-1-terra.html
 - GPT-6 Luna：最低 0.090x（OtterAPI，2 站可比） · https://ai.xulas.fun/models/gpt-6-luna.html
 - GPT-6 Sol：最低 0.0090x（znbcode，8 站可比） · https://ai.xulas.fun/models/gpt-6-sol.html
@@ -42,7 +42,7 @@
 - Claude Opus 5.5：最低 0.019x（OtterAPI，10 站可比） · https://ai.xulas.fun/models/claude-opus-5-5.html
 - Claude Opus 5：最低 0.019x（OtterAPI，7 站可比） · https://ai.xulas.fun/models/claude-opus-5.html
 - Claude Opus 4.8：最低 0.019x（OtterAPI，5 站可比） · https://ai.xulas.fun/models/claude-opus-4-8.html
-- Claude Sonnet 5.5：最低 0.013x（北洛API，21 站可比） · https://ai.xulas.fun/models/claude-sonnet-5-5.html
+- Claude Sonnet 5.5：最低 0.013x（北洛API，20 站可比） · https://ai.xulas.fun/models/claude-sonnet-5-5.html
 - Claude Sonnet 5：最低 0.019x（OtterAPI，5 站可比） · https://ai.xulas.fun/models/claude-sonnet-5.html
 - Claude Sonnet 4.6：最低 0.019x（OtterAPI，4 站可比） · https://ai.xulas.fun/models/claude-sonnet-4-6.html
 - Gemini 4 Argon：最低 0.119x（API Nebula，2 站可比） · https://ai.xulas.fun/models/gemini-4-argon.html
