@@ -17,7 +17,7 @@
 
 ## 当前规模
 
-收录 81 个站点、241 条报价，其中 169 条口径统一可比；官方基准模型 28 个；折算汇率 1 USD = 6.7 CNY。
+收录 81 个站点、244 条报价，其中 168 条口径统一可比；官方基准模型 28 个；折算汇率 1 USD = 6.7 CNY。
 
 口径没有公开充值系数的报价只展示原值，不进入排名。低倍率不等于可用、稳定或模型真实。中转站能看到经它转发的请求，不要提交密钥、证件或私有代码。部分注册链接带推广参数，已在站点页标明，不影响排序。本站不运营任何中转服务。
 
@@ -27,12 +27,12 @@
 
 ## 各模型当前最低可比价
 
-- GPT-6 Astra：最低 0.012x（OtterAPI，7 站可比；¥1 输入 125 万 / 输出 25 万 Token） · https://ai.xulas.fun/models/gpt-6-astra.html
+- GPT-6 Astra：最低 0.012x（OtterAPI，8 站可比；¥1 输入 125 万 / 输出 25 万 Token） · https://ai.xulas.fun/models/gpt-6-astra.html
 - GPT-6.3 Astra：最低 0.0090x（znbcode，6 站可比；¥1 输入 208 万 / 输出 41.7 万 Token） · https://ai.xulas.fun/models/gpt-6-3-astra.html
 - GPT-6.1 Sol：最低 0.0043x（北洛API，17 站可比；¥1 输入 1724 万 / 输出 345 万 Token） · https://ai.xulas.fun/models/gpt-6-1-sol.html
 - GPT-6.1 Terra：最低 0.018x（OtterAPI，3 站可比；¥1 输入 833 万 / 输出 167 万 Token） · https://ai.xulas.fun/models/gpt-6-1-terra.html
 - GPT-6 Luna：最低 0.090x（OtterAPI，2 站可比；¥1 输入 1667 万 / 输出 333 万 Token） · https://ai.xulas.fun/models/gpt-6-luna.html
-- GPT-6 Sol：最低 0.0090x（znbcode，8 站可比；¥1 输入 — / 输出 — Token） · https://ai.xulas.fun/models/gpt-6-sol.html
+- GPT-6 Sol：最低 0.0090x（znbcode，9 站可比；¥1 输入 — / 输出 — Token） · https://ai.xulas.fun/models/gpt-6-sol.html
 - GPT-5.6 Sol：最低 0.016x（OtterAPI，5 站可比；¥1 输入 250 万 / 输出 41.7 万 Token） · https://ai.xulas.fun/models/gpt-5-6-sol.html
 - GPT-5.6 Terra：最低 0.012x（OtterAPI，3 站可比；¥1 输入 625 万 / 输出 104 万 Token） · https://ai.xulas.fun/models/gpt-5-6-terra.html
 - GPT-5.6 Luna：最低 0.090x（OtterAPI，1 站可比；¥1 输入 833 万 / 输出 139 万 Token） · https://ai.xulas.fun/models/gpt-5-6-luna.html

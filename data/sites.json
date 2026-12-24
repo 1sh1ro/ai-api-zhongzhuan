@@ -107,16 +107,16 @@
       "homepage": "https://api.linktoagi.com/",
       "registrationUrl": "https://api.linktoagi.com/sign-up",
       "tags": ["gpt", "codex", "claude", "gemini", "api-relay"],
-      "summary": "人民币按量计费（2026-12-15 更新）；Codex Sale 0.08x、Plus 0.15x、Pro 0.25x、Pro+ 0.35x，Grok 0.2x、DeepSeek 与 GLM 0.4x、Gemini 0.8x、Gemini 逆向 0.4x。gpt-6.1-sol 标准短上下文（≤272K）Sale 输入 ¥0.16、输出 ¥0.80 / 百万 Token，Plus 输入 ¥0.30、输出 ¥1.50 / 百万 Token；支持 Linux DO 登录。新用户加入 QQ 群 342205412 并在活动帖留言可申请 5 元 API 体验额度，由客服发放，并非注册自动赠送。",
+      "summary": "人民币按量计费，最低充值 5 元。本站不对中国大陆用户开放。Codex 分组倍率为 Sale 0.10x、Plus 0.16x、Pro 0.25x、Pro+ 0.35x。Sale 和 Plus 的 gpt-6.1-sol、gpt-6.3-astra 另有计费用量换算。gpt-6.3-astra 总输入少于 272,000 Token 时，每百万普通输入和输出的标价分别为 Pro ¥2 和 ¥10，Pro+ ¥2.80 和 ¥14。支持 Google、GitHub 和 LINUX DO 登录。新用户加入 QQ 群 342205412，在活动帖留言并私发站内 ID 给群客服，核对后可领取 5 元站内 API 体验额度。",
       "status": "registration-page-reachable",
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2026-12-24",
       "sources": [
         {"type": "github-issue", "url": "https://github.com/1sh1ro/ai-api-zhongzhuan/issues/1"},
         {"type": "local-verified", "url": "https://api.linktoagi.com/"},
         {"type": "local-verified", "url": "https://api.linktoagi.com/pricing"},
         {"type": "public-pricing-api", "url": "https://api.linktoagi.com/api/pricing"},
         {"type": "provider-support", "url": "https://docs.linktoagi.com/about.html"},
-        {"type": "provider-promotion", "url": "https://www.v2ex.com/t/1257630"}
+        {"type": "provider-promotion", "url": "https://www.v2ex.com/t/1267198"}
       ]
     },
     {

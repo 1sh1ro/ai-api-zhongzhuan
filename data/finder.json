@@ -6,7 +6,7 @@
   "counts": {
     "stations": 81,
     "models": 34,
-    "offers": 175
+    "offers": 174
   },
   "stations": [
     {
@@ -28,7 +28,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-10-17",
-      "score": 68.6,
+      "score": 68.4,
       "grade": "B",
       "affiliate": true
     },
@@ -100,7 +100,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-09-26",
-      "score": 56.1,
+      "score": 55.8,
       "grade": "C",
       "affiliate": false
     },
@@ -134,8 +134,8 @@
         "gemini",
         "api-relay"
       ],
-      "verifiedAt": "2026-12-15",
-      "score": 66,
+      "verifiedAt": "2026-12-24",
+      "score": 61.6,
       "grade": "B",
       "affiliate": false
     },
@@ -235,7 +235,7 @@
         "api-gateway"
       ],
       "verifiedAt": "2026-08-29",
-      "score": 47.5,
+      "score": 47.3,
       "grade": "C",
       "affiliate": true
     },
@@ -469,7 +469,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 74,
+      "score": 74.3,
       "grade": "B",
       "affiliate": true
     },
@@ -491,7 +491,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-11-03",
-      "score": 68.9,
+      "score": 69.8,
       "grade": "B",
       "affiliate": true
     },
@@ -671,7 +671,7 @@
         "claude"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 61.3,
+      "score": 61.2,
       "grade": "B",
       "affiliate": false
     },
@@ -802,7 +802,7 @@
         "codex"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 72.5,
+      "score": 72.4,
       "grade": "B",
       "affiliate": false
     },
@@ -822,7 +822,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 57.9,
+      "score": 58.5,
       "grade": "C",
       "affiliate": false
     },
@@ -840,7 +840,7 @@
         "low-multiplier"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 91.1,
+      "score": 91.3,
       "grade": "A",
       "affiliate": false
     },
@@ -859,7 +859,7 @@
         "subscription"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 77,
+      "score": 78.3,
       "grade": "A",
       "affiliate": false
     },
@@ -895,7 +895,7 @@
         "codex"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 59.7,
+      "score": 59.8,
       "grade": "C",
       "affiliate": false
     },
@@ -915,7 +915,7 @@
         "domestic-model"
       ],
       "verifiedAt": "2026-12-03",
-      "score": 61.2,
+      "score": 61.1,
       "grade": "B",
       "affiliate": false
     },
@@ -1031,7 +1031,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 76.5,
+      "score": 77.2,
       "grade": "A",
       "affiliate": false
     },
@@ -1097,7 +1097,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-13",
-      "score": 59.4,
+      "score": 58.2,
       "grade": "C",
       "affiliate": false
     },
@@ -1198,7 +1198,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 62.4,
+      "score": 62.5,
       "grade": "B",
       "affiliate": true
     },
@@ -1880,23 +1880,6 @@
       "note": "Codex-Gpt-1 分组 0.07354x × 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥0.1471 / ¥0.7354 每百万 Token"
     },
     {
-      "stationId": "linkagi",
-      "modelId": "gpt-6.1-sol",
-      "modelName": "GPT-6.1 Sol",
-      "family": "gpt",
-      "group": "Sale 标准短上下文（≤272K）",
-      "ratio": 0.01194,
-      "perRequestCny": null,
-      "inputCny": 0.16,
-      "outputCny": 0.8,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-15",
-      "risk": null,
-      "note": "gpt-6.1-sol / Sale 标准短上下文（≤272K），公开表达式基础输入 2、输出 10 / 1M × 分组 0.08，得到输入 ¥0.16、输出 ¥0.80 / 1M；缓存与长上下文另计"
-    },
-    {
       "stationId": "otterapi",
       "modelId": "gpt-6.1-sol",
       "modelName": "GPT-6.1 Sol",
@@ -2017,23 +2000,6 @@
       "verifiedAt": "2026-09-26",
       "risk": null,
       "note": "用户提供 Grok 0.014x，官网公开页暂未列出该价格，待核验"
-    },
-    {
-      "stationId": "linkagi",
-      "modelId": "gpt-6.3-astra",
-      "modelName": "GPT-6.3 Astra",
-      "family": "gpt",
-      "group": "Sale 标准短上下文（≤272K）",
-      "ratio": 0.01493,
-      "perRequestCny": null,
-      "inputCny": 0.8,
-      "outputCny": 4,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-21",
-      "risk": null,
-      "note": "gpt-6.3-astra / Sale 标准短上下文（≤272K），公开表达式基准输入 8、输出 40 / 1M × 分组 0.1，按既有口径折算系数 0.1493，得到输入 ¥0.80、输出 ¥4.00 / 1M；缓存与长上下文另计"
     },
     {
       "stationId": "huanvel",
@@ -2281,40 +2247,6 @@
       "note": "分组倍率 0.15x，折算约 0.022x"
     },
     {
-      "stationId": "linkagi",
-      "modelId": "gpt-6.1-sol",
-      "modelName": "GPT-6.1 Sol",
-      "family": "gpt",
-      "group": "Plus 标准短上下文（≤272K）",
-      "ratio": 0.02239,
-      "perRequestCny": null,
-      "inputCny": 0.3,
-      "outputCny": 1.5,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-15",
-      "risk": null,
-      "note": "gpt-6.1-sol / Plus 标准短上下文（≤272K），公开表达式基础输入 2、输出 10 / 1M × 分组 0.15，得到输入 ¥0.30、输出 ¥1.50 / 1M；缓存与长上下文另计"
-    },
-    {
-      "stationId": "linkagi",
-      "modelId": "gpt-6.3-astra",
-      "modelName": "GPT-6.3 Astra",
-      "family": "gpt",
-      "group": "Plus 标准短上下文（≤272K）",
-      "ratio": 0.02388,
-      "perRequestCny": null,
-      "inputCny": 1.28,
-      "outputCny": 6.4,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-21",
-      "risk": null,
-      "note": "gpt-6.3-astra / Plus 标准短上下文（≤272K），表达式基准 $8/$40 × 分组 0.16 × 折算系数 0.1493，得到输入 ¥1.28、输出 ¥6.40 / 1M"
-    },
-    {
       "stationId": "otterapi",
       "modelId": "gpt-6.3-astra",
       "modelName": "GPT-6.3 Astra",
@@ -2458,7 +2390,7 @@
       "modelId": "gpt-6.3-astra",
       "modelName": "GPT-6.3 Astra",
       "family": "gpt",
-      "group": "Pro 标准短上下文（≤272K）",
+      "group": "Pro 标准短上下文（<272K）",
       "ratio": 0.03731,
       "perRequestCny": null,
       "inputCny": 2,
@@ -2466,9 +2398,9 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-24",
       "risk": null,
-      "note": "gpt-6.3-astra / Pro 标准短上下文（≤272K），表达式基准 $8/$40 × 分组 0.25 × 折算系数 0.1493，得到输入 ¥2.00、输出 ¥10.00 / 1M"
+      "note": "gpt-6.3-astra / Pro，总输入小于 272,000 Token。按公开标价 × 0.25，每百万普通输入 ¥2.00，缓存读取 ¥0.10，输出 ¥10.00。缓存写入、长上下文及额外工具费另计。"
     },
     {
       "stationId": "znbcode",
@@ -2679,7 +2611,7 @@
       "modelId": "gpt-6.3-astra",
       "modelName": "GPT-6.3 Astra",
       "family": "gpt",
-      "group": "Pro+ 标准短上下文（≤272K）",
+      "group": "Pro+ 标准短上下文（<272K）",
       "ratio": 0.05224,
       "perRequestCny": null,
       "inputCny": 2.8,
@@ -2687,9 +2619,60 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-24",
       "risk": null,
-      "note": "gpt-6.3-astra / Pro+ 标准短上下文（≤272K），表达式基准 $8/$40 × 分组 0.35 × 折算系数 0.1493，得到输入 ¥2.80、输出 ¥14.00 / 1M"
+      "note": "gpt-6.3-astra / Pro+，总输入小于 272,000 Token。按公开标价 × 0.35，每百万普通输入 ¥2.80，缓存读取 ¥0.14，输出 ¥14.00。缓存写入、长上下文及额外工具费另计。"
+    },
+    {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.1-sol",
+      "modelName": "GPT-6.1 Sol",
+      "family": "gpt",
+      "group": "Pro+ 标准短上下文（≤272K）",
+      "ratio": 0.05224,
+      "perRequestCny": null,
+      "inputCny": 0.7,
+      "outputCny": 3.5,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-24",
+      "risk": null,
+      "note": "gpt-6.1-sol / Pro+，总输入不超过 272,000 Token，默认服务等级。根据公开公式与分组倍率 0.35x，每百万普通输入 ¥0.70、缓存读取 ¥0.035、输出 ¥3.50。缓存写入、超长文本与其他服务等级另计。"
+    },
+    {
+      "stationId": "linkagi",
+      "modelId": "gpt-6-sol",
+      "modelName": "GPT-6 Sol",
+      "family": "gpt",
+      "group": "Pro+ 标准短上下文（≤272K）",
+      "ratio": 0.05224,
+      "perRequestCny": null,
+      "inputCny": 0.7,
+      "outputCny": 3.5,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-24",
+      "risk": null,
+      "note": "gpt-6-sol / Pro+，总输入不超过 272,000 Token，默认服务等级。根据公开公式与分组倍率 0.35x，每百万普通输入 ¥0.70、缓存读取 ¥0.07、输出 ¥3.50。缓存写入、超长文本与其他服务等级另计。"
+    },
+    {
+      "stationId": "linkagi",
+      "modelId": "gpt-6-astra",
+      "modelName": "GPT-6 Astra",
+      "family": "gpt",
+      "group": "Pro+ 标准短上下文（≤272K）",
+      "ratio": 0.05224,
+      "perRequestCny": null,
+      "inputCny": 3.5,
+      "outputCny": 17.5,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-24",
+      "risk": null,
+      "note": "gpt-6-astra / Pro+，总输入不超过 272,000 Token，默认服务等级。根据公开公式与分组倍率 0.35x，每百万普通输入 ¥3.50、缓存读取 ¥0.35、输出 ¥17.50。缓存写入、超长文本与其他服务等级另计。"
     },
     {
       "stationId": "totoapi",
