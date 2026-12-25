@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-21",
+  "builtAt": "2026-12-26",
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
@@ -47,7 +47,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-09-26",
-      "score": 18.5,
+      "score": 16.5,
       "grade": "D",
       "affiliate": true
     },
@@ -63,7 +63,7 @@
         "image-workbench"
       ],
       "verifiedAt": "2026-09-25",
-      "score": 36,
+      "score": 34,
       "grade": "D",
       "affiliate": false
     },
@@ -100,7 +100,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-09-26",
-      "score": 55.6,
+      "score": 53.6,
       "grade": "C",
       "affiliate": false
     },

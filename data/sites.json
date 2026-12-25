@@ -962,7 +962,7 @@
         "discounted-pricing",
         "api-relay"
       ],
-      "summary": "运营方更新（2026-12-25）。新注册不赠额，按实际 token 用量扣减美元余额：1 美元额度 = ¥6.8，不收额外服务费；支付宝充值 ¥6.8 起，到账美元余额全模型通用、不过期。一个 Key 同时提供 Anthropic 原生（https://api.cscxigua.com）与 OpenAI 兼容（https://api.cscxigua.com/v1）。公开模型广场接口 https://api.cscxigua.com/api/v1/model-plaza 列 3 个分组各 248 个模型并逐模型列出价，所选型号三组同价（基础价 × 1.2 分组倍率）；有官方基准的 27 个型号综合倍率约 0.019x–0.212x，全部低于官方价：GPT 多款约 0.044x、Claude 约 0.066x 起、Grok 约 0.088x、Gemini 约 0.172x、DeepSeek V4.1 Flash 约 0.060x、GLM-5.3 约 0.044x、GLM-5.3-Flash 约 0.019x。价格页 /pricing 直接列出其中 7 条，其余 ol/ 调用名与 gpt-6-luna 仅见于公开模型广场接口；主站部分 Claude 行标「仅限 Claude Code」，所报 ol/ 与 c/ 行未标。缓存读取另列，部分型号单次输入超过阈值按上档价；分时价格会随时段变化。",
+      "summary": "运营方更新（2026-12-25）。新注册不赠额，按实际 token 用量扣减美元余额：1 美元额度 = ¥6.8，不收额外服务费；支付宝充值 ¥6.8 起，到账美元余额全模型通用、不过期。一个 Key 同时提供 Anthropic 原生（https://api.cscxigua.com）与 OpenAI 兼容（https://api.cscxigua.com/v1）。公开模型广场接口 https://api.cscxigua.com/api/v1/model-plaza 列 3 个分组各 248 个模型并逐模型列出价，所选型号三组同价（基础价 × 1.2 分组倍率）；有官方基准的 27 个型号综合倍率约 0.019x–0.528x（最高为 GPT-5.6 Luna 与 GPT-5.5 约 0.528x），全部低于官方价：GPT 多款约 0.044x、Claude 约 0.066x 起、Grok 约 0.088x、Gemini 约 0.172x、DeepSeek V4.1 Flash 约 0.060x、GLM-5.3 约 0.044x、GLM-5.3-Flash 约 0.019x。价格页 /pricing 直接列出其中 7 条，其余 ol/ 调用名与 gpt-6-luna 仅见于公开模型广场接口；主站部分 Claude 行标「仅限 Claude Code」，所报 ol/ 与 c/ 行未标。缓存读取另列，部分型号单次输入超过阈值按上档价；分时价格会随时段变化。",
       "status": "registration-page-reachable",
       "verifiedAt": "2026-12-25",
       "sources": [
