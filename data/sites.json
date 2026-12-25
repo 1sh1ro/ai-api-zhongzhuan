@@ -1231,6 +1231,34 @@
         {"type": "official-website", "url": "https://www.yituohub.si/"},
         {"type": "official-pricing", "url": "https://www.yituohub.si/pricing"}
       ]
+    },
+    {
+      "id": "ace-data-cloud",
+      "name": "Ace Data Cloud",
+      "homepage": "https://platform.acedata.cloud/",
+      "registrationUrl": "https://auth.acedata.cloud/auth/register/",
+      "summary": "支持 OpenAI 兼容对话和图像、音频、视频 API。按公开用量计费。注册页提供 GitHub、Google 和手机号选项，实际额度与权限在账户内核对。",
+      "tags": [
+        "api-gateway",
+        "gpt",
+        "image"
+      ],
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-21",
+      "sources": [
+        {
+          "type": "official-website",
+          "url": "https://platform.acedata.cloud/"
+        },
+        {
+          "type": "official-website",
+          "url": "https://docs.acedata.cloud/en/authentication"
+        },
+        {
+          "type": "official-pricing",
+          "url": "https://platform.acedata.cloud/models"
+        }
+      ]
     }
   ]
 }
