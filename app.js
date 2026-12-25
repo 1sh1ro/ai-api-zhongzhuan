@@ -9,7 +9,7 @@ import {
 } from './assets/pricing.js';
 import { scoreStation, buildModelPercentiles } from './assets/scoring.js';
 
-const ASSET_VERSION = '2026-12-21a';
+const ASSET_VERSION = '2026-12-26a';
 
 const FAMILY_LABELS = {
   gpt: 'GPT',
