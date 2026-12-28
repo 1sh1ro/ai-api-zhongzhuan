@@ -1,6 +1,6 @@
 # AI API 比价雷达
 
-> 中文开源目录：以厂商官方价为分母，把各中转站的充值系数、分组倍率与绝对单价折算成综合倍率。最后更新 2026-12-26（构建 2026-12-26a）。
+> 中文开源目录：以厂商官方价为分母，把各中转站的充值系数、分组倍率与绝对单价折算成综合倍率。最后更新 2026-12-28（构建 2026-12-28a）。
 
 - 网站：https://ai.xulas.fun/
 - 站点索引：https://ai.xulas.fun/stations/index.html
@@ -31,7 +31,7 @@
 - GPT-6.3 Astra：最低 0.0090x（znbcode，6 站可比；¥1 输入 208 万 / 输出 41.7 万 Token） · https://ai.xulas.fun/models/gpt-6-3-astra.html
 - GPT-6.1 Sol：最低 0.0043x（北洛API，18 站可比；¥1 输入 1724 万 / 输出 345 万 Token） · https://ai.xulas.fun/models/gpt-6-1-sol.html
 - GPT-6.1 Terra：最低 0.018x（OtterAPI，4 站可比；¥1 输入 833 万 / 输出 167 万 Token） · https://ai.xulas.fun/models/gpt-6-1-terra.html
-- GPT-6 Luna：最低 0.090x（OtterAPI，3 站可比；¥1 输入 1667 万 / 输出 333 万 Token） · https://ai.xulas.fun/models/gpt-6-luna.html
+- GPT-6 Luna：最低 0.077x（水果 AI 中转站，3 站可比；¥1 输入 1972 万 / 输出 370 万 Token） · https://ai.xulas.fun/models/gpt-6-luna.html
 - GPT-6 Sol：最低 0.0090x（znbcode，10 站可比；¥1 输入 — / 输出 — Token） · https://ai.xulas.fun/models/gpt-6-sol.html
 - GPT-5.6 Sol：最低 0.016x（OtterAPI，6 站可比；¥1 输入 250 万 / 输出 41.7 万 Token） · https://ai.xulas.fun/models/gpt-5-6-sol.html
 - GPT-5.6 Terra：最低 0.012x（OtterAPI，4 站可比；¥1 输入 625 万 / 输出 104 万 Token） · https://ai.xulas.fun/models/gpt-5-6-terra.html
@@ -54,7 +54,7 @@
 - Grok 4.5：最低 0.088x（水果 AI 中转站，1 站可比；¥1 输入 84.6 万 / 输出 28.2 万 Token） · https://ai.xulas.fun/models/grok-4-5.html
 - DeepSeek V4.1 Flash：最低 0.0002x（Horizon API，4 站可比；¥1 输入 25 亿 / 输出 6.25 亿 Token） · https://ai.xulas.fun/models/deepseek-v4-1-flash.html
 - GLM-5.3：最低 0.044x（水果 AI 中转站，2 站可比；¥1 输入 276 万 / 输出 92.8 万 Token） · https://ai.xulas.fun/models/glm-5-3.html
-- GLM-5.3-Flash：最低 0.019x（水果 AI 中转站，1 站可比；¥1 输入 6211 万 / 输出 2075 万 Token） · https://ai.xulas.fun/models/glm-5-3-flash.html
+- GLM-5.3-Flash：最低 0.027x（水果 AI 中转站，1 站可比；¥1 输入 4444 万 / 输出 1464 万 Token） · https://ai.xulas.fun/models/glm-5-3-flash.html
 
 ## 关键术语
 
@@ -110,7 +110,7 @@
 - TeamoRouter（注册页可达，评分 10.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/teamorouter.html
 - DX API（注册页可达，评分 72.5，2 条报价 / 2 条可比，最低综合倍率 0.0075x）：https://ai.xulas.fun/stations/dx-api.html
 - Yomi API（注册页可达，评分 56.5，5 条报价 / 5 条可比，最低综合倍率 0.060x）：https://ai.xulas.fun/stations/yomiapi.html
-- OtterAPI（注册页可达，评分 91.0，25 条报价 / 25 条可比，最低综合倍率 0.012x）：https://ai.xulas.fun/stations/otterapi.html
+- OtterAPI（注册页可达，评分 90.2，25 条报价 / 25 条可比，最低综合倍率 0.012x）：https://ai.xulas.fun/stations/otterapi.html
 - huanvel（注册页可达，评分 78.6，3 条报价 / 3 条可比，最低综合倍率 0.015x）：https://ai.xulas.fun/stations/huanvel.html
 - 北洛API（自动访问受阻，评分 74.7，2 条报价 / 2 条可比，最低综合倍率 0.0043x）：https://ai.xulas.fun/stations/beiluoxi.html
 - 11book（注册页可达，评分 58.5，9 条报价 / 9 条可比，最低综合倍率 0.071x）：https://ai.xulas.fun/stations/11book.html
@@ -129,7 +129,7 @@
 - APITokens Market（需要人工核验，评分 9.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/apitokens-market.html
 - 梦幻AI（需要人工核验，评分 10.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/menghuan-ai.html
 - 3DP TokenHub（注册页可达，评分 9.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/3dp-tokenhub.html
-- 水果 AI 中转站（注册页可达，评分 81.8，27 条报价 / 27 条可比，最低综合倍率 0.019x）：https://ai.xulas.fun/stations/cscxigua.html
+- 水果 AI 中转站（注册页可达，评分 82.5，27 条报价 / 27 条可比，最低综合倍率 0.027x）：https://ai.xulas.fun/stations/cscxigua.html
 - QCode.cc（注册页可达，评分 10.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/qcode.html
 - CodeI Lab（注册页可达，评分 10.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/codeilab.html
 - YisamaAPI（注册页可达，评分 10.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/yisama.html

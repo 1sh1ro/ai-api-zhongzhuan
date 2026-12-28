@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-26",
+  "builtAt": "2026-12-28",
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
@@ -840,7 +840,7 @@
         "low-multiplier"
       ],
       "verifiedAt": "2026-12-15",
-      "score": 91,
+      "score": 90.2,
       "grade": "A",
       "affiliate": false
     },
@@ -1202,8 +1202,8 @@
         "discounted-pricing",
         "api-relay"
       ],
-      "verifiedAt": "2026-12-25",
-      "score": 81.8,
+      "verifiedAt": "2026-12-28",
+      "score": 82.5,
       "grade": "A",
       "affiliate": true
     },
@@ -2115,23 +2115,6 @@
       "note": "分组倍率 0.12x × 官方价 $1 / $5；站内 ¥1 = $1，实付 ¥0.12 / ¥0.60 每百万 Token"
     },
     {
-      "stationId": "cscxigua",
-      "modelId": "glm-5.3-flash",
-      "modelName": "GLM-5.3-Flash",
-      "family": "glm",
-      "group": "L 线路",
-      "ratio": 0.01938,
-      "perRequestCny": null,
-      "inputCny": 0.0161,
-      "outputCny": 0.0482,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-25",
-      "risk": null,
-      "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：l/glm-5.3-flash（L 线路，CloudCheck 线路，OpenAI 兼容）输入 $0.0024、输出 $0.0072、缓存读取 $0.0006 / 1M，按官方人民币价 ¥0.8 / ¥2.8 复算综合约 0.019x"
-    },
-    {
       "stationId": "otterapi",
       "modelId": "claude-sonnet-5-5",
       "modelName": "Claude Sonnet 5.5",
@@ -2306,6 +2289,23 @@
       "note": "Kiro-Claude-1 分组 0.17648x × 官方价 $2 / $10；站内 ¥1 = $1，实付 ¥0.3530 / ¥1.7648 每百万 Token"
     },
     {
+      "stationId": "cscxigua",
+      "modelId": "glm-5.3-flash",
+      "modelName": "GLM-5.3-Flash",
+      "family": "glm",
+      "group": "L 线路",
+      "ratio": 0.02721,
+      "perRequestCny": null,
+      "inputCny": 0.0225,
+      "outputCny": 0.0683,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-28",
+      "risk": null,
+      "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：l/glm-5.3-flash（L 线路，CloudCheck 线路，OpenAI 兼容）输入 $0.00336、输出 $0.0102、缓存读取 $0.00084 / 1M，按官方人民币价 ¥0.8 / ¥2.8 复算综合约 0.027x"
+    },
+    {
       "stationId": "znbcode",
       "modelId": "gpt-6-sol",
       "modelName": "GPT-6 Sol",
@@ -2437,7 +2437,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：m/glm-5.3（M 线路，Fengcun AI 线路，OpenAI 兼容）输入 $0.054、输出 $0.1608、缓存读取 $0.00888 / 1M，按官方人民币价 ¥8 / ¥28 复算综合约 0.044x"
     },
@@ -2454,7 +2454,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-6-astra 输入 $0.44124、输出 $2.2062、缓存读取 $0.044124 / 1M，官方 $10 / $50，综合约 0.044x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -2471,7 +2471,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-6.3-astra 输入 $0.352992、输出 $1.76496、缓存读取 $0.0176496 / 1M，官方 $8 / $40，综合约 0.044x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -2488,7 +2488,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-6.1-sol 输入 $0.088248、输出 $0.44124、缓存读取 $0.0044124 / 1M，官方 $2 / $10，综合约 0.044x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -2505,7 +2505,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-6.1-terra 输入 $0.044124、输出 $0.22062、缓存读取 $0.0022056 / 1M，官方 $1 / $5，综合约 0.044x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -2522,7 +2522,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-6-sol 输入 $0.088248、输出 $0.44124、缓存读取 $0.0088248 / 1M，官方 $2 / $10，综合约 0.044x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -2539,7 +2539,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-5.6-terra 输入 $0.088248、输出 $0.529488、缓存读取 $0.0088248 / 1M，官方 $2 / $12，综合约 0.044x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -2879,7 +2879,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-5.6-sol 输入 $0.22062、输出 $1.32372、缓存读取 $0.022062 / 1M；该接口同页官方对照标 $5 / $30，本条按雷达官方基准 $4 / $20 复算，综合约 0.058x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -3018,7 +3018,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：o/deepseek-v4.1-flash-1214（O 线路，Durden 线路，OpenAI 兼容）输入 $0.018、输出 $0.072、缓存读取 $0.00036 / 1M，官方 $0.30 / $1.20，综合约 0.060x"
     },
@@ -3120,7 +3120,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：c/claude-opus-5-5 输入 $0.264、输出 $1.32、缓存读取 $0.02112 / 1M，官方 $4 / $20，综合约 0.066x；C分组按量计费模型（非免费限量）；价格页 C分组行未标「仅限 Claude Code」"
     },
@@ -3403,6 +3403,23 @@
       "note": "gpt-5.6-sol 输入 ¥1.95、输出 ¥11.70 / 1M"
     },
     {
+      "stationId": "cscxigua",
+      "modelId": "gpt-6-luna",
+      "modelName": "GPT-6 Luna",
+      "family": "gpt",
+      "group": "无前缀调用名",
+      "ratio": 0.07689,
+      "perRequestCny": null,
+      "inputCny": 0.0507,
+      "outputCny": 0.2702,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2026-12-28",
+      "risk": null,
+      "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：无前缀调用名 gpt-6-luna 输入 $0.0075636、输出 $0.0403356、缓存读取 $0.00084 / 1M，官方 $0.1 / $0.5，综合约 0.077x；该型号仅见于 model-plaza 接口，未出现在价格页 /pricing；接口 trial 组列有单次输入超过 272,000 Token "
+    },
+    {
       "stationId": "horizon-api",
       "modelId": "gpt-6-sol",
       "modelName": "GPT-6 Sol",
@@ -3449,7 +3466,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/grok-4.7 输入 $0.176472、输出 $0.529416、缓存读取 $0.044118 / 1M，官方 $2 / $6，综合约 0.088x；单次输入总量超过 200,000 Token 另有上档价"
     },
@@ -3466,7 +3483,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/grok-4.6 输入 $0.176472、输出 $0.529416、缓存读取 $0.044118 / 1M，官方 $2 / $6，综合约 0.088x；单次输入总量超过 200,000 Token 另有上档价"
     },
@@ -3483,7 +3500,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/grok-4.5 输入 $0.176472、输出 $0.529416、缓存读取 $0.0264708 / 1M，官方 $2 / $6，综合约 0.088x；单次输入总量超过 200,000 Token 另有上档价"
     },
@@ -3809,7 +3826,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-opus-5 输入 $0.52944、输出 $2.6472、缓存读取 $0.052944 / 1M，官方 $5 / $25，综合约 0.106x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -3826,7 +3843,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-opus-4-8 输入 $0.52944、输出 $2.6472、缓存读取 $0.052944 / 1M，官方 $5 / $25，综合约 0.106x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -3843,7 +3860,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-sonnet-5-5 输入 $0.211776、输出 $1.05888、缓存读取 $0.0105888 / 1M，官方 $2 / $10，综合约 0.106x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -3860,7 +3877,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-sonnet-5 输入 $0.211776、输出 $1.05888、缓存读取 $0.0211776 / 1M，官方 $2 / $10，综合约 0.106x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -3877,7 +3894,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-sonnet-4-6 输入 $0.317664、输出 $1.58832、缓存读取 $0.0317664 / 1M，官方 $3 / $15，综合约 0.106x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -3897,23 +3914,6 @@
       "verifiedAt": "2026-12-13",
       "risk": null,
       "note": "公开价格接口列 gemini-3.8-flash 输入 $0.08、输出 $0.40 / 1M（约 0.107x）"
-    },
-    {
-      "stationId": "cscxigua",
-      "modelId": "gpt-6-luna",
-      "modelName": "GPT-6 Luna",
-      "family": "gpt",
-      "group": "无前缀调用名",
-      "ratio": 0.1098,
-      "perRequestCny": null,
-      "inputCny": 0.0724,
-      "outputCny": 0.3859,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-25",
-      "risk": null,
-      "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：无前缀调用名 gpt-6-luna 输入 $0.0108、输出 $0.0576、缓存读取 $0.0012 / 1M，官方 $0.1 / $0.5，综合约 0.110x；该型号仅见于 model-plaza 接口，未出现在价格页 /pricing；接口 trial 组列有单次输入超过 272,000 Token 的上档价"
     },
     {
       "stationId": "apikey-fun",
@@ -4132,7 +4132,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gemini-3.8-flash 输入 $0.1292496、输出 $0.6462456、缓存读取 $0.0129252 / 1M，官方 $0.75 / $3.75，综合约 0.172x"
     },
@@ -4149,7 +4149,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gemini-3.1-pro-preview 输入 $0.344664、输出 $2.067984、缓存读取 $0.0344664 / 1M，官方 $2 / $12，综合约 0.172x；单次输入总量超过 200,000 Token 另有上档价"
     },
@@ -4251,7 +4251,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-fable-5 输入 $2.11764、输出 $10.5882、缓存读取 $0.211764 / 1M，官方 $10 / $50，综合约 0.212x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -4268,7 +4268,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-fable-5-1 输入 $2.11764、输出 $10.5882、缓存读取 $0.0529416 / 1M，官方 $10 / $50，综合约 0.212x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -4285,7 +4285,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/claude-fable-5-2 输入 $1.694112、输出 $8.47056、缓存读取 $0.0423528 / 1M，官方 $8 / $40，综合约 0.212x；价格页 ol/ 行未标「仅限 Claude Code」"
     },
@@ -4818,7 +4818,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-5.6-luna 输入 $0.1056、输出 $0.6336、缓存读取 $0.01056 / 1M，官方 $0.2 / $1.2，综合约 0.528x；单次输入总量超过 272,000 Token 另有上档价"
     },
@@ -4835,7 +4835,7 @@
       "basis": "computed_absolute",
       "modelBasis": "stated",
       "comparable": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "risk": null,
       "note": "公开模型广场接口 model-plaza 列出价（含 1.2 分组倍率）：ol/gpt-5.5 输入 $2.64、输出 $15.84、缓存读取 $0.264 / 1M，官方 $5 / $30，综合约 0.528x；单次输入总量超过 272,000 Token 另有上档价"
     },
