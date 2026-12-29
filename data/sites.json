@@ -3,6 +3,37 @@
   "lastVerified": "2026-12-15",
   "sites": [
     {
+      "id": "dodo-code",
+      "name": "DODO Code",
+      "homepage": "https://dodocode.top/tools",
+      "registrationUrl": "https://dodocode.top/register",
+      "tags": [
+        "api-relay",
+        "domestic-model"
+      ],
+      "summary": "运营方自荐。提供 DeepSeek、Qwen、GLM、Kimi 等模型的 API，按 Token 用量计费，部分 DeepSeek 型号分时计价。工具箱可按实际账单和任务通过数比较成本。公开设置显示开放注册，启用人机验证，未启用邀请码。型号权限和扣费以账户实际情况为准。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-28",
+      "sources": [
+        {
+          "type": "official-website",
+          "url": "https://dodocode.top/"
+        },
+        {
+          "type": "official-model-catalog",
+          "url": "https://dodocode.top/model-plaza"
+        },
+        {
+          "type": "public-pricing-api",
+          "url": "https://dodocode.top/api/v1/model-plaza"
+        },
+        {
+          "type": "official-registration",
+          "url": "https://dodocode.top/api/v1/settings/public"
+        }
+      ]
+    },
+    {
       "id": "api-nebula",
       "name": "API Nebula",
       "homepage": "https://api.yhlxj.ai/",
