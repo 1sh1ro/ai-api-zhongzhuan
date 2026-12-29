@@ -3,6 +3,23 @@
   "lastVerified": "2026-12-15",
   "sites": [
     {
+      "id": "icodeeasy",
+      "name": "I Code Easy",
+      "homepage": "https://icodeeasy.ai/",
+      "registrationUrl": "https://icodeeasy.ai/register/",
+      "affiliate": false,
+      "tags": ["api-gateway", "gpt", "claude", "gemini", "kimi", "api-relay"],
+      "summary": "运营方自荐。提供 OpenAI 兼容接口、Anthropic Messages 和 Gemini API。按用量以人民币计费。2026-12-25 公开价格中，k3.1-pro 每百万 Token 输入 ¥3、输出 ¥14、缓存读取 ¥0.30。支持邮箱注册，无社区等级要求。仅核对公开页面，未实测注册或调用。",
+      "status": "registration-page-reachable",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        {"type": "official-website", "url": "https://icodeeasy.ai/"},
+        {"type": "official-registration", "url": "https://icodeeasy.ai/register/"},
+        {"type": "official-docs", "url": "https://icodeeasy.ai/docs/"},
+        {"type": "official-pricing", "url": "https://icodeeasy.ai/api/public/model-pricing"}
+      ]
+    },
+    {
       "id": "api-nebula",
       "name": "API Nebula",
       "homepage": "https://api.yhlxj.ai/",

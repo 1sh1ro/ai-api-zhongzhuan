@@ -4,6 +4,36 @@
   "note": "报价来源于 README 六张价格表与各站点公开价格接口。每条报价保留原文口径、来源链接与核验日期；pricingMode 说明折算方式。",
   "offers": [
     {
+      "id": "icodeeasy::gpt-6.1-sol",
+      "stationId": "icodeeasy",
+      "groupKey": "标准首档（单次输入≤500K）",
+      "groupName": "标准首档（单次输入≤500K）",
+      "modelId": "gpt-6.1-sol",
+      "pricingMode": "absolute_cny",
+      "inputCnyPer1M": 0.6,
+      "outputCnyPer1M": 3,
+      "cacheReadCnyPer1M": 0.08,
+      "note": "gpt-6.1-sol 标准首档（单次输入 ≤500K Token），每百万 Token 输入 ¥0.60、输出 ¥3.00、缓存读取 ¥0.08。超过 500K 时整次请求按长输入档计费。",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://icodeeasy.ai/api/public/model-pricing",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "icodeeasy::kimi-k3.1-pro",
+      "stationId": "icodeeasy",
+      "groupKey": "站内单价",
+      "groupName": "站内单价",
+      "modelId": "kimi-k3.1-pro",
+      "pricingMode": "absolute_cny",
+      "inputCnyPer1M": 3,
+      "outputCnyPer1M": 14,
+      "cacheReadCnyPer1M": 0.3,
+      "note": "k3.1-pro 输入 ¥3、输出 ¥14、缓存读取 ¥0.30 / 1M Token",
+      "sourceKind": "public-pricing-api",
+      "sourceUrl": "https://icodeeasy.ai/api/public/model-pricing",
+      "verifiedAt": "2026-12-26"
+    },
+    {
       "id": "api-nebula::gpt-6-sol",
       "stationId": "api-nebula",
       "groupKey": "站内单价",
