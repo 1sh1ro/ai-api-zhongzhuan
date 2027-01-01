@@ -70,7 +70,7 @@
 - TokenWorks（注册页可达，评分 10.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/tokenworks.html
 - KaiGPT（注册页可达，评分 55.8，2 条报价 / 2 条可比，最低综合倍率 0.100x）：https://ai.xulas.fun/stations/kaigpt.html
 - YonshoreAPI（注册页可达，评分 10.0，0 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/yonshoreapi.html
-- LinkAGI（注册页可达，评分 61.6，11 条报价 / 5 条可比，最低综合倍率 0.037x）：https://ai.xulas.fun/stations/linkagi.html
+- LinkAGI（注册页可达，评分 61.6，11 条报价 / 5 条可比，最低综合倍率 0.022x）：https://ai.xulas.fun/stations/linkagi.html
 - 合租巴士（需要人工核验，评分 20.0，7 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/hezu-bus.html
 - 4Router（注册页可达，评分 19.5，5 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/4router.html
 - AIZZZ（需要人工核验，评分 24.5，16 条报价 / 0 条可比，暂无可比报价）：https://ai.xulas.fun/stations/aizzz.html
