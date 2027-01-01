@@ -1079,11 +1079,11 @@
       "groupName": "Plus 站内分组倍率",
       "modelId": "gpt-6.1-sol",
       "pricingMode": "ratio",
-      "ratio": 0.16,
-      "note": "gpt-6.1-sol / Plus 站内倍率 0.16x。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
+      "ratio": 0.1,
+      "note": "gpt-6.1-sol / Plus 新年限时站内倍率 0.10x。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://api.linktoagi.com/api/pricing",
-      "verifiedAt": "2026-12-24"
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "linkagi::gpt-6.1-sol-sale::gpt-6.1-sol",
@@ -1092,11 +1092,11 @@
       "groupName": "Sale 站内分组倍率",
       "modelId": "gpt-6.1-sol",
       "pricingMode": "ratio",
-      "ratio": 0.1,
-      "note": "gpt-6.1-sol / Sale 站内倍率 0.10x。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
+      "ratio": 0.05,
+      "note": "gpt-6.1-sol / Sale 新年限时站内倍率 0.05x（仅限 Codex）。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://api.linktoagi.com/api/pricing",
-      "verifiedAt": "2026-12-24"
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "linkagi::gpt-6.3-sale::gpt-6.3-astra",
@@ -1105,11 +1105,11 @@
       "groupName": "Sale 站内分组倍率",
       "modelId": "gpt-6.3-astra",
       "pricingMode": "ratio",
-      "ratio": 0.1,
-      "note": "gpt-6.3-astra / Sale 站内倍率 0.10x。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
+      "ratio": 0.05,
+      "note": "gpt-6.3-astra / Sale 新年限时站内倍率 0.05x（仅限 Codex）。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://api.linktoagi.com/api/pricing",
-      "verifiedAt": "2026-12-24"
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "linkagi::gpt-6.3-plus::gpt-6.3-astra",
@@ -1118,11 +1118,11 @@
       "groupName": "Plus 站内分组倍率",
       "modelId": "gpt-6.3-astra",
       "pricingMode": "ratio",
-      "ratio": 0.16,
-      "note": "gpt-6.3-astra / Plus 站内倍率 0.16x。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
+      "ratio": 0.1,
+      "note": "gpt-6.3-astra / Plus 新年限时站内倍率 0.10x。计费用量另有换算，不能只用倍率推算每百万原始 Token 的实付价格。",
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://api.linktoagi.com/api/pricing",
-      "verifiedAt": "2026-12-24"
+      "verifiedAt": "2027-01-01"
     },
     {
       "id": "linkagi::gpt-6.3-pro::gpt-6.3-astra",
@@ -1131,13 +1131,13 @@
       "groupName": "Pro 标准短上下文（<272K）",
       "modelId": "gpt-6.3-astra",
       "pricingMode": "absolute_cny",
-      "inputCnyPer1M": 2,
-      "outputCnyPer1M": 10,
-      "note": "gpt-6.3-astra / Pro，总输入小于 272,000 Token。按公开标价 × 0.25，每百万普通输入 ¥2.00，缓存读取 ¥0.10，输出 ¥10.00。缓存写入、长上下文及额外工具费另计。",
+      "inputCnyPer1M": 1.2,
+      "outputCnyPer1M": 6,
+      "note": "gpt-6.3-astra / Pro，总输入小于 272,000 Token。按公开标价 × 新年限时倍率 0.15，每百万普通输入 ¥1.20，缓存读取 ¥0.06，输出 ¥6.00。缓存写入、长上下文及额外工具费另计。",
       "sourceKind": "public-pricing-api",
       "sourceUrl": "https://api.linktoagi.com/api/pricing",
-      "verifiedAt": "2026-12-24",
-      "cacheReadCnyPer1M": 0.1
+      "verifiedAt": "2027-01-01",
+      "cacheReadCnyPer1M": 0.06
     },
     {
       "id": "linkagi::gpt-6.3-proplus::gpt-6.3-astra",

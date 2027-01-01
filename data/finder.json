@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-21",
+  "builtAt": "2027-01-01",
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
@@ -47,7 +47,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-09-26",
-      "score": 18.5,
+      "score": 16.5,
       "grade": "D",
       "affiliate": true
     },
@@ -63,7 +63,7 @@
         "image-workbench"
       ],
       "verifiedAt": "2026-09-25",
-      "score": 36,
+      "score": 34,
       "grade": "D",
       "affiliate": false
     },
@@ -100,7 +100,7 @@
         "api-relay"
       ],
       "verifiedAt": "2026-09-26",
-      "score": 55.8,
+      "score": 53.8,
       "grade": "C",
       "affiliate": false
     },
@@ -134,7 +134,7 @@
         "gemini",
         "api-relay"
       ],
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2027-01-01",
       "score": 61.6,
       "grade": "B",
       "affiliate": false
@@ -2247,6 +2247,23 @@
       "note": "分组倍率 0.15x，折算约 0.022x"
     },
     {
+      "stationId": "linkagi",
+      "modelId": "gpt-6.3-astra",
+      "modelName": "GPT-6.3 Astra",
+      "family": "gpt",
+      "group": "Pro 标准短上下文（<272K）",
+      "ratio": 0.02239,
+      "perRequestCny": null,
+      "inputCny": 1.2,
+      "outputCny": 6,
+      "basis": "computed_absolute",
+      "modelBasis": "stated",
+      "comparable": true,
+      "verifiedAt": "2027-01-01",
+      "risk": null,
+      "note": "gpt-6.3-astra / Pro，总输入小于 272,000 Token。按公开标价 × 新年限时倍率 0.15，每百万普通输入 ¥1.20，缓存读取 ¥0.06，输出 ¥6.00。缓存写入、长上下文及额外工具费另计。"
+    },
+    {
       "stationId": "otterapi",
       "modelId": "gpt-6.3-astra",
       "modelName": "GPT-6.3 Astra",
@@ -2384,23 +2401,6 @@
       "verifiedAt": "2026-12-15",
       "risk": null,
       "note": "分组倍率 0.22x × 站方基准 ¥2 / ¥6；站内 ¥1 = $1，实付 ¥0.44 / ¥1.32 每百万 Token"
-    },
-    {
-      "stationId": "linkagi",
-      "modelId": "gpt-6.3-astra",
-      "modelName": "GPT-6.3 Astra",
-      "family": "gpt",
-      "group": "Pro 标准短上下文（<272K）",
-      "ratio": 0.03731,
-      "perRequestCny": null,
-      "inputCny": 2,
-      "outputCny": 10,
-      "basis": "computed_absolute",
-      "modelBasis": "stated",
-      "comparable": true,
-      "verifiedAt": "2026-12-24",
-      "risk": null,
-      "note": "gpt-6.3-astra / Pro，总输入小于 272,000 Token。按公开标价 × 0.25，每百万普通输入 ¥2.00，缓存读取 ¥0.10，输出 ¥10.00。缓存写入、长上下文及额外工具费另计。"
     },
     {
       "stationId": "znbcode",
