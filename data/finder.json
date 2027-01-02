@@ -4,7 +4,7 @@
   "source": "https://ai.xulas.fun/",
   "description": "AI API 比价雷达的选站数据：站点、模型与已折算的报价，供 skill 和外部工具筛选使用。",
   "counts": {
-    "stations": 81,
+    "stations": 82,
     "models": 34,
     "offers": 174
   },
@@ -1514,6 +1514,28 @@
         "codex"
       ],
       "verifiedAt": "2026-12-15",
+      "score": 10,
+      "grade": "D",
+      "affiliate": false
+    },
+    {
+      "id": "tokenloop",
+      "name": "TokenLoop",
+      "homepage": "https://tekii.cn/tokenloop/",
+      "registrationUrl": "https://tekii.cn/tokenloop/",
+      "status": "registration-page-reachable",
+      "tags": [
+        "api-relay",
+        "free-api",
+        "public-benefit",
+        "claude-code",
+        "gpt",
+        "codex",
+        "deepseek",
+        "kimi",
+        "gemini"
+      ],
+      "verifiedAt": "2027-01-02",
       "score": 10,
       "grade": "D",
       "affiliate": false
